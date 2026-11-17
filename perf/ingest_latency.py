@@ -46,7 +46,7 @@ def main():
     path = os.path.join(HERE, "data", f"ingest-{a.label}.jsonl")
     first = START + a.offset
     vals, failed = nrepl.evaluate(
-        f'(do (do (load-file "{HERE}/clj/perf_gen.clj") '
+        f'(do (do (remove-ns (quote perf-load)) (remove-ns (quote perf-gen)) (load-file "{HERE}/clj/perf_gen.clj") '
         f'(load-file "{HERE}/clj/perf_load.clj")) (reset! perf-load/perf-dir "{HERE}") '
         f'(perf-load/dump-json! :{a.collection} {first} {first + a.n} "{path}"))', quiet=True)
     if failed:

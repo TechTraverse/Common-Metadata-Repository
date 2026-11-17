@@ -271,6 +271,7 @@ def cmd_run(a):
                 time.sleep(0.05)
         r.update(es)
         r.update(id=q["id"], phase=phase, rep=rep, label=a.label, rid=rid, es_mem_limit=mem,
+                 docvalues=a.docvalues,
                  ts=time.strftime("%Y-%m-%dT%H:%M:%S"))
         with open(out_path, "a") as f:
             f.write(json.dumps(r) + "\n")
@@ -289,6 +290,17 @@ def cmd_run(a):
             one(q, "warm", w)
 
 
+def set_switch():
+    """Sets search's spatial-script-use-doc-values from env PERF_DOCVALUES (on/off, default
+    off) and returns the value in force, so one process and one index serve both paths."""
+    on = os.environ.get("PERF_DOCVALUES", "off") == "on"
+    ns = "cmr.search.data.complex-to-simple-converters.spatial"
+    clj(f"({ns}/set-spatial-script-use-doc-values! {'true' if on else 'false'})")
+    got = clj(f"({ns}/spatial-script-use-doc-values)")
+    assert got == ("true" if on else "false"), got
+    return "on" if on else "off"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawTextHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -304,6 +316,8 @@ def main():
     r.add_argument("--cold-repeats", type=int, default=3)
     r.add_argument("--warm-repeats", type=int, default=7)
     a = ap.parse_args()
+    a.docvalues = set_switch()
+    print("spatial-script-use-doc-values:", a.docvalues, flush=True)
     {"candidates": cmd_candidates, "run": cmd_run}[a.cmd](a)
 
 

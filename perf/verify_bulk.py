@@ -51,7 +51,7 @@ def main():
     first = int(sys.argv[2]) if len(sys.argv) > 2 else 0
     keys = [k for k in re.findall(r":key :(\w+)", open(os.path.join(HERE, "collections.edn")).read())
             if k != "warmup"]
-    clj(f'(do (load-file "{HERE}/clj/perf_gen.clj") (load-file "{HERE}/clj/perf_load.clj") '
+    clj(f'(do (remove-ns (quote perf-load)) (remove-ns (quote perf-gen)) (load-file "{HERE}/clj/perf_gen.clj") (load-file "{HERE}/clj/perf_load.clj") '
         f'(reset! perf-load/perf-dir "{HERE}") nil)')
     total = bad = 0
     for k in keys:
