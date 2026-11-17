@@ -29,6 +29,9 @@ All commands are run from the repository root.
 | 15 | Timing run, cold and warm | `python3 perf/bench.py run --label L` |
 | 16 | Tables for the report | `python3 perf/report.py L` |
 | 17 | Ingest-to-searchable baseline | `python3 perf/ingest_latency.py --label L` |
+| 18 | One scale step: load, settle, candidates, timing | `perf/run_series.sh ded-3M 3 vnp46a1:1000000:3000000 ...` |
+| 19 | Memory-ratio and storage-emulation variations | `perf/run_extras.sh` |
+| 20 | Fit of time against script candidates and hits | `python3 perf/analyze.py ded-1M` |
 
 ## What runs where
 
@@ -56,6 +59,10 @@ All commands are run from the repository root.
 - `separate-index.sh` deletes the collection's documents from `1_small_collections`
   (CMR's finalize step). Load after it, not before.
 - Do not kill the shell that started `run-repl.sh`; the JVM dies with it.
+- Docker Desktop's VM reads ahead 8,192 KB per disk read, so on NVMe a cold query loads most of
+  an index in a second or two and cold penalties look small. `run_extras.sh` sets 128 KB
+  (Linux default) and caps read rate for its emulation runs, then restores 8,192.
+- Keep the Mac awake for long runs (`caffeinate -i -s <command>`); a closed lid hibernates it.
 
 ## Files
 
@@ -63,6 +70,7 @@ All commands are run from the repository root.
 |---|---|
 | `env.sh` | JAVA_HOME (17), PATH, log dir |
 | `compose.yaml` | Redis + 2 Elasticsearch, memory limit knob |
+| `compose.throttle.yaml` | Override that caps the granule cluster's disk reads (emulation only) |
 | `collections.edn` | The test collections and the generator settings for each |
 | `harvest/` | Polite production client, harvest scripts (`polite.py` enforces the request rules) |
 | `prepare_real.py` | Two field removals so real records pass local ingest validation |
@@ -73,6 +81,7 @@ All commands are run from the repository root.
 | `queries.py` | The query set |
 | `bench.py` | Candidate counting and cold/warm timing |
 | `ingest_latency.py` | Ingest-to-searchable baseline |
-| `report.py` | Markdown tables from results |
+| `report.py`, `analyze.py` | Markdown tables and least-squares fit from results |
+| `run_series.sh`, `run_extras.sh` | Drivers for a scale step and for the variations |
 | `results/` | Raw results (`*.jsonl`, `*.candidates.json`), committed |
 | `data/`, `logs/` | Harvested data, generated files, logs (git-ignored; `data/harvest/requests.jsonl` is the production request log) |
