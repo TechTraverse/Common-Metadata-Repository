@@ -24,4 +24,11 @@
   :mode :fixed :t0 "2018-07-09T00:00:00Z" :t1 "2026-11-01T00:00:00Z" :seq-base 8000000000}
  {:key :gnssro :concept-id "C3628339521-GES_DISC" :provider "GES_DISC"
   :footprint "GNSS radio occultation, 2-point cartesian lines"
-  :mode :shift :t0 "2019-10-01T00:00:00Z" :t1 "2025-07-29T00:00:00Z" :seq-base 9000000000}]
+  :mode :shift :t0 "2019-10-01T00:00:00Z" :t1 "2025-07-29T00:00:00Z" :seq-base 9000000000}
+ ;; Not measured. A copy of the MOD09GA collection under another id, kept in its own index and
+ ;; used only to warm the Elasticsearch JVM (plugin class loading, JIT) after a restart without
+ ;; touching the files of the collections being measured.
+ {:key :warmup :concept-id "C1000000099-LPCLOUD" :provider "LPCLOUD"
+  :clone-of "C2202497474-LPCLOUD" :short-name "MOD09GA_WARMUP"
+  :footprint "copy of MOD09GA, JVM warm-up only"
+  :mode :fixed :t0 "2000-02-24T00:00:00Z" :t1 "2026-11-01T00:00:00Z" :seq-base 4000000000}]

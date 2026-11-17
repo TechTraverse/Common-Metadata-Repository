@@ -96,7 +96,7 @@
 
 (defn gen-umm
   "Synthetic UMM-G map (string keys) number i for collection spec `coll` from real records."
-  [{:keys [mode t0 t1]} reals ^long i]
+  [{:keys [mode t0 t1 short-name]} reals ^long i]
   (let [{:keys [umm]} (nth reals (mod i (count reals)))
         r (rnd i)
         t0 (.truncatedTo (Instant/parse t0) ChronoUnit/DAYS)
@@ -106,6 +106,9 @@
     (cond-> (-> umm
                 (update "GranuleUR" str "_s" i)
                 (update "TemporalExtent" new-temporal day))
+      ;; only for the warm-up clone collection
+      short-name
+      (assoc-in ["CollectionReference" "ShortName"] short-name)
       (= mode :shift)
       (update-in ["SpatialExtent" "HorizontalSpatialDomain" "Geometry"] shift-geometry u))))
 

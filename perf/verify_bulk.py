@@ -49,7 +49,8 @@ def es_doc(cid):
 def main():
     n = int(sys.argv[1]) if len(sys.argv) > 1 else 40
     first = int(sys.argv[2]) if len(sys.argv) > 2 else 0
-    keys = re.findall(r":key :(\w+)", open(os.path.join(HERE, "collections.edn")).read())
+    keys = [k for k in re.findall(r":key :(\w+)", open(os.path.join(HERE, "collections.edn")).read())
+            if k != "warmup"]
     clj(f'(do (load-file "{HERE}/clj/perf_gen.clj") (load-file "{HERE}/clj/perf_load.clj") '
         f'(reset! perf-load/perf-dir "{HERE}") nil)')
     total = bad = 0

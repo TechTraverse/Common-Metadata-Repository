@@ -48,8 +48,9 @@ def main():
     ap.add_argument("--every", type=int, default=25)
     a = ap.parse_args()
     os.makedirs(os.path.join(HERE, "data", "real"), exist_ok=True)
-    colls = re.findall(r':concept-id "([^"]+)" :provider "([^"]+)"',
-                       open(os.path.join(HERE, "collections.edn")).read())
+    colls = [cp for cp in re.findall(r':concept-id "([^"]+)" :provider "([^"]+)"',
+                                     open(os.path.join(HERE, "collections.edn")).read())
+             if os.path.exists(os.path.join(HERE, "data", "harvest", f"{cp[0]}.granules.jsonl"))]
     for cid, prov in colls:
         n = ok = checked = 0
         errs = collections.Counter()

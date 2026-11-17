@@ -29,9 +29,14 @@
   (or (first (filter #(= k (:key %)) (collections)))
       (throw (ex-info (str "unknown collection " k) {}))))
 
-(def reals
+(def read-reals
   (memoize (fn [concept-id]
              (gen/read-real (str @perf-dir "/data/real/" concept-id ".jsonl")))))
+
+(defn reals
+  "Real records for a collection spec (the warm-up clone reuses its source's records)."
+  [coll]
+  (read-reals (or (:clone-of coll) (:concept-id coll))))
 
 (defonce parent-cache (mem-cache/create-in-memory-cache :lru {} {:threshold 2000}))
 
@@ -45,7 +50,7 @@
   "Synthetic granule concepts i in [from,to) for collection key k."
   [k from to]
   (let [coll (coll-spec k)
-        rs (reals (:concept-id coll))]
+        rs (reals coll)]
     (mapv #(gen/gen-concept coll rs %) (range from to))))
 
 (defn elastic-docs
@@ -59,7 +64,7 @@
   [k from to & {:keys [chunk threads] :or {chunk 1000 threads 6}}]
   (let [ctx (indexer-context)
         coll (coll-spec k)
-        rs (reals (:concept-id coll))
+        rs (reals coll)
         pool (Executors/newFixedThreadPool threads)
         done (AtomicLong. 0)
         indexed (AtomicLong. 0)

@@ -1,0 +1,1 @@
+{"status": 200, "wall_ms": 1089.6, "cmr_took": 1087, "hits": 45482, "timed_out": false, "bytes": 212, "es_took": 1074, "es_conn_elapsed": 1080, "es_queries": 3, "shards": 40, "id": "vnp46a1.bigbox.all.ps0", "phase": "cold", "rep": 1, "label": "shared-1M", "rid": "perf-shared-1M-1794908689-1", "es_mem_limit": "6442450944", "ts": "2026-11-17T02:44:50"}

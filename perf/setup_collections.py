@@ -24,8 +24,12 @@ def call(method, url, body=None, headers=None):
 
 def collections():
     txt = open(os.path.join(HERE, "collections.edn")).read()
-    return [dict(concept_id=c, provider=p) for c, p in
-            re.findall(r':concept-id "([^"]+)" :provider "([^"]+)"', txt)]
+    out = []
+    for entry in txt.split("{:key ")[1:]:
+        g = lambda k: (re.search(r':%s "([^"]+)"' % k, entry) or [None, None])[1]
+        out.append(dict(concept_id=g("concept-id"), provider=g("provider"),
+                        clone_of=g("clone-of"), short_name=g("short-name")))
+    return out
 
 
 def main():
@@ -60,8 +64,14 @@ def main():
     failed = 0
     for c in colls:
         item = json.load(open(os.path.join(HERE, "data", "harvest",
-                                           f"{c['concept_id']}.collection.json")))
+                                           f"{c['clone_of'] or c['concept_id']}.collection.json")))
         umm, meta = item["umm"], item["meta"]
+        if c["clone_of"]:   # the JVM warm-up copy
+            umm["ShortName"] = c["short_name"]
+            umm["EntryTitle"] = umm["EntryTitle"] + " (warm-up copy)"
+            umm.pop("DOI", None)
+            umm["DOI"] = {"MissingReason": "Not Applicable"}
+            meta = dict(meta, **{"native-id": meta["native-id"] + "_warmup"})
         ver = umm["MetadataSpecification"]["Version"]
         native = urllib.request.quote(meta["native-id"], safe="")
         dropped = []
