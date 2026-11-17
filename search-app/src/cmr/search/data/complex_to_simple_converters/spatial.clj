@@ -2,6 +2,7 @@
   "Contains converters for spatial condition into the simpler executable conditions"
   (:require
    [clojure.string :as string]
+   [cmr.common.config :refer [defconfig]]
    [cmr.elastic-utils.search.query-transform :as c2s]
    [cmr.elastic-utils.search.es-group-query-conditions :as gc]
    [cmr.common.services.search.query-model :as qm]
@@ -12,11 +13,20 @@
    [cmr.spatial.relations :as sr]
    [cmr.spatial.serialize :as srl]))
 
+(defconfig spatial-script-use-doc-values
+  "When true the spatial script is told to read each document's shapes from the ords-bin binary
+  doc-values field instead of loading the document's _source. Documents indexed before ords-bin
+  existed have no value there and the script falls back to _source for them, so this is safe to
+  turn on before a reindex completes. Default false: read _source, as before."
+  {:default false
+   :type Boolean})
+
 (defn- shape->script-cond
   [shape]
-  (let [ords-info-map (-> (srl/shapes->ords-info-map [shape])
-                          (update-in [:ords-info] #(string/join "," %))
-                          (update-in [:ords] #(string/join "," %)))]
+  (let [ords-info-map (cond-> (-> (srl/shapes->ords-info-map [shape])
+                                  (update-in [:ords-info] #(string/join "," %))
+                                  (update-in [:ords] #(string/join "," %)))
+                        (spatial-script-use-doc-values) (assoc :ords-source "doc-values"))]
     (qm/map->ScriptCondition {:source "spatial"
                               :lang "cmr_spatial"
                               :params ords-info-map})))

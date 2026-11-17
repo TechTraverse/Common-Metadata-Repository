@@ -12,7 +12,25 @@
    [cmr.umm.umm-spatial :as umm-s])
   ;; Must be required for derived calculations
   (:require
-   cmr.spatial.geodetic-ring))
+   cmr.spatial.geodetic-ring)
+  (:import
+   (java.nio ByteBuffer)
+   (java.util Base64)))
+
+(defn ords-info-map->ords-bin
+  "Packs ords-info and ords into one base64 string for the binary doc-values field ords-bin, so
+  the spatial script can read a document's shapes from column storage instead of loading its
+  _source. Layout, big-endian 32-bit integers: the number of ords-info values, the ords-info
+  values, then the ords values, each in their original order. (A numeric doc-values field
+  cannot hold them: Elasticsearch sorts numeric doc values, and the order is the data.)
+  Returns nil when there are no ordinates."
+  [{:keys [ords-info ords]}]
+  (when (and (seq ords-info) (seq ords))
+    (let [buf (ByteBuffer/allocate (* 4 (+ 1 (count ords-info) (count ords))))]
+      (.putInt buf (int (count ords-info)))
+      (doseq [v ords-info] (.putInt buf (int v)))
+      (doseq [v ords] (.putInt buf (int v)))
+      (.encodeToString (Base64/getEncoder) (.array buf)))))
 
 (defn mbr->elastic-attribs
   [prefix {:keys [west north east south]} crosses-antimeridian?]
@@ -85,6 +103,8 @@
                       (mbr->elastic-attribs
                         "lr"  (mbr/round-to-float-map lr false) (mbr/crosses-antimeridian? lr)))]  
     (merge ords-info-map
+           (when-let [ords-bin (ords-info-map->ords-bin ords-info-map)]
+             {:ords-bin ords-bin})
            ;; The bounding rectangles are converted from double to float for storage in Elasticsearch
            ;; This takes up less space in the fielddata cache when using a numeric range filter with
            ;; fielddata execution mode. During conversion from double to float any loss in precision

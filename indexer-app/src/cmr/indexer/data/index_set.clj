@@ -364,7 +364,11 @@
    ;; Each tuple contains the shape type and the number of ordinates
    :ords-info (m/not-indexed (m/stored m/int-field-mapping))
    ;; ords contains longitude latitude pairs (ordinates) of all the shapes
-   :ords (m/not-indexed (m/stored m/int-field-mapping))})
+   :ords (m/not-indexed (m/stored m/int-field-mapping))
+   ;; ords-info and ords packed into one binary doc value (see
+   ;; cmr.indexer.data.concepts.spatial/ords-info-map->ords-bin) so the spatial script can read
+   ;; shapes from column storage without loading _source.
+   :ords-bin (m/doc-values m/binary-field-mapping)})
 
 (declare collection-mapping)
 (defmapping collection-mapping :collection
