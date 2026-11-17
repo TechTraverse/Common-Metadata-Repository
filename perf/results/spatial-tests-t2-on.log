@@ -1,0 +1,14 @@
+cmr.system-int-test.search.granule.granule-spatial-search-test                        tests   6  assertions passed   338  failed 0  errors 0   11.1s 
+cmr.system-int-test.search.granule.granule-shapefile-search-test                      tests   2  assertions passed   122  failed 0  errors 0    4.3s 
+cmr.system-int-test.search.granule.granule-shapefile-simplification-search-test       tests   2  assertions passed    38  failed 0  errors 0    9.6s 
+cmr.system-int-test.search.granule.granule-orbit-search-test                          tests   7  assertions passed   118  failed 0  errors 0    9.4s 
+cmr.system-int-test.search.granule.granule-orbit-jruby-bug-test                       tests   1  assertions passed     3  failed 0  errors 0    1.2s 
+cmr.system-int-test.search.granule.granule-search-orbit-equator-crossing-test         tests   1  assertions passed    41  failed 0  errors 0    1.4s 
+cmr.system-int-test.search.granule.granule-search-test                                tests   8  assertions passed   261  failed 0  errors 0   14.3s 
+cmr.system-int-test.search.granule.granule-temporal-search-test                       tests   1  assertions passed    34  failed 0  errors 0    2.4s 
+cmr.system-int-test.search.granule.granule-sorting-search-test                        tests  12  assertions passed   102  failed 0  errors 0   26.4s 
+cmr.system-int-test.search.granule.granule-search-with-json-query-test                tests   1  assertions passed    27  failed 0  errors 0    2.6s 
+cmr.system-int-test.search.collection.collection-spatial-search-test                  tests   7  assertions passed   325  failed 0  errors 0    9.6s 
+cmr.system-int-test.search.collection.collection-shapefile-search-test                tests   2  assertions passed    54  failed 0  errors 0    3.9s 
+cmr.system-int-test.es-spatial-plugin.spatial-plugin-test                             tests   3  assertions passed     6  failed 0  errors 0    0.4s 
+TOTAL {:test 53, :pass 1469, :fail 0, :error 0}

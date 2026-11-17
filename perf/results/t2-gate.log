@@ -1,0 +1,121 @@
+1_c1000000099_lpcloud: 49,999 documents compared; shape-type/length signatures [(1, 10)]; documents with more than one shape 0
+1_c2076090826_lpcloud: 3,000,000 documents compared; shape-type/length signatures [(3, 4)]; documents with more than one shape 0
+1_c2202497474_lpcloud: 2,999,956 documents compared; shape-type/length signatures [(1, 10)]; documents with more than one shape 0
+1_c2709161906_asf: 2,999,959 documents compared; shape-type/length signatures [(1, 10, 1, 14), (1, 12, 1, 12), (1, 14), (1, 14, 1, 10), (1, 16, 1, 8)]; documents with more than one shape 6,800
+1_c2980666614_laads: 2,999,680 documents compared; shape-type/length signatures [(1, 10)]; documents with more than one shape 0
+1_c3628339521_ges_disc: 3,000,000 documents compared; shape-type/length signatures [(8, 4)]; documents with more than one shape 0
+column check: 15,049,594 documents, 0 mismatches, 0 without an ords-bin value
+proof: box where _source says, switch off: found=True expected=True
+proof: box where _source says, switch on : found=False expected=False
+proof: box where ords-bin says, switch off: found=False expected=False
+proof: box where ords-bin says, switch on : found=True expected=True
+ok   vnp46a1.bigbox.all                 hits off=136426 on=136426 ids compared=2000
+ok   vnp46a1.bigbox.t30                 hits off=850 on=850 ids compared=850
+ok   vnp46a1.box1.all                   hits off=22856 on=22856 ids compared=2000
+ok   vnp46a1.box1.t30                   hits off=149 on=149 ids compared=149
+ok   vnp46a1.point.all                  hits off=4286 on=4286 ids compared=2000
+ok   vnp46a1.point.t30                  hits off=32 on=32 ids compared=32
+ok   vnp46a1.polygon.all                hits off=22856 on=22856 ids compared=2000
+ok   vnp46a1.polygon.t30                hits off=149 on=149 ids compared=149
+ok   vnp46a1.none.all                   hits off=3000000 on=3000000 ids compared=2000
+ok   vnp46a1.none.t30                   hits off=17828 on=17828 ids compared=2000
+ok   mod09ga.bigbox.all                 hits off=127500 on=127500 ids compared=2000
+ok   mod09ga.bigbox.t30                 hits off=424 on=424 ids compared=424
+ok   mod09ga.box1.all                   hits off=18750 on=18750 ids compared=2000
+ok   mod09ga.box1.t30                   hits off=67 on=67 ids compared=67
+ok   mod09ga.point.all                  hits off=12188 on=12188 ids compared=2000
+ok   mod09ga.point.t30                  hits off=41 on=41 ids compared=41
+ok   mod09ga.polygon.all                hits off=18750 on=18750 ids compared=2000
+ok   mod09ga.polygon.t30                hits off=67 on=67 ids compared=67
+ok   mod09ga.none.all                   hits off=3000000 on=3000000 ids compared=2000
+ok   mod09ga.none.t30                   hits off=9637 on=9637 ids compared=2000
+ok   s1bursts.bigbox.all                hits off=189800 on=189800 ids compared=2000
+ok   s1bursts.bigbox.t30                hits off=1309 on=1309 ids compared=1309
+ok   s1bursts.box1.all                  hits off=0 on=0 ids compared=0
+ok   s1bursts.box1.t30                  hits off=0 on=0 ids compared=0
+ok   s1bursts.point.all                 hits off=200 on=200 ids compared=200
+ok   s1bursts.point.t30                 hits off=3 on=3 ids compared=3
+ok   s1bursts.polygon.all               hits off=0 on=0 ids compared=0
+ok   s1bursts.polygon.t30               hits off=0 on=0 ids compared=0
+ok   s1bursts.box1_data.all             hits off=9600 on=9600 ids compared=2000
+ok   s1bursts.box1_data.t30             hits off=76 on=76 ids compared=76
+ok   s1bursts.point_data.all            hits off=600 on=600 ids compared=600
+ok   s1bursts.point_data.t30            hits off=1 on=1 ids compared=1
+ok   s1bursts.polygon_data.all          hits off=10800 on=10800 ids compared=2000
+ok   s1bursts.polygon_data.t30          hits off=83 on=83 ids compared=83
+ok   s1bursts.none.all                  hits off=3000000 on=3000000 ids compared=2000
+ok   s1bursts.none.t30                  hits off=20581 on=20581 ids compared=2000
+ok   ecol2t.bigbox.all                  hits off=536622 on=536622 ids compared=2000
+ok   ecol2t.bigbox.t30                  hits off=5420 on=5420 ids compared=2000
+ok   ecol2t.box1.all                    hits off=2736 on=2736 ids compared=2000
+ok   ecol2t.box1.t30                    hits off=23 on=23 ids compared=23
+ok   ecol2t.point.all                   hits off=2432 on=2432 ids compared=2000
+ok   ecol2t.point.t30                   hits off=23 on=23 ids compared=23
+ok   ecol2t.polygon.all                 hits off=3496 on=3496 ids compared=2000
+ok   ecol2t.polygon.t30                 hits off=32 on=32 ids compared=32
+ok   ecol2t.none.all                    hits off=3000000 on=3000000 ids compared=2000
+ok   ecol2t.none.t30                    hits off=29605 on=29605 ids compared=2000
+ok   gnssro.bigbox.all                  hits off=178976 on=178976 ids compared=2000
+ok   gnssro.bigbox.t30                  hits off=2455 on=2455 ids compared=2000
+ok   gnssro.box1.all                    hits off=1170 on=1170 ids compared=1170
+ok   gnssro.box1.t30                    hits off=18 on=18 ids compared=18
+ok   gnssro.point.all                   hits off=0 on=0 ids compared=0
+ok   gnssro.point.t30                   hits off=0 on=0 ids compared=0
+ok   gnssro.polygon.all                 hits off=1209 on=1209 ids compared=1209
+ok   gnssro.polygon.t30                 hits off=18 on=18 ids compared=18
+ok   gnssro.none.all                    hits off=3000000 on=3000000 ids compared=2000
+ok   gnssro.none.t30                    hits off=42359 on=42359 ids compared=2000
+ok   vnp46a1.polar-north                hits off=187854 on=187854 ids compared=2000
+ok   vnp46a1.polar-south                hits off=242111 on=242111 ids compared=2000
+ok   vnp46a1.pole-point                 hits off=0 on=0 ids compared=0
+ok   vnp46a1.antimeridian-box           hits off=96430 on=96430 ids compared=2000
+ok   vnp46a1.antimeridian-poly          hits off=24286 on=24286 ids compared=2000
+ok   vnp46a1.antimeridian-point         hits off=8572 on=8572 ids compared=2000
+ok   vnp46a1.line                       hits off=108574 on=108574 ids compared=2000
+ok   vnp46a1.circle                     hits off=17144 on=17144 ids compared=2000
+ok   vnp46a1.world                      hits off=3000000 on=3000000 ids compared=2000
+ok   vnp46a1.two-shapes-or              hits off=27142 on=27142 ids compared=2000
+ok   mod09ga.polar-north                hits off=119053 on=119053 ids compared=2000
+ok   mod09ga.polar-south                hits off=69383 on=69383 ids compared=2000
+ok   mod09ga.pole-point                 hits off=24370 on=24370 ids compared=2000
+ok   mod09ga.antimeridian-box           hits off=143436 on=143436 ids compared=2000
+ok   mod09ga.antimeridian-poly          hits off=38439 on=38439 ids compared=2000
+ok   mod09ga.antimeridian-point         hits off=14062 on=14062 ids compared=2000
+ok   mod09ga.line                       hits off=181875 on=181875 ids compared=2000
+ok   mod09ga.circle                     hits off=18750 on=18750 ids compared=2000
+ok   mod09ga.world                      hits off=3000000 on=3000000 ids compared=2000
+ok   mod09ga.two-shapes-or              hits off=30938 on=30938 ids compared=2000
+ok   s1bursts.polar-north               hits off=135900 on=135900 ids compared=2000
+ok   s1bursts.polar-south               hits off=0 on=0 ids compared=0
+ok   s1bursts.pole-point                hits off=0 on=0 ids compared=0
+ok   s1bursts.antimeridian-box          hits off=0 on=0 ids compared=0
+ok   s1bursts.antimeridian-poly         hits off=0 on=0 ids compared=0
+ok   s1bursts.antimeridian-point        hits off=0 on=0 ids compared=0
+ok   s1bursts.line                      hits off=0 on=0 ids compared=0
+ok   s1bursts.circle                    hits off=3000 on=3000 ids compared=2000
+ok   s1bursts.world                     hits off=3000000 on=3000000 ids compared=2000
+ok   s1bursts.two-shapes-or             hits off=200 on=200 ids compared=200
+ok   ecol2t.polar-north                 hits off=0 on=0 ids compared=0
+ok   ecol2t.polar-south                 hits off=0 on=0 ids compared=0
+ok   ecol2t.pole-point                  hits off=0 on=0 ids compared=0
+ok   ecol2t.antimeridian-box            hits off=1812 on=1812 ids compared=1812
+ok   ecol2t.antimeridian-poly           hits off=0 on=0 ids compared=0
+ok   ecol2t.antimeridian-point          hits off=0 on=0 ids compared=0
+ok   ecol2t.line                        hits off=304 on=304 ids compared=304
+ok   ecol2t.circle                      hits off=18088 on=18088 ids compared=2000
+ok   ecol2t.world                       hits off=3000000 on=3000000 ids compared=2000
+ok   ecol2t.two-shapes-or               hits off=5168 on=5168 ids compared=2000
+ok   gnssro.polar-north                 hits off=0 on=0 ids compared=0
+ok   gnssro.polar-south                 hits off=0 on=0 ids compared=0
+ok   gnssro.pole-point                  hits off=0 on=0 ids compared=0
+ok   gnssro.antimeridian-box            hits off=68738 on=68738 ids compared=2000
+ok   gnssro.antimeridian-poly           hits off=21448 on=21448 ids compared=2000
+ok   gnssro.antimeridian-point          hits off=0 on=0 ids compared=0
+ok   gnssro.line                        hits off=27394 on=27394 ids compared=2000
+ok   gnssro.circle                      hits off=0 on=0 ids compared=0
+ok   gnssro.world                       hits off=3000000 on=3000000 ids compared=2000
+ok   gnssro.two-shapes-or               hits off=1170 on=1170 ids compared=1170
+ok   provider-LPCLOUD.bigbox            hits off=345037 on=345037 ids compared=2000
+ok   mod09ga.bigbox.sort-desc           hits off=127500 on=127500 ids compared=2000
+query check: 108 queries, 85 with hits, 0 differing
+GATE PASSED
