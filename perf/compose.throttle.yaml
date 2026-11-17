@@ -1,0 +1,9 @@
+# Storage emulation, not part of the main baseline: caps the granule Elasticsearch container's
+# disk read rate (cgroup io.max on the Docker VM's data disk) to imitate network block storage.
+# usage: GRAN_ES_READ_IOPS=3000 docker compose -f perf/compose.yaml -f perf/compose.throttle.yaml up -d gran-elasticsearch
+services:
+  gran-elasticsearch:
+    blkio_config:
+      device_read_iops:
+        - path: /dev/vda
+          rate: ${GRAN_ES_READ_IOPS:-3000}

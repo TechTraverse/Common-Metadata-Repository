@@ -90,6 +90,18 @@ def es_times(offset):
     return out
 
 
+def io_stat():
+    """(read operations, read bytes) of the granule ES container so far, from its cgroup."""
+    try:
+        out = subprocess.run(["docker", "exec", ES_CONTAINER, "cat", "/sys/fs/cgroup/io.stat"],
+                             capture_output=True, text=True, timeout=20).stdout
+        rios = sum(int(x) for x in re.findall(r"rios=(\d+)", out))
+        rbytes = sum(int(x) for x in re.findall(r"rbytes=(\d+)", out))
+        return rios, rbytes
+    except Exception:
+        return None
+
+
 # ---------------------------------------------------------------- cold reset
 def wait_es():
     while True:
@@ -246,8 +258,12 @@ def cmd_run(a):
         n[0] += 1
         rid = f"perf-{a.label}-{int(time.time())}-{n[0]}"
         off = log_offset()
+        io0 = io_stat() if phase == "cold" else None
         r = search(q["params"], rid)
         t_end = time.time()
+        io1 = io_stat() if phase == "cold" else None
+        if io0 and io1:   # disk reads the container did during this request
+            r.update(read_ops=io1[0] - io0[0], read_bytes=io1[1] - io0[1])
         es = {}
         while time.time() - t_end < 3 and "es_queries" not in es:   # log line is written async
             es = es_times(off).get(rid, {})
