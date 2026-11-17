@@ -16,8 +16,7 @@ done
 curl -s -XPOST localhost:9210/_refresh > /dev/null
 perf/bin/es-mode.sh bench "${GRAN_MEM:-6g}"
 # let background merges finish so every run sees a settled index
-until [ "$(curl -s 'localhost:9210/_cat/thread_pool/force_merge,merge?h=active' | paste -sd+ - | bc)" = "0" ] \
-   && [ "$(curl -s 'localhost:9210/_nodes/stats/indices/merges' | python3 -c 'import json,sys; print(list(json.load(sys.stdin)["nodes"].values())[0]["indices"]["merges"]["current"])')" = "0" ]; do sleep 5; done
+until [ "$(curl -s 'localhost:9210/_nodes/stats/indices/merge' | python3 -c 'import json,sys; print(list(json.load(sys.stdin)["nodes"].values())[0]["indices"]["merges"]["current"])' 2>/dev/null)" = "0" ]; do sleep 5; done
 curl -s 'localhost:9210/_cat/indices?h=index,pri,docs.count,store.size&s=index'
 python3 perf/bench.py candidates --label "$LABEL" --collections "${KEYS[@]}" > "perf/logs/cand-$LABEL.log" 2>&1
 python3 perf/bench.py run --label "$LABEL" --collections "${KEYS[@]}" --cold-repeats "$COLD" --warm-repeats 5 > "perf/logs/run-$LABEL.log" 2>&1
