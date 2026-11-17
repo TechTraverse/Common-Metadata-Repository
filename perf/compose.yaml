@@ -1,0 +1,53 @@
+# External dependencies for the performance baseline: Redis and the two Elasticsearch clusters
+# CMR expects (non-granule on 9211, granule on 9210), both with the cmr_spatial plugin.
+#
+# Differences from dev-system/compose.yaml, all deliberate:
+# - build context is dev-system/resources/elasticsearch (where `cmr install local spatial_plugin`
+#   puts the plugin); the stock file uses context `.` and its COPY of `plugins` cannot resolve.
+# - data lives in named volumes so indexes survive container restarts (needed for cold runs).
+# - the granule cluster has an explicit container memory limit. Under cgroup v2 the page cache
+#   used by the container is charged to it, so GRAN_ES_MEM bounds heap + file cache together.
+#   That is the knob for the memory-to-data ratio.
+# - container names are prefixed cmr-perf- so nothing else on the machine is touched.
+name: cmr-perf
+services:
+  redis:
+    container_name: cmr-perf-redis
+    image: docker.io/redis:7-bullseye
+    ports: ["6379:6379"]
+  elasticsearch:
+    container_name: cmr-perf-es
+    build:
+      context: ../dev-system/resources/elasticsearch
+      dockerfile: Dockerfile.elasticsearch
+    image: cmr-elasticsearch:8.19.17
+    ports: ["9211:9200"]
+    mem_limit: 2g
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - indices.id_field_data.enabled=true
+      - indices.breaker.total.use_real_memory=false
+      - node.name=perf-elastic
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+    volumes: ["es-data:/usr/share/elasticsearch/data"]
+  gran-elasticsearch:
+    container_name: cmr-perf-gran-es
+    build:
+      context: ../dev-system/resources/elasticsearch
+      dockerfile: Dockerfile.elasticsearch
+    image: cmr-elasticsearch:8.19.17
+    ports: ["9210:9200"]
+    mem_limit: ${GRAN_ES_MEM:-6g}
+    cpus: ${GRAN_ES_CPUS:-8}
+    environment:
+      - discovery.type=single-node
+      - xpack.security.enabled=false
+      - indices.id_field_data.enabled=true
+      - indices.breaker.total.use_real_memory=false
+      - node.name=perf-gran-elastic
+      - ES_JAVA_OPTS=-Xms${GRAN_ES_HEAP:-2g} -Xmx${GRAN_ES_HEAP:-2g}
+    volumes: ["gran-es-data:/usr/share/elasticsearch/data"]
+volumes:
+  es-data: {}
+  gran-es-data: {}

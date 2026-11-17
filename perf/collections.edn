@@ -1,0 +1,27 @@
+;; Test collections. Concept ids and provider ids are the production ones so that local queries
+;; are textually the same as the production queries in the brief.
+;;
+;; :mode  how the generator varies position
+;;   :fixed  footprint kept exactly (products on a fixed grid: tiles, bursts; real granules of
+;;           these products repeat the same footprints over time)
+;;   :shift  every ordinate shifted by one random longitude offset per granule, chosen so no
+;;           ordinate leaves [-180,180] (shape and size unchanged; used for products whose
+;;           footprints are not on a fixed grid)
+;; :t0/:t1 range over which synthetic start times are spread uniformly (the real collection's
+;;         temporal range up to the harvest month)
+;; :seq-base first granule concept sequence number used for bulk-loaded synthetic granules
+[{:key :vnp46a1 :concept-id "C2980666614-LAADS" :provider "LAADS"
+  :footprint "10 x 10 degree tiles, 5-point geodetic polygons (labelled 'wide swaths' in the brief)"
+  :mode :fixed :t0 "2012-01-19T00:00:00Z" :t1 "2026-11-01T00:00:00Z" :seq-base 5000000000}
+ {:key :mod09ga :concept-id "C2202497474-LPCLOUD" :provider "LPCLOUD"
+  :footprint "MODIS sinusoidal tiles, 5-point geodetic polygons, 10 deg tall, 10 to 360 deg wide"
+  :mode :fixed :t0 "2000-02-24T00:00:00Z" :t1 "2026-11-01T00:00:00Z" :seq-base 6000000000}
+ {:key :s1bursts :concept-id "C2709161906-ASF" :provider "ASF"
+  :footprint "Sentinel-1 bursts, about 1.0 x 0.35 degree geodetic polygons, mostly 7 points"
+  :mode :fixed :t0 "2014-10-01T00:00:00Z" :t1 "2026-11-01T00:00:00Z" :seq-base 7000000000}
+ {:key :ecol2t :concept-id "C2076090826-LPCLOUD" :provider "LPCLOUD"
+  :footprint "ECOSTRESS tiles, geodetic bounding rectangles"
+  :mode :fixed :t0 "2018-07-09T00:00:00Z" :t1 "2026-11-01T00:00:00Z" :seq-base 8000000000}
+ {:key :gnssro :concept-id "C3628339521-GES_DISC" :provider "GES_DISC"
+  :footprint "GNSS radio occultation, 2-point cartesian lines"
+  :mode :shift :t0 "2019-10-01T00:00:00Z" :t1 "2025-07-29T00:00:00Z" :seq-base 9000000000}]

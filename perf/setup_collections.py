@@ -1,0 +1,101 @@
+#!/usr/bin/env python3
+"""Create the providers, guest-read ACLs and collections in the local CMR through its public
+APIs (ingest 3002, access-control 3011). Safe to re-run: needed again after every dev-system
+restart, because the metadata db is in-memory. Collections keep their production concept ids
+(ingest `Concept-Id` header), so the same id always maps to the same granule index.
+"""
+import json, os, sys, urllib.request, urllib.error, re
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+TOKEN = "mock-echo-system-token"   # dev-system's built-in system token
+
+
+def call(method, url, body=None, headers=None):
+    h = {"Authorization": TOKEN}
+    h.update(headers or {})
+    data = body.encode() if isinstance(body, str) else body
+    req = urllib.request.Request(url, data=data, method=method, headers=h)
+    try:
+        with urllib.request.urlopen(req) as r:
+            return r.status, r.read().decode()
+    except urllib.error.HTTPError as e:
+        return e.code, e.read().decode()
+
+
+def collections():
+    txt = open(os.path.join(HERE, "collections.edn")).read()
+    return [dict(concept_id=c, provider=p) for c, p in
+            re.findall(r':concept-id "([^"]+)" :provider "([^"]+)"', txt)]
+
+
+def main():
+    colls = collections()
+    for prov in sorted({c["provider"] for c in colls}):
+        # Modern provider format (the 4-field form in ingest-app/README.md cannot carry a
+        # consortium). Consortium EOSDIS is required: ingest only accepts StandardProduct
+        # collections from such providers.
+        pbody = json.dumps({
+            "ProviderId": prov, "cmr-only": True, "small": False,
+            "DescriptionOfHolding": "performance test copy",
+            "Organizations": [{"Roles": ["ORIGINATOR"], "ShortName": prov,
+                               "URLValue": "https://example.gov"}],
+            "Administrators": ["admin"],
+            "Consortiums": ["EOSDIS"],
+            "MetadataSpecification": {"Name": "Provider", "Version": "1.0.0",
+                                      "URL": "https://cdn.earthdata.nasa.gov/schemas/provider/v1.0.0"}})
+        st, body = call("POST", "http://localhost:3002/providers", pbody,
+                        {"Content-Type": "application/json"})
+        if st == 409:
+            st, body = call("PUT", f"http://localhost:3002/providers/{prov}", pbody,
+                            {"Content-Type": "application/json"})
+        print("provider", prov, st, body[:120] if st >= 300 else "")
+        acl = {"group_permissions": [{"user_type": "guest", "permissions": ["read"]},
+                                     {"user_type": "registered", "permissions": ["read"]}],
+               "catalog_item_identity": {"name": f"All {prov} holdings", "provider_id": prov,
+                                         "collection_applicable": True,
+                                         "granule_applicable": True}}
+        st, body = call("POST", "http://localhost:3011/acls", json.dumps(acl),
+                        {"Content-Type": "application/json"})
+        print("  acl", st, body[:160])
+    for c in colls:
+        item = json.load(open(os.path.join(HERE, "data", "harvest",
+                                           f"{c['concept_id']}.collection.json")))
+        umm, meta = item["umm"], item["meta"]
+        ver = umm["MetadataSpecification"]["Version"]
+        native = urllib.request.quote(meta["native-id"], safe="")
+        dropped = []
+        while True:
+            st, body = call("PUT",
+                            f"http://localhost:3002/providers/{c['provider']}/collections/{native}",
+                            json.dumps(umm),
+                            {"Content-Type": f"application/vnd.nasa.cmr.umm+json;version={ver}",
+                             "Accept": "application/json",
+                             "Concept-Id": c["concept_id"],
+                             "Cmr-Validate-Keywords": "false"})
+            # dev-system validates RelatedUrls type combinations against its bundled (older)
+            # keyword list, which rejects some combinations production accepts. Collection
+            # RelatedUrls play no part in granule search, so drop the rejected entries.
+            errs = json.loads(body).get("errors", []) if st == 422 else []
+            bad = sorted({tuple(e["path"]) for e in errs
+                          if isinstance(e, dict) and len(e.get("path", [])) >= 2
+                          and e["path"][-2] == "RelatedUrls"}, reverse=True)
+            if not bad:
+                break
+            for path in bad:
+                parent = umm
+                for k in path[:-2]:
+                    parent = parent[k]
+                dropped.append(parent["RelatedUrls"].pop(path[-1])["URL"])
+                if not parent["RelatedUrls"]:
+                    del parent["RelatedUrls"]
+        if dropped:
+            print("  dropped RelatedUrls rejected by local keyword validation:", len(dropped))
+        print("collection", c["concept_id"], umm["ShortName"], st, body[:300])
+    # make the new ACLs and collections visible to search now rather than at the next job run
+    for port in (3003, 3004, 3002, 3011, 3006):
+        call("POST", f"http://localhost:{port}/caches/clear-cache")
+    call("POST", "http://localhost:9211/_refresh")
+
+
+if __name__ == "__main__":
+    main()
