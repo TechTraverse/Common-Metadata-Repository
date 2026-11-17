@@ -57,6 +57,7 @@ def main():
         st, body = call("POST", "http://localhost:3011/acls", json.dumps(acl),
                         {"Content-Type": "application/json"})
         print("  acl", st, body[:160])
+    failed = 0
     for c in colls:
         item = json.load(open(os.path.join(HERE, "data", "harvest",
                                            f"{c['concept_id']}.collection.json")))
@@ -91,10 +92,13 @@ def main():
         if dropped:
             print("  dropped RelatedUrls rejected by local keyword validation:", len(dropped))
         print("collection", c["concept_id"], umm["ShortName"], st, body[:300])
+        failed += st not in (200, 201)
     # make the new ACLs and collections visible to search now rather than at the next job run
     for port in (3003, 3004, 3002, 3011, 3006):
         call("POST", f"http://localhost:{port}/caches/clear-cache")
     call("POST", "http://localhost:9211/_refresh")
+    if failed:
+        sys.exit(f"{failed} collection(s) were not ingested")
 
 
 if __name__ == "__main__":

@@ -22,14 +22,19 @@ services:
       dockerfile: Dockerfile.elasticsearch
     image: cmr-elasticsearch:8.19.17
     ports: ["9211:9200"]
-    mem_limit: 2g
+    mem_limit: 3g
     environment:
       - discovery.type=single-node
       - xpack.security.enabled=false
       - indices.id_field_data.enabled=true
       - indices.breaker.total.use_real_memory=false
       - node.name=perf-elastic
-      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+      # node.processors=4 and 2g heap as CMR's embedded test server uses (see
+      # elastic-utils-lib embedded_elastic_server.clj): Elasticsearch 8 derives its maximum
+      # query clause count from heap and search thread count; with all 16 host CPUs visible
+      # one shapefile integration test fails with HTTP 413.
+      - node.processors=4
+      - ES_JAVA_OPTS=-Xms2g -Xmx2g
     volumes: ["es-data:/usr/share/elasticsearch/data"]
   gran-elasticsearch:
     container_name: cmr-perf-gran-es
@@ -39,13 +44,15 @@ services:
     image: cmr-elasticsearch:8.19.17
     ports: ["9210:9200"]
     mem_limit: ${GRAN_ES_MEM:-6g}
-    cpus: ${GRAN_ES_CPUS:-8}
+    cpus: ${GRAN_ES_PROCS:-4}
     environment:
       - discovery.type=single-node
       - xpack.security.enabled=false
       - indices.id_field_data.enabled=true
       - indices.breaker.total.use_real_memory=false
       - node.name=perf-gran-elastic
+      # 4 = CMR's embedded default. Raise GRAN_ES_PROCS for bulk loading only.
+      - node.processors=${GRAN_ES_PROCS:-4}
       - ES_JAVA_OPTS=-Xms${GRAN_ES_HEAP:-2g} -Xmx${GRAN_ES_HEAP:-2g}
     volumes: ["gran-es-data:/usr/share/elasticsearch/data"]
 volumes:
