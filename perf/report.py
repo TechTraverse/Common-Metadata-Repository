@@ -78,7 +78,7 @@ def table(label):
                   f"{spread(warm.get('es', []))} |")
     # per-candidate cost
     print("\n**Per script-candidate cost** (ES took of the page_size 0 query minus the "
-          "collection-only control, divided by script candidates; queries with at least "
+          "collection-only control of the same phase, divided by script candidates; queries with at least "
           "1,000 script candidates)\n")
     print("| Query | Script cand. | Cold ES ms (median) | Cold µs/candidate | Warm ES ms (median) | "
           "Warm µs/candidate |")
@@ -95,7 +95,8 @@ def table(label):
         cells = []
         for phase in ("cold", "warm"):
             es = a.get((i, phase), {}).get("es", [])
-            base = a.get((ctl, "warm"), {}).get("es", [0])
+            # control of the same phase (cold control exists for the untimed-filter case)
+            base = a.get((ctl, phase), {}).get("es") or a.get((ctl, "warm"), {}).get("es", [0])
             if es:
                 m = statistics.median(es)
                 cells += [f"{round(m):,}", f"{(m - statistics.median(base)) * 1000 / n:,.0f}"]

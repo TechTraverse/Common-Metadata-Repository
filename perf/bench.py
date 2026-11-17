@@ -283,7 +283,7 @@ def main():
     r.add_argument("--label", required=True)
     r.add_argument("--collections", nargs="*")
     r.add_argument("--only", help="regex on query id: run only these")
-    r.add_argument("--cold", default=r"\.ps10$|bigbox\.all\.ps0$",
+    r.add_argument("--cold", default=r"\.ps10$|bigbox\.all\.ps0$|none\.all\.ps0$",
                    help="regex on query id: which queries also get cold samples")
     r.add_argument("--cold-repeats", type=int, default=3)
     r.add_argument("--warm-repeats", type=int, default=7)
