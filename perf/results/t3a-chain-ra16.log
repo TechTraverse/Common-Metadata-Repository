@@ -1,0 +1,10 @@
+16
+ Container cmr-perf-gran-es Started 
+254:0 rbps=131072000 wbps=max riops=3000 wiops=max
+plan ra16 start Wed Nov 18 09:30:12 MST 2026
+plan ra16 done Wed Nov 18 09:31:04 MST 2026
+chain complete Wed Nov 18 09:31:04 MST 2026
+8192
+ Container cmr-perf-gran-es Started 
+gran-es: mem limit 6442450944 bytes, nanoCPUs 4000000000
+emulation removed

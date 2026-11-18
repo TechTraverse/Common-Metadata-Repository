@@ -1,0 +1,24 @@
+{
+ "switch": "on",
+ "captured": [
+  "t3a-requests-on.json"
+ ],
+ "items": [
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "api",
+   "states": [
+    "cold"
+   ],
+   "samples": 1
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "api",
+   "states": [
+    "cold"
+   ],
+   "samples": 1
+  }
+ ]
+}

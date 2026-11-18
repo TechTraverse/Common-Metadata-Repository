@@ -1,0 +1,14 @@
+128
+ Container cmr-perf-gran-es Started 
+254:0 rbps=131072000 wbps=max riops=3000 wiops=max
+plan main start Wed Nov 18 07:59:59 MST 2026
+plan main done Wed Nov 18 08:32:05 MST 2026
+plan q2 start Wed Nov 18 08:32:05 MST 2026
+plan q2 done Wed Nov 18 08:58:47 MST 2026
+plan q4 start Wed Nov 18 08:58:47 MST 2026
+plan q4 done Wed Nov 18 09:28:28 MST 2026
+perf/run_t3a.sh: line 21: syntax error near unexpected token `done'
+8192
+ Container cmr-perf-gran-es Started 
+gran-es: mem limit 6442450944 bytes, nanoCPUs 4000000000
+emulation removed

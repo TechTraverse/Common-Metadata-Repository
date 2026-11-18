@@ -1,0 +1,3 @@
+t3a_diag_copy_m1 {"granules": 3000000, "lucene_docs": 10999200, "store_bytes": 5193568604, "segments": 5, "reindex_seconds": 111}
+t3a_diag_noords_m1 {"granules": 3000000, "lucene_docs": 10999200, "store_bytes": 5968501548, "segments": 5, "reindex_seconds": 128}
+t3a_diag_excl_m1 {"granules": 3000000, "lucene_docs": 10999200, "store_bytes": 6148510159, "segments": 5, "reindex_seconds": 218}

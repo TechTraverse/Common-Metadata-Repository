@@ -1,0 +1,42 @@
+{
+ "vnp46a1.bigbox.all.ps0": {
+  "hits": 136426,
+  "mbr_candidates": 136426,
+  "lr_accepted": 87142,
+  "script_candidates": 49284,
+  "inside_box": 0,
+  "left_for_script": 49284,
+  "mbr_inside_box_all": 33570,
+  "of_which_lr_accepted": 33570
+ },
+ "mod09ga.bigbox.all.ps0": {
+  "hits": 127500,
+  "mbr_candidates": 127500,
+  "lr_accepted": 117188,
+  "script_candidates": 10312,
+  "inside_box": 0,
+  "left_for_script": 10312,
+  "mbr_inside_box_all": 18750,
+  "of_which_lr_accepted": 18750
+ },
+ "s1bursts.bigbox.all.ps0": {
+  "hits": 189800,
+  "mbr_candidates": 189800,
+  "lr_accepted": 188100,
+  "script_candidates": 1700,
+  "inside_box": 0,
+  "left_for_script": 1700,
+  "mbr_inside_box_all": 182600,
+  "of_which_lr_accepted": 182600
+ },
+ "vnp46a1.bigbox.t30.ps0": {
+  "hits": 850,
+  "mbr_candidates": 850,
+  "lr_accepted": 551,
+  "script_candidates": 299,
+  "inside_box": 0,
+  "left_for_script": 299,
+  "mbr_inside_box_all": 224,
+  "of_which_lr_accepted": 224
+ }
+}

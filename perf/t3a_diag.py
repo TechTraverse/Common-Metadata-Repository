@@ -91,4 +91,6 @@ def build(suffix="", merge_to=None):
 if __name__ == "__main__":
     {"build": lambda: build(),
      "build-merged": lambda: build(f"_m{sys.argv[2]}", int(sys.argv[2])),
-     "delete": lambda: print(http("DELETE", "/t3a_diag_*"))}[sys.argv[1]]()
+     # by name: the cluster refuses wildcard deletes (action.destructive_requires_name)
+     "delete": lambda: [print(n, http("DELETE", f"/{n}")) for n in
+                        [c + s for c in COPIES for s in ("", "_m1")]]}[sys.argv[1]]()
