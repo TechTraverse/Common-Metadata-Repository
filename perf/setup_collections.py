@@ -60,6 +60,15 @@ def main():
                                          "granule_applicable": True}}
         st, body = call("POST", "http://localhost:3011/acls", json.dumps(acl),
                         {"Content-Type": "application/json"})
+        if st == 409:
+            # Already in the metadata db. Re-save it so it is re-indexed with a higher version:
+            # after start-cmr.sh empties the acls index, Elasticsearch still remembers the
+            # deleted documents' versions for a minute and silently drops same-version writes,
+            # which leaves guests without read access and every granule search at 0 hits.
+            m = re.search(r"\[(ACL\d+-CMR)\]", body)
+            if m:
+                st, body = call("PUT", f"http://localhost:3011/acls/{m.group(1)}", json.dumps(acl),
+                                {"Content-Type": "application/json"})
         print("  acl", st, body[:160])
     failed = 0
     for c in colls:
