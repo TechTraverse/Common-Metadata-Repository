@@ -1,0 +1,140 @@
+{
+ "switch": "on",
+ "captured": [
+  "t3a-requests-on.json"
+ ],
+ "items": [
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "vnp46a1.bigbox.all.ps0",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "mod09ga.bigbox.all.ps10",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "mod09ga.bigbox.all.ps0",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "mod09ga.point.all.ps10",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "mod09ga.point.all.ps0",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "s1bursts.bigbox.all.ps10",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "s1bursts.bigbox.all.ps0",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps0",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  },
+  {
+   "id": "vnp46a1.none.all.ps0",
+   "mode": "api",
+   "states": [
+    "cold",
+    "swarm",
+    "warm"
+   ],
+   "samples": 3,
+   "warm_repeats": 3
+  }
+ ]
+}

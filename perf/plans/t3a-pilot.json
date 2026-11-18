@@ -1,0 +1,2 @@
+{"switch": "on", "captured": ["t3a-requests-on.json"],
+ "items": [{"id": "vnp46a1.bigbox.all.ps10", "mode": "api", "states": ["cold", "swarm", "warm"], "samples": 1, "warm_repeats": 1}]}

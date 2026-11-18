@@ -1,0 +1,7 @@
+1_c1000000099_lpcloud: granules 50,000; checked 50,000; mismatches 0; without ords-bin 0; old paging covered 49,999, skipped 1 (examples G4000018485-LPCLOUD)
+1_c2076090826_lpcloud: granules 3,000,000; checked 3,000,000; mismatches 0; without ords-bin 0; old paging covered 3,000,000, skipped 0
+1_c2202497474_lpcloud: granules 3,000,000; checked 3,000,000; mismatches 0; without ords-bin 0; old paging covered 2,999,956, skipped 44 (examples G6000110721-LPCLOUD, G6000164917-LPCLOUD, G6000172478-LPCLOUD)
+1_c2709161906_asf: granules 3,000,000; checked 3,000,000; mismatches 0; without ords-bin 0; old paging covered 2,999,959, skipped 41 (examples G7000805915-ASF, G7000820142-ASF, G7000834546-ASF)
+1_c2980666614_laads: granules 3,000,000; checked 3,000,000; mismatches 0; without ords-bin 0; old paging covered 2,999,680, skipped 320 (examples G5000000311-LAADS, G5000024609-LAADS, G5000029668-LAADS)
+1_c3628339521_ges_disc: granules 3,000,000; checked 3,000,000; mismatches 0; without ords-bin 0; old paging covered 3,000,000, skipped 0
+complete column check: {"granules": 15050000, "checked": 15050000, "bad": 0, "nobin": 0, "old_skipped": 406} PASSED

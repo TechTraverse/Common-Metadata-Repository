@@ -1,0 +1,1510 @@
+{
+ "vnp46a1.none.all.ps10": {
+  "index": "1_c2980666614_laads",
+  "body": {
+   "from": 0,
+   "size": 10,
+   "timeout": "170s",
+   "query": {
+    "bool": {
+     "must": [
+      {
+       "match_all": {
+        "boost": 1.0
+       }
+      }
+     ],
+     "filter": [
+      {
+       "term": {
+        "collection-concept-id-doc-values": {
+         "value": "C2980666614-LAADS"
+        }
+       }
+      }
+     ],
+     "boost": 1.0
+    }
+   },
+   "version": true,
+   "_source": {
+    "includes": [
+     "granule-ur",
+     "collection-concept-id-doc-values",
+     "update-time",
+     "entry-title",
+     "producer-gran-id",
+     "size-doc-values",
+     "metadata-format",
+     "provider-id-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values",
+     "atom-links",
+     "orbit-asc-crossing-lon-doc-values",
+     "start-lat",
+     "start-direction",
+     "end-lat",
+     "end-direction",
+     "orbit-calculated-spatial-domains-json",
+     "downloadable",
+     "browsable",
+     "day-night-doc-values",
+     "cloud-cover-doc-values",
+     "coordinate-system",
+     "ords-info",
+     "ords",
+     "provider-id-doc-values",
+     "collection-concept-id-doc-values",
+     "access-value-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values"
+    ],
+    "excludes": []
+   },
+   "sort": [
+    {
+     "provider-id-lowercase-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "start-date-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "concept-seq-id-long": {
+      "order": "asc"
+     }
+    }
+   ],
+   "track_total_hits": 2147483647
+  },
+  "hits_api": 3000000,
+  "switch": "off",
+  "shards_logged": 5
+ },
+ "vnp46a1.point.all.ps10": {
+  "index": "1_c2980666614_laads",
+  "body": {
+   "from": 0,
+   "size": 10,
+   "timeout": "170s",
+   "query": {
+    "bool": {
+     "must": [
+      {
+       "match_all": {
+        "boost": 1.0
+       }
+      }
+     ],
+     "filter": [
+      {
+       "bool": {
+        "must": [
+         {
+          "term": {
+           "collection-concept-id-doc-values": {
+            "value": "C2980666614-LAADS"
+           }
+          }
+         },
+         {
+          "bool": {
+           "must": [
+            {
+             "range": {
+              "mbr-north-doc-values": {
+               "gte": 48.0,
+               "lte": 90.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "range": {
+              "mbr-south-doc-values": {
+               "gte": -90.0,
+               "lte": 48.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "term": {
+                    "mbr-crosses-antimeridian": {
+                     "value": true
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "range": {
+                       "mbr-west-doc-values": {
+                        "gte": -180,
+                        "lte": 2.0,
+                        "boost": 1.0
+                       }
+                      }
+                     },
+                     {
+                      "range": {
+                       "mbr-east-doc-values": {
+                        "gte": 2.0,
+                        "lte": 180,
+                        "boost": 1.0
+                       }
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "mbr-west-doc-values": {
+                     "gte": -180,
+                     "lte": 2.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "mbr-east-doc-values": {
+                     "gte": 2.0,
+                     "lte": 180,
+                     "boost": 1.0
+                    }
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "lr-north-doc-values": {
+                     "gte": 48.0,
+                     "lte": 90.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "lr-south-doc-values": {
+                     "gte": -90.0,
+                     "lte": 48.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "term": {
+                          "lr-crosses-antimeridian": {
+                           "value": true
+                          }
+                         }
+                        },
+                        {
+                         "bool": {
+                          "should": [
+                           {
+                            "range": {
+                             "lr-west-doc-values": {
+                              "gte": -180,
+                              "lte": 2.0,
+                              "boost": 1.0
+                             }
+                            }
+                           },
+                           {
+                            "range": {
+                             "lr-east-doc-values": {
+                              "gte": 2.0,
+                              "lte": 180,
+                              "boost": 1.0
+                             }
+                            }
+                           }
+                          ],
+                          "minimum_should_match": "1",
+                          "boost": 1.0
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     },
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "range": {
+                          "lr-west-doc-values": {
+                           "gte": -180,
+                           "lte": 2.0,
+                           "boost": 1.0
+                          }
+                         }
+                        },
+                        {
+                         "range": {
+                          "lr-east-doc-values": {
+                           "gte": 2.0,
+                           "lte": 180,
+                           "boost": 1.0
+                          }
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "script": {
+                 "script": {
+                  "source": "spatial",
+                  "lang": "cmr_spatial",
+                  "params": {
+                   "ords-info": "4,2",
+                   "ords": "20000000,480000000"
+                  }
+                 },
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            }
+           ],
+           "boost": 1.0
+          }
+         }
+        ],
+        "boost": 1.0
+       }
+      }
+     ],
+     "boost": 1.0
+    }
+   },
+   "version": true,
+   "_source": {
+    "includes": [
+     "granule-ur",
+     "collection-concept-id-doc-values",
+     "update-time",
+     "entry-title",
+     "producer-gran-id",
+     "size-doc-values",
+     "metadata-format",
+     "provider-id-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values",
+     "atom-links",
+     "orbit-asc-crossing-lon-doc-values",
+     "start-lat",
+     "start-direction",
+     "end-lat",
+     "end-direction",
+     "orbit-calculated-spatial-domains-json",
+     "downloadable",
+     "browsable",
+     "day-night-doc-values",
+     "cloud-cover-doc-values",
+     "coordinate-system",
+     "ords-info",
+     "ords",
+     "provider-id-doc-values",
+     "collection-concept-id-doc-values",
+     "access-value-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values"
+    ],
+    "excludes": []
+   },
+   "sort": [
+    {
+     "provider-id-lowercase-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "start-date-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "concept-seq-id-long": {
+      "order": "asc"
+     }
+    }
+   ],
+   "track_total_hits": 2147483647
+  },
+  "hits_api": 4286,
+  "switch": "off",
+  "shards_logged": 5
+ },
+ "vnp46a1.bigbox.t30.ps10": {
+  "index": "1_c2980666614_laads",
+  "body": {
+   "from": 0,
+   "size": 10,
+   "timeout": "170s",
+   "query": {
+    "bool": {
+     "must": [
+      {
+       "match_all": {
+        "boost": 1.0
+       }
+      }
+     ],
+     "filter": [
+      {
+       "bool": {
+        "must": [
+         {
+          "term": {
+           "collection-concept-id-doc-values": {
+            "value": "C2980666614-LAADS"
+           }
+          }
+         },
+         {
+          "bool": {
+           "must": [
+            {
+             "range": {
+              "mbr-north-doc-values": {
+               "gte": -25.0,
+               "lte": 90.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "range": {
+              "mbr-south-doc-values": {
+               "gte": -90.0,
+               "lte": 5.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "term": {
+                    "mbr-crosses-antimeridian": {
+                     "value": true
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "range": {
+                       "mbr-west-doc-values": {
+                        "gte": -180,
+                        "lte": -40.0,
+                        "boost": 1.0
+                       }
+                      }
+                     },
+                     {
+                      "range": {
+                       "mbr-east-doc-values": {
+                        "gte": -80.0,
+                        "lte": 180,
+                        "boost": 1.0
+                       }
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "mbr-west-doc-values": {
+                     "gte": -180,
+                     "lte": -40.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "mbr-east-doc-values": {
+                     "gte": -80.0,
+                     "lte": 180,
+                     "boost": 1.0
+                    }
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "lr-north-doc-values": {
+                     "gte": -25.0,
+                     "lte": 90.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "lr-south-doc-values": {
+                     "gte": -90.0,
+                     "lte": 5.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "term": {
+                          "lr-crosses-antimeridian": {
+                           "value": true
+                          }
+                         }
+                        },
+                        {
+                         "bool": {
+                          "should": [
+                           {
+                            "range": {
+                             "lr-west-doc-values": {
+                              "gte": -180,
+                              "lte": -40.0,
+                              "boost": 1.0
+                             }
+                            }
+                           },
+                           {
+                            "range": {
+                             "lr-east-doc-values": {
+                              "gte": -80.0,
+                              "lte": 180,
+                              "boost": 1.0
+                             }
+                            }
+                           }
+                          ],
+                          "minimum_should_match": "1",
+                          "boost": 1.0
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     },
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "range": {
+                          "lr-west-doc-values": {
+                           "gte": -180,
+                           "lte": -40.0,
+                           "boost": 1.0
+                          }
+                         }
+                        },
+                        {
+                         "range": {
+                          "lr-east-doc-values": {
+                           "gte": -80.0,
+                           "lte": 180,
+                           "boost": 1.0
+                          }
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "script": {
+                 "script": {
+                  "source": "spatial",
+                  "lang": "cmr_spatial",
+                  "params": {
+                   "ords-info": "3,4",
+                   "ords": "-800000000,50000000,-400000000,-250000000"
+                  }
+                 },
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            }
+           ],
+           "boost": 1.0
+          }
+         },
+         {
+          "bool": {
+           "must": [
+            {
+             "exists": {
+              "field": "start-date-doc-values",
+              "boost": 1.0
+             }
+            },
+            {
+             "range": {
+              "start-date-doc-values": {
+               "gte": "1582-10-15T00:00:00-0000",
+               "lte": "2020-07-01T00:00:00.000-0000",
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must_not": [
+                  {
+                   "exists": {
+                    "field": "end-date-doc-values",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "range": {
+                 "end-date-doc-values": {
+                  "gte": "2020-06-01T00:00:00.000-0000",
+                  "boost": 1.0
+                 }
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            }
+           ],
+           "boost": 1.0
+          }
+         }
+        ],
+        "boost": 1.0
+       }
+      }
+     ],
+     "boost": 1.0
+    }
+   },
+   "version": true,
+   "_source": {
+    "includes": [
+     "granule-ur",
+     "collection-concept-id-doc-values",
+     "update-time",
+     "entry-title",
+     "producer-gran-id",
+     "size-doc-values",
+     "metadata-format",
+     "provider-id-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values",
+     "atom-links",
+     "orbit-asc-crossing-lon-doc-values",
+     "start-lat",
+     "start-direction",
+     "end-lat",
+     "end-direction",
+     "orbit-calculated-spatial-domains-json",
+     "downloadable",
+     "browsable",
+     "day-night-doc-values",
+     "cloud-cover-doc-values",
+     "coordinate-system",
+     "ords-info",
+     "ords",
+     "provider-id-doc-values",
+     "collection-concept-id-doc-values",
+     "access-value-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values"
+    ],
+    "excludes": []
+   },
+   "sort": [
+    {
+     "provider-id-lowercase-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "start-date-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "concept-seq-id-long": {
+      "order": "asc"
+     }
+    }
+   ],
+   "track_total_hits": 2147483647
+  },
+  "hits_api": 850,
+  "switch": "off",
+  "shards_logged": 5
+ },
+ "vnp46a1.none.all.ps0": {
+  "index": "1_c2980666614_laads",
+  "body": {
+   "from": 0,
+   "size": 0,
+   "timeout": "170s",
+   "query": {
+    "bool": {
+     "must": [
+      {
+       "match_all": {
+        "boost": 1.0
+       }
+      }
+     ],
+     "filter": [
+      {
+       "term": {
+        "collection-concept-id-doc-values": {
+         "value": "C2980666614-LAADS"
+        }
+       }
+      }
+     ],
+     "boost": 1.0
+    }
+   },
+   "version": true,
+   "_source": {
+    "includes": [
+     "granule-ur",
+     "collection-concept-id-doc-values",
+     "update-time",
+     "entry-title",
+     "producer-gran-id",
+     "size-doc-values",
+     "metadata-format",
+     "provider-id-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values",
+     "atom-links",
+     "orbit-asc-crossing-lon-doc-values",
+     "start-lat",
+     "start-direction",
+     "end-lat",
+     "end-direction",
+     "orbit-calculated-spatial-domains-json",
+     "downloadable",
+     "browsable",
+     "day-night-doc-values",
+     "cloud-cover-doc-values",
+     "coordinate-system",
+     "ords-info",
+     "ords",
+     "provider-id-doc-values",
+     "collection-concept-id-doc-values",
+     "access-value-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values"
+    ],
+    "excludes": []
+   },
+   "sort": [
+    {
+     "provider-id-lowercase-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "start-date-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "concept-seq-id-long": {
+      "order": "asc"
+     }
+    }
+   ],
+   "track_total_hits": 2147483647
+  },
+  "hits_api": 3000000,
+  "switch": "off",
+  "shards_logged": 5
+ },
+ "vnp46a1.point.all.ps0": {
+  "index": "1_c2980666614_laads",
+  "body": {
+   "from": 0,
+   "size": 0,
+   "timeout": "170s",
+   "query": {
+    "bool": {
+     "must": [
+      {
+       "match_all": {
+        "boost": 1.0
+       }
+      }
+     ],
+     "filter": [
+      {
+       "bool": {
+        "must": [
+         {
+          "term": {
+           "collection-concept-id-doc-values": {
+            "value": "C2980666614-LAADS"
+           }
+          }
+         },
+         {
+          "bool": {
+           "must": [
+            {
+             "range": {
+              "mbr-north-doc-values": {
+               "gte": 48.0,
+               "lte": 90.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "range": {
+              "mbr-south-doc-values": {
+               "gte": -90.0,
+               "lte": 48.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "term": {
+                    "mbr-crosses-antimeridian": {
+                     "value": true
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "range": {
+                       "mbr-west-doc-values": {
+                        "gte": -180,
+                        "lte": 2.0,
+                        "boost": 1.0
+                       }
+                      }
+                     },
+                     {
+                      "range": {
+                       "mbr-east-doc-values": {
+                        "gte": 2.0,
+                        "lte": 180,
+                        "boost": 1.0
+                       }
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "mbr-west-doc-values": {
+                     "gte": -180,
+                     "lte": 2.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "mbr-east-doc-values": {
+                     "gte": 2.0,
+                     "lte": 180,
+                     "boost": 1.0
+                    }
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "lr-north-doc-values": {
+                     "gte": 48.0,
+                     "lte": 90.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "lr-south-doc-values": {
+                     "gte": -90.0,
+                     "lte": 48.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "term": {
+                          "lr-crosses-antimeridian": {
+                           "value": true
+                          }
+                         }
+                        },
+                        {
+                         "bool": {
+                          "should": [
+                           {
+                            "range": {
+                             "lr-west-doc-values": {
+                              "gte": -180,
+                              "lte": 2.0,
+                              "boost": 1.0
+                             }
+                            }
+                           },
+                           {
+                            "range": {
+                             "lr-east-doc-values": {
+                              "gte": 2.0,
+                              "lte": 180,
+                              "boost": 1.0
+                             }
+                            }
+                           }
+                          ],
+                          "minimum_should_match": "1",
+                          "boost": 1.0
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     },
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "range": {
+                          "lr-west-doc-values": {
+                           "gte": -180,
+                           "lte": 2.0,
+                           "boost": 1.0
+                          }
+                         }
+                        },
+                        {
+                         "range": {
+                          "lr-east-doc-values": {
+                           "gte": 2.0,
+                           "lte": 180,
+                           "boost": 1.0
+                          }
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "script": {
+                 "script": {
+                  "source": "spatial",
+                  "lang": "cmr_spatial",
+                  "params": {
+                   "ords-info": "4,2",
+                   "ords": "20000000,480000000"
+                  }
+                 },
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            }
+           ],
+           "boost": 1.0
+          }
+         }
+        ],
+        "boost": 1.0
+       }
+      }
+     ],
+     "boost": 1.0
+    }
+   },
+   "version": true,
+   "_source": {
+    "includes": [
+     "granule-ur",
+     "collection-concept-id-doc-values",
+     "update-time",
+     "entry-title",
+     "producer-gran-id",
+     "size-doc-values",
+     "metadata-format",
+     "provider-id-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values",
+     "atom-links",
+     "orbit-asc-crossing-lon-doc-values",
+     "start-lat",
+     "start-direction",
+     "end-lat",
+     "end-direction",
+     "orbit-calculated-spatial-domains-json",
+     "downloadable",
+     "browsable",
+     "day-night-doc-values",
+     "cloud-cover-doc-values",
+     "coordinate-system",
+     "ords-info",
+     "ords",
+     "provider-id-doc-values",
+     "collection-concept-id-doc-values",
+     "access-value-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values"
+    ],
+    "excludes": []
+   },
+   "sort": [
+    {
+     "provider-id-lowercase-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "start-date-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "concept-seq-id-long": {
+      "order": "asc"
+     }
+    }
+   ],
+   "track_total_hits": 2147483647
+  },
+  "hits_api": 4286,
+  "switch": "off",
+  "shards_logged": 5
+ },
+ "vnp46a1.bigbox.t30.ps0": {
+  "index": "1_c2980666614_laads",
+  "body": {
+   "from": 0,
+   "size": 0,
+   "timeout": "170s",
+   "query": {
+    "bool": {
+     "must": [
+      {
+       "match_all": {
+        "boost": 1.0
+       }
+      }
+     ],
+     "filter": [
+      {
+       "bool": {
+        "must": [
+         {
+          "term": {
+           "collection-concept-id-doc-values": {
+            "value": "C2980666614-LAADS"
+           }
+          }
+         },
+         {
+          "bool": {
+           "must": [
+            {
+             "range": {
+              "mbr-north-doc-values": {
+               "gte": -25.0,
+               "lte": 90.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "range": {
+              "mbr-south-doc-values": {
+               "gte": -90.0,
+               "lte": 5.0,
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "term": {
+                    "mbr-crosses-antimeridian": {
+                     "value": true
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "range": {
+                       "mbr-west-doc-values": {
+                        "gte": -180,
+                        "lte": -40.0,
+                        "boost": 1.0
+                       }
+                      }
+                     },
+                     {
+                      "range": {
+                       "mbr-east-doc-values": {
+                        "gte": -80.0,
+                        "lte": 180,
+                        "boost": 1.0
+                       }
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "mbr-west-doc-values": {
+                     "gte": -180,
+                     "lte": -40.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "mbr-east-doc-values": {
+                     "gte": -80.0,
+                     "lte": 180,
+                     "boost": 1.0
+                    }
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must": [
+                  {
+                   "range": {
+                    "lr-north-doc-values": {
+                     "gte": -25.0,
+                     "lte": 90.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "range": {
+                    "lr-south-doc-values": {
+                     "gte": -90.0,
+                     "lte": 5.0,
+                     "boost": 1.0
+                    }
+                   }
+                  },
+                  {
+                   "bool": {
+                    "should": [
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "term": {
+                          "lr-crosses-antimeridian": {
+                           "value": true
+                          }
+                         }
+                        },
+                        {
+                         "bool": {
+                          "should": [
+                           {
+                            "range": {
+                             "lr-west-doc-values": {
+                              "gte": -180,
+                              "lte": -40.0,
+                              "boost": 1.0
+                             }
+                            }
+                           },
+                           {
+                            "range": {
+                             "lr-east-doc-values": {
+                              "gte": -80.0,
+                              "lte": 180,
+                              "boost": 1.0
+                             }
+                            }
+                           }
+                          ],
+                          "minimum_should_match": "1",
+                          "boost": 1.0
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     },
+                     {
+                      "bool": {
+                       "must": [
+                        {
+                         "range": {
+                          "lr-west-doc-values": {
+                           "gte": -180,
+                           "lte": -40.0,
+                           "boost": 1.0
+                          }
+                         }
+                        },
+                        {
+                         "range": {
+                          "lr-east-doc-values": {
+                           "gte": -80.0,
+                           "lte": 180,
+                           "boost": 1.0
+                          }
+                         }
+                        }
+                       ],
+                       "boost": 1.0
+                      }
+                     }
+                    ],
+                    "minimum_should_match": "1",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "script": {
+                 "script": {
+                  "source": "spatial",
+                  "lang": "cmr_spatial",
+                  "params": {
+                   "ords-info": "3,4",
+                   "ords": "-800000000,50000000,-400000000,-250000000"
+                  }
+                 },
+                 "boost": 1.0
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            }
+           ],
+           "boost": 1.0
+          }
+         },
+         {
+          "bool": {
+           "must": [
+            {
+             "exists": {
+              "field": "start-date-doc-values",
+              "boost": 1.0
+             }
+            },
+            {
+             "range": {
+              "start-date-doc-values": {
+               "gte": "1582-10-15T00:00:00-0000",
+               "lte": "2020-07-01T00:00:00.000-0000",
+               "boost": 1.0
+              }
+             }
+            },
+            {
+             "bool": {
+              "should": [
+               {
+                "bool": {
+                 "must_not": [
+                  {
+                   "exists": {
+                    "field": "end-date-doc-values",
+                    "boost": 1.0
+                   }
+                  }
+                 ],
+                 "boost": 1.0
+                }
+               },
+               {
+                "range": {
+                 "end-date-doc-values": {
+                  "gte": "2020-06-01T00:00:00.000-0000",
+                  "boost": 1.0
+                 }
+                }
+               }
+              ],
+              "minimum_should_match": "1",
+              "boost": 1.0
+             }
+            }
+           ],
+           "boost": 1.0
+          }
+         }
+        ],
+        "boost": 1.0
+       }
+      }
+     ],
+     "boost": 1.0
+    }
+   },
+   "version": true,
+   "_source": {
+    "includes": [
+     "granule-ur",
+     "collection-concept-id-doc-values",
+     "update-time",
+     "entry-title",
+     "producer-gran-id",
+     "size-doc-values",
+     "metadata-format",
+     "provider-id-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values",
+     "atom-links",
+     "orbit-asc-crossing-lon-doc-values",
+     "start-lat",
+     "start-direction",
+     "end-lat",
+     "end-direction",
+     "orbit-calculated-spatial-domains-json",
+     "downloadable",
+     "browsable",
+     "day-night-doc-values",
+     "cloud-cover-doc-values",
+     "coordinate-system",
+     "ords-info",
+     "ords",
+     "provider-id-doc-values",
+     "collection-concept-id-doc-values",
+     "access-value-doc-values",
+     "start-date-doc-values",
+     "end-date-doc-values"
+    ],
+    "excludes": []
+   },
+   "sort": [
+    {
+     "provider-id-lowercase-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "start-date-doc-values": {
+      "order": "asc"
+     }
+    },
+    {
+     "concept-seq-id-long": {
+      "order": "asc"
+     }
+    }
+   ],
+   "track_total_hits": 2147483647
+  },
+  "hits_api": 850,
+  "switch": "off",
+  "shards_logged": 5
+ }
+}
