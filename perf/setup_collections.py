@@ -32,8 +32,18 @@ def collections():
     return out
 
 
+def indexed_acls(providers):
+    """Number of providers whose catalog-item ACL access control can find (i.e. is indexed)."""
+    n = 0
+    for prov in providers:
+        st, body = call("GET", f"http://localhost:3011/acls?provider={prov}&identity_type=catalog_item")
+        n += st == 200 and json.loads(body).get("hits", 0) >= 1
+    return n
+
+
 def main():
     colls = collections()
+    acls = {}   # provider -> (concept id, body), for the re-save check at the end
     for prov in sorted({c["provider"] for c in colls}):
         # Modern provider format (the 4-field form in ingest-app/README.md cannot carry a
         # consortium). Consortium EOSDIS is required: ingest only accepts StandardProduct
@@ -70,6 +80,9 @@ def main():
                 st, body = call("PUT", f"http://localhost:3011/acls/{m.group(1)}", json.dumps(acl),
                                 {"Content-Type": "application/json"})
         print("  acl", st, body[:160])
+        m = re.search(r"(ACL\d+-CMR)", body)
+        if m:
+            acls[prov] = (m.group(1), json.dumps(acl))
     failed = 0
     for c in colls:
         item = json.load(open(os.path.join(HERE, "data", "harvest",
@@ -116,6 +129,29 @@ def main():
     for port in (3003, 3004, 3002, 3011, 3006):
         call("POST", f"http://localhost:{port}/caches/clear-cache")
     call("POST", "http://localhost:9211/_refresh")
+    # Access control can silently fail to index the ACLs: after start-cmr.sh empties the acls
+    # index, Elasticsearch keeps the deleted documents' versions for 60 s (index.gc_deletes) and
+    # drops any write at an equal or lower version. If the previous session left an ACL at
+    # revision 2, saves at revisions 1 and 2 are both dropped and guests see 0 granules.
+    # So check, and re-save with a higher revision after the tombstones have expired.
+    for attempt in range(1, 5):
+        n = indexed_acls(acls)
+        if n >= len(acls):
+            print(f"ACLs indexed: {n}")
+            break
+        print(f"ACLs indexed: {n} of {len(acls)}; waiting 65 s for Elasticsearch's delete "
+              f"tombstones to expire, then re-saving (attempt {attempt})", flush=True)
+        import time
+        time.sleep(65)
+        for prov, (cid, body) in acls.items():
+            st, b = call("PUT", f"http://localhost:3011/acls/{cid}", body,
+                         {"Content-Type": "application/json"})
+            print("  acl", prov, st, b[:120])
+        call("POST", "http://localhost:3011/caches/clear-cache")
+        call("POST", "http://localhost:3003/caches/clear-cache")
+        call("POST", "http://localhost:9211/_refresh")
+    else:
+        sys.exit("ACLs still not indexed; guest searches will return 0 granules")
     if failed:
         sys.exit(f"{failed} collection(s) were not ingested")
 
