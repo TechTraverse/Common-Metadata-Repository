@@ -1,0 +1,138 @@
+Custom user.clj loaded.
+Reflection warning, com/gfredericks/test/chuck/generators.cljc:228:12 - call to static method scalb on java.lang.Math can't be resolved (argument types: unknown, unknown).
+WARNING: update-keys already refers to: #'clojure.core/update-keys in namespace: io.aviso.exception, being replaced by: #'io.aviso.exception/update-keys
+Reflection warning, clojure/tools/reader.clj:1025:74 - call to method setLength can't be resolved (target class is unknown).
+Reflection warning, clojure/tools/reader.clj:1030:74 - call to method setLength can't be resolved (target class is unknown).
+WARNING: abs already refers to: #'clojure.core/abs in namespace: taoensso.encore, being replaced by: #'taoensso.encore/abs
+Reflection warning, hiccup/util.clj:78:19 - call to static method encode on java.net.URLEncoder can't be resolved (argument types: java.lang.String, unknown).
+Reflection warning, cmr/common/util.clj:491:26 - call to static method isDigit on java.lang.Character can't be resolved (argument types: unknown).
+Reflection warning, cmr/common/util.clj:493:26 - call to static method isDigit on java.lang.Character can't be resolved (argument types: unknown).
+Reflection warning, cmr/common/util.clj:1060:35 - call to method decode on java.util.Base64$Decoder can't be resolved (argument types: unknown).
+Reflection warning, cmr/common/util.clj:1060:26 - call to java.lang.String ctor can't be resolved.
+Reflection warning, cmr/spatial/points_validation_helpers.clj:25:43 - call to static method inc on primitive_math.Primitives can't be resolved (argument types: java.lang.Object).
+Reflection warning, cmr/spatial/points_validation_helpers.clj:25:43 - call to static method inc on primitive_math.Primitives can't be resolved (argument types: unknown).
+Reflection warning, clojure/data/xml.clj:337:17 - call to method createXMLStreamReader can't be resolved (target class is unknown).
+Reflection warning, cmr/common/xml.clj:206:18 - call to method newSchema can't be resolved (target class is unknown).
+Reflection warning, cmr/common/xml.clj:210:20 - call to method newSchema can't be resolved (target class is unknown).
+Reflection warning, cmr/common/xml.clj:211:20 - reference to field newSAXParser can't be resolved.
+Reflection warning, cmr/common/xml.clj:212:20 - reference to field getXMLReader can't be resolved.
+Reflection warning, cmr/common/xml.clj:215:11 - call to method setEntityResolver can't be resolved (target class is unknown).
+Reflection warning, cmr/common/xml.clj:222:22 - reference to field newValidator can't be resolved.
+Reflection warning, cmr/common/xml.clj:225:7 - call to method setErrorHandler can't be resolved (target class is unknown).
+Reflection warning, cmr/common/xml.clj:226:7 - call to method validate can't be resolved (target class is unknown).
+WARNING: abs already refers to: #'clojure.core/abs in namespace: clojure.core.matrix.impl.mathsops, being replaced by: #'clojure.core.matrix.impl.mathsops/abs
+Warning: protocol #'clojure.core.matrix.protocols/PMathsFunctions is overwriting function abs
+WARNING: abs already refers to: #'clojure.core/abs in namespace: clojure.core.matrix.protocols, being replaced by: #'clojure.core.matrix.protocols/abs
+WARNING: abs already refers to: #'clojure.core/abs in namespace: clojure.core.matrix, being replaced by: #'clojure.core.matrix/abs
+WARNING: abs already refers to: #'clojure.core/abs in namespace: mikera.vectorz.core, being replaced by: #'mikera.vectorz.core/abs
+
+lein test cmr.spatial.test.arc
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 60, :seed 1794968511528, :test-var "arc-equivalency-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 16, :seed 1794968511590, :test-var "arc-bounding-rectangles-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 23, :seed 1794968511606, :test-var "point-on-arc-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 19, :seed 1794968511631, :test-var "arc-midpoint-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 9, :seed 1794968511650, :test-var "lat-segment-intersections-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 19, :seed 1794968511659, :test-var "arc-great-circles-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 3, :seed 1794968511683, :test-var "points-at-lat-spec"})
+
+lein test cmr.spatial.test.arc-intersections
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 3, :seed 1794968511687, :test-var "arc-intersection-spec"})
+
+lein test cmr.spatial.test.arc-segment-intersections
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 157, :seed 1794968511704, :test-var "arc-segment-intersections-spec"})
+
+lein test cmr.spatial.test.cartesian-ring
+
+lein test cmr.spatial.test.codec
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 5, :seed 1794968511872, :test-var "point-encode-decode-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 3, :seed 1794968511877, :test-var "circle-encode-decode-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 3, :seed 1794968511880, :test-var "mbr-encode-decode-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 19, :seed 1794968511883, :test-var "polygon-encode-decode-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 10, :seed 1794968511906, :test-var "line-encode-decode-test"})
+
+lein test cmr.spatial.test.conversion
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968511920, :test-var "point->vector-conversion"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968511921, :test-var "lon-lat-cross-product-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 2, :seed 1794968511922, :test-var "vector->point-conversion"})
+
+lein test cmr.spatial.test.encoding.gmd
+{:result true, :num-tests 1000, :seed 1794968511938, :time-elapsed-ms 629, :test-var "check-gmd-round-trip"}
+
+lein test cmr.spatial.test.encoding.gml
+{:result true, :num-tests 100, :seed 1794968512568, :time-elapsed-ms 282, :test-var "check-gml-polygon-round-trip"}
+{:result true, :num-tests 100, :seed 1794968512851, :time-elapsed-ms 8, :test-var "check-gml-line-string-round-trip"}
+{:result true, :num-tests 100, :seed 1794968512860, :time-elapsed-ms 7, :test-var "check-gml-point-round-trip"}
+
+lein test cmr.spatial.test.geodetic-ring
+
+lein test cmr.spatial.test.line-segment
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 10, :seed 1794968512877, :test-var "line-segment-intersection-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 6, :seed 1794968512887, :test-var "segment+lat->lon-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 21, :seed 1794968512893, :test-var "densify-line-segment"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 6, :seed 1794968512914, :test-var "segment+lon->lat-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 6, :seed 1794968512921, :test-var "line-segment-calculate-derived-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 17, :seed 1794968512927, :test-var "subselect-spec"})
+
+lein test cmr.spatial.test.line-string
+
+lein test cmr.spatial.test.lr-binary-search
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 272, :seed 1794968512946, :test-var "all-polygons-with-holes-have-lrs"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 59, :seed 1794968513224, :test-var "simple-cartesian-polygon-with-holes-has-lr"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 112, :seed 1794968513284, :test-var "simple-geodetic-polygon-with-holes-has-lr"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 48, :seed 1794968513396, :test-var "all-rings-have-lrs"})
+
+lein test cmr.spatial.test.math
+(comment {:result true, :pass? true, :num-tests 2000, :time-elapsed-ms 9, :seed 1794968513445, :test-var "double-to-float-round-up-spec"})
+(comment {:result true, :pass? true, :num-tests 2000, :time-elapsed-ms 7, :seed 1794968513454, :test-var "test-math-atan2-accuracy"})
+(comment {:result true, :pass? true, :num-tests 2000, :time-elapsed-ms 5, :seed 1794968513462, :test-var "double-to-float-round-down-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968513467, :test-var "radians-degrees-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968513467, :test-var "antipodal-lon-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 12, :seed 1794968513468, :test-var "range-intersects-commutative-spec"})
+(comment {:result true, :pass? true, :num-tests 2000, :time-elapsed-ms 9, :seed 1794968513482, :test-var "round-spec"})
+(comment {:result true, :pass? true, :num-tests 2000, :time-elapsed-ms 9, :seed 1794968513491, :test-var "test-math-accuracy"})
+
+lein test cmr.spatial.test.mbr
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513501, :test-var "geodetic-covers-point-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513502, :test-var "intersects-br-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513503, :test-var "union-self-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513504, :test-var "union-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513507, :test-var "external-points-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513514, :test-var "intersections-br-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513516, :test-var "union-not-crossing-antimeridian-test"})
+
+lein test cmr.spatial.test.orbits.orbit-geometry
+
+lein test cmr.spatial.test.point
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968513530, :test-var "course-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513531, :test-var "order-points-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968513532, :test-var "compare-longitudes-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513535, :test-var "angular-distance-spec"})
+(comment {:result true, :pass? true, :num-tests 1000, :time-elapsed-ms 6, :seed 1794968513537, :test-var "point-hashCode-equals-consistency"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968513543, :test-var "point-assoc"})
+
+lein test cmr.spatial.test.polygon
+
+lein test cmr.spatial.test.ring-generators
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 8, :seed 1794968513553, :test-var "cartesian-rings-generator-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 13, :seed 1794968513562, :test-var "geodetic-rings-generator-test"})
+(comment {:result true, :pass? true, :num-tests 50, :time-elapsed-ms 102, :seed 1794968513575, :test-var "polygon-with-holes-generator-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 2, :seed 1794968513677, :test-var "rings-3-point-test"})
+
+lein test cmr.spatial.test.ring-self-intersections
+
+lein test cmr.spatial.test.runner
+
+lein test cmr.spatial.test.serialize
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968513691, :test-var "ordinate-to-stored-test"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 11, :seed 1794968513691, :test-var "ords-serialize-test"})
+
+lein test cmr.spatial.test.tile
+
+lein test cmr.spatial.test.vector
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968514065, :test-var "lon-lat-cross-product"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968514065, :test-var "normalized-vectors-have-a-length-of-1"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 0, :seed 1794968514066, :test-var "parallel-vectors-spec"})
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 1, :seed 1794968514066, :test-var "vector-lengths-spec"})
+
+Ran 118 tests containing 2972 assertions.
+0 failures, 0 errors.
