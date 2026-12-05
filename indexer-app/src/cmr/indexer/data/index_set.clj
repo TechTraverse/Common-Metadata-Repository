@@ -919,17 +919,22 @@
 ;; there is no defmapping for generic documents, instead see
 ;; cmr.ingest.api.generic-documents/generic_documents.clj
 
+(defconfig elastic-granule-index-refresh-interval
+  "The refresh interval of granule indexes: how long a written granule can wait before searches
+  see it. Read once at startup; applies to indexes created or updated from the index set."
+  {:default "1s"})
+
 (def granule-settings-for-individual-indexes
   {:index {:number_of_shards (elastic-granule-index-num-shards),
            :number_of_replicas 1,
            :max_result_window MAX_RESULT_WINDOW,
-           :refresh_interval "1s"}})
+           :refresh_interval (elastic-granule-index-refresh-interval)}})
 
 (def granule-settings-for-small-collections-index
   {:index {:number_of_shards (elastic-small-collections-index-num-shards),
            :number_of_replicas 1,
            :max_result_window MAX_RESULT_WINDOW,
-           :refresh_interval "1s"}})
+           :refresh_interval (elastic-granule-index-refresh-interval)}})
 
 (defn get-canonical-key-name
   "Returns a canonical index name by:

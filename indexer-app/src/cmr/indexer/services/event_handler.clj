@@ -9,6 +9,7 @@
    [cmr.indexer.data.collection-granule-aggregation-cache :as cgac]
    [cmr.indexer.data.concepts.deleted-granule :as deleted-granule]
    [cmr.indexer.services.autocomplete :as autocomplete]
+   [cmr.indexer.services.granule-batcher :as granule-batcher]
    [cmr.indexer.services.index-service :as indexer]
    [cmr.message-queue.queue.queue-protocol :as queue-protocol]))
 
@@ -69,8 +70,18 @@
   (let [all-concepts (conj more-concepts {:concept-id concept-id :revision-id revision-id})
         [tm _result] (util/time-execution
                      (doseq [{:keys [concept-id revision-id]} all-concepts]
-                       (if (= :humanizer (cc/concept-id->type concept-id))
+                       (cond
+                         (= :humanizer (cc/concept-id->type concept-id))
                          (indexer/update-humanizers context)
+
+                         (and (config/indexer-batch-granule-updates)
+                              (not all-revisions-index?)
+                              (= :granule (cc/concept-id->type concept-id)))
+                         (granule-batcher/index-granule-update
+                          context concept-id revision-id {:ignore-conflict? true
+                                                          :all-revisions-index? false})
+
+                         :else
                          (indexer/index-concept-by-concept-id-revision-id
                           context concept-id revision-id {:ignore-conflict? true
                                                           :all-revisions-index? all-revisions-index?}))))]

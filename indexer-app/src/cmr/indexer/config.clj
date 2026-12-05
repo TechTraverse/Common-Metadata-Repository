@@ -89,6 +89,42 @@
   from metadata db."
   {:default "cmr_deleted_granule.exchange"})
 
+(defconfig indexer-batch-granule-updates
+  "When true, granule concept-update messages on the primary index queue are indexed in batches:
+  one metadata db multi-get, the parent collection fetched once per batch and one Elasticsearch
+  bulk request. Each listener thread still waits for its own document's result before its message
+  is acknowledged. When false every message is indexed on its own (the original behaviour)."
+  {:default false
+   :type Boolean})
+
+(defconfig indexer-skip-granule-association-lookup
+  "When true the single-concept index path does not ask metadata db for a granule's associations.
+  The granule document and its version do not use them. The batch path never asks."
+  {:default false
+   :type Boolean})
+
+(defconfig indexer-batch-max-size
+  "The most granule updates indexed in one batch."
+  {:default 50
+   :type Long})
+
+(defconfig indexer-batch-linger-ms
+  "How long the batcher waits after the first message of a batch for more to arrive. 0 means it
+  takes only what is already waiting."
+  {:default 50
+   :type Long})
+
+(defconfig indexer-batch-refresh
+  "Experiment only. When true the batch's bulk request asks Elasticsearch to refresh the shards it
+  wrote to, so the documents are searchable when the request returns."
+  {:default false
+   :type Boolean})
+
+(defconfig indexer-batch-wait-timeout-ms
+  "How long a listener thread waits for the batch holding its message before failing the message."
+  {:default 300000
+   :type Long})
+
 (defn queue-config
   "Returns the rabbit mq configuration for the indexer application."
   []

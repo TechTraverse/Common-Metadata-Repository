@@ -7,6 +7,7 @@
    [clojure.set :as set]
    [cmr.acl.acl-fetcher :as acl-fetcher]
    [cmr.common.cache :as cache]
+   [cmr.common.cache.in-memory-cache :as mem-cache]
    [cmr.common.concepts :as cs]
    [cmr.common.config :refer [defconfig]]
    [cmr.common.date-time-parser :as date]
@@ -21,6 +22,7 @@
    [cmr.indexer.config :as config]
    [cmr.indexer.data.concept-parser :as cp]
    [cmr.indexer.data.concepts.deleted-granule :as dg]
+   [cmr.indexer.data.concepts.granule :as granule]
    [cmr.indexer.data.elasticsearch :as es]
    [cmr.indexer.data.humanizer-fetcher :as humanizer-fetcher]
    [cmr.indexer.data.index-set :as idx-set]
@@ -503,7 +505,10 @@
       (let [concept-mapping-types (idx-set/get-concept-mapping-types context)
             delete-time (get-in parsed-concept [:data-provider-timestamps :delete-time])]
         (when (or (nil? delete-time) (t/after? delete-time (tk/now)))
-          (let [associations (get-associations context concept)
+          (let [associations (if (and (= :granule concept-type)
+                                      (config/indexer-skip-granule-association-lookup))
+                               {}
+                               (get-associations context concept))
                 elastic-version (get-elastic-version-with-associations
                                  context concept associations)
                 tag-associations (es/parse-non-tombstone-associations
@@ -664,6 +669,148 @@
             parsed-concept (cp/parse-concept context concept)]
         (index-concept context concept parsed-concept options)
         (log-ingest-to-index-time concept options)))))
+
+;; **********************
+;; Batched indexing of granule updates
+
+(defn- prepare-granule-update
+  "Does for one granule of a batch what index-concept-by-concept-id-revision-id and index-concept
+  :default do up to the write. Returns one of
+  {:fallback true}          not a plain granule revision; index it on the single path
+  {:concept c :skip true}   delete time has passed; nothing to write
+  {:concept c :ops [...]}   one {:index name :action {...} :doc {...}} per target index"
+  [context concepts-by-key {:keys [concept-id revision-id]} options]
+  (if (nil? revision-id)
+    {:fallback true}
+    (let [concept (get concepts-by-key [concept-id (long revision-id)])]
+      (cond
+        (nil? concept)
+        (errors/throw-service-error
+         :not-found
+         (format "Concept with concept-id [%s] and revision-id [%s] does not exist."
+                 concept-id revision-id))
+
+        (or (:deleted concept) (not= :granule (:concept-type concept)))
+        {:fallback true}
+
+        :else
+        (let [parsed-concept (cp/parse-concept context concept)
+              delete-time (get-in parsed-concept [:data-provider-timestamps :delete-time])]
+          (if (or (nil? delete-time) (t/after? delete-time (tk/now)))
+            (let [index-names (idx-set/get-concept-index-names
+                               context concept-id revision-id options concept)
+                  es-doc (es/parsed-concept->elastic-doc
+                          context
+                          (assoc concept
+                                 :tag-associations ()
+                                 :variable-associations ()
+                                 :service-associations ()
+                                 :tool-associations ()
+                                 :generic-associations ())
+                          parsed-concept)
+                  action {:_id concept-id
+                          :version (es/get-elastic-version concept)
+                          :version_type "external_gte"}]
+              {:concept concept
+               :ops (mapv (fn [index-name]
+                            {:index index-name
+                             :action (assoc action :_index index-name)
+                             :doc es-doc})
+                          index-names)})
+            {:concept concept :skip true}))))))
+
+(defn- bulk-write-granule-ops
+  "Writes the operations (each with an :item-idx) in one bulk request per Elasticsearch cluster.
+  Returns a map of item-idx to the first Throwable for that item; items that succeeded, or whose
+  only failure was an ignored version conflict, are absent."
+  [context ops {:keys [ignore-conflict?]}]
+  (let [params (when (config/indexer-batch-refresh) {:refresh "true"})]
+    (reduce
+     (fn [failures [cluster-name cluster-ops]]
+       (try
+         (let [conn (indexer-util/context->conn context (keyword cluster-name))
+               response (es-helper/bulk conn
+                                        (mapcat (fn [{:keys [action doc]}] [{"index" action} doc])
+                                                cluster-ops)
+                                        params)
+               items (:items response)]
+           (when-not (= (count items) (count cluster-ops))
+             (errors/internal-error!
+              (format "Bulk save to Elasticsearch failed %s" (pr-str response))))
+           (reduce (fn [failures [{:keys [item-idx]} item]]
+                     (let [{:keys [status] :as result} (:index item)]
+                       (cond
+                         (and status (< status 300))
+                         failures
+
+                         (and (= 409 status) ignore-conflict?)
+                         (do (infof "Ignore conflict: %s" (str result))
+                             failures)
+
+                         :else
+                         (update failures item-idx
+                                 #(or % (ex-info (format "Save to Elasticsearch failed %s"
+                                                         (str result))
+                                                 {:type (if (= 409 status) :conflict :internal-error)
+                                                  :status status}))))))
+                   failures
+                   (map vector cluster-ops items)))
+         (catch Throwable e
+           (reduce (fn [failures {:keys [item-idx]}] (update failures item-idx #(or % e)))
+                   failures
+                   cluster-ops))))
+     {}
+     (group-by #(indexer-util/get-es-cluster-name-by-index-or-alias (:index %)) ops))))
+
+(defn index-granule-update-batch
+  "Indexes a batch of granule updates, each a map with :concept-id and :revision-id, with one
+  metadata db multi-get, one fetch of each distinct parent collection and one bulk request per
+  Elasticsearch cluster. The documents, ids and versions are those the single path writes.
+  Returns a vector parallel to items: nil where the item is done (written, version conflict
+  ignored, or skipped for a past delete time), otherwise the Throwable that failed it."
+  [context items options]
+  (let [items (vec items)
+        tuples (->> items
+                    (filter :revision-id)
+                    (map (fn [{:keys [concept-id revision-id]}] [concept-id (long revision-id)]))
+                    distinct)
+        concepts (when (seq tuples) (meta-db/get-concept-revisions context tuples true))
+        concepts-by-key (into {} (map (juxt (juxt :concept-id :revision-id) identity)) concepts)
+        ;; The latest parent collection as of this batch, fetched once per collection. Not kept
+        ;; after the batch, so a collection update is seen by the next batch as on the single path.
+        collection-cache (mem-cache/create-in-memory-cache)
+        context (assoc-in context [:system :caches granule/parent-collection-cache-key]
+                          collection-cache)
+        _ (doseq [parent-id (distinct (keep #(get-in % [:extra-fields :parent-collection-id])
+                                            concepts))]
+            (try
+              (cache/get-value collection-cache parent-id
+                               #(granule/fetch-parent-collection context parent-id))
+              (catch Throwable _
+                ;; each granule of this collection will fail on its own below
+                nil)))
+        prepared (vec (pmap (fn [item]
+                              (try
+                                (prepare-granule-update context concepts-by-key item options)
+                                (catch Throwable e
+                                  {:error e})))
+                            items))
+        ops (for [[idx {:keys [ops]}] (map-indexed vector prepared)
+                  op ops]
+              (assoc op :item-idx idx))
+        write-failures (bulk-write-granule-ops context ops options)]
+    (mapv (fn [idx item {:keys [error fallback concept]}]
+            (try
+              (cond
+                error (throw error)
+                fallback (index-concept-by-concept-id-revision-id
+                          context (:concept-id item) (:revision-id item) options)
+                (write-failures idx) (throw (write-failures idx))
+                :else (log-ingest-to-index-time concept options))
+              nil
+              (catch Throwable e
+                e)))
+          (range) items prepared)))
 
 (defn- cascade-collection-delete
   "Performs the cascade actions of collection deletion,

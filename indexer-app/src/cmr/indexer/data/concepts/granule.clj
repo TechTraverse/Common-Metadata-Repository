@@ -33,7 +33,7 @@
   [gsr]
   (str "Unrecognized granule spatial representation [" gsr "]"))
 
-(defn- fetch-parent-collection
+(defn fetch-parent-collection
   "Retrieve the parent collection umm from the db"
   [context parent-collection-id]
   (let [concept (mdb/get-latest-concept context parent-collection-id)]

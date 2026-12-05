@@ -1,0 +1,1000 @@
+{"native_id": "LAADS:8432884607_s900150001", "status": 201, "ingest_ms": 28.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432896722_s900150002", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432896721_s900150003", "status": 201, "ingest_ms": 35.9, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432896720_s900150004", "status": 201, "ingest_ms": 30.1, "sched_lag_ms": 1.6}
+{"native_id": "LAADS:8432895423_s900150005", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432895422_s900150006", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432895421_s900150007", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432894888_s900150008", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432893997_s900150009", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432893995_s900150011", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432892918_s900150012", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432892917_s900150013", "status": 201, "ingest_ms": 19.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432892915_s900150014", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432892916_s900150015", "status": 201, "ingest_ms": 18.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432892609_s900150016", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432900569_s900150017", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432900568_s900150018", "status": 201, "ingest_ms": 19.0, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432899037_s900150019", "status": 201, "ingest_ms": 19.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432899035_s900150021", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432899034_s900150022", "status": 201, "ingest_ms": 19.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432898346_s900150023", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432897506_s900150024", "status": 201, "ingest_ms": 28.9, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432897505_s900150025", "status": 201, "ingest_ms": 28.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432897504_s900150026", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432897503_s900150027", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432897502_s900150028", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432884608_s900150000", "status": 201, "ingest_ms": 37.8, "sched_lag_ms": 0.1, "searchable_ms": 549.0, "polls": 10}
+{"native_id": "LAADS:8432893996_s900150010", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.1, "searchable_ms": 365.1, "polls": 7}
+{"native_id": "LAADS:8432908130_s900150029", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432899036_s900150020", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.8, "searchable_ms": 195.2, "polls": 4}
+{"native_id": "LAADS:8432906762_s900150031", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432906763_s900150032", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432906761_s900150033", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432906760_s900150034", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432906759_s900150035", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432905837_s900150036", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432905836_s900150037", "status": 201, "ingest_ms": 19.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432905835_s900150038", "status": 201, "ingest_ms": 19.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432904964_s900150039", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432903164_s900150041", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432903163_s900150042", "status": 201, "ingest_ms": 19.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432901721_s900150043", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432901720_s900150044", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432910672_s900150045", "status": 201, "ingest_ms": 19.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432909495_s900150046", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432909494_s900150047", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432908795_s900150048", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432916889_s900150049", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432915917_s900150051", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432915116_s900150052", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432914395_s900150053", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432912621_s900150054", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432912620_s900150055", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432912090_s900150056", "status": 201, "ingest_ms": 19.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432924502_s900150057", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432924501_s900150058", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432923476_s900150059", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432922700_s900150061", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432922699_s900150062", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432922025_s900150063", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432920358_s900150064", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432920357_s900150065", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432919453_s900150066", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432919452_s900150067", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432919451_s900150068", "status": 201, "ingest_ms": 25.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432917733_s900150069", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 2.0}
+{"native_id": "LAADS:8432925481_s900150071", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432926168_s900150072", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432930679_s900150073", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432930678_s900150074", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432930482_s900150075", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432930481_s900150076", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432930480_s900150077", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432930478_s900150078", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432904963_s900150040", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.2, "searchable_ms": 778.4, "polls": 14}
+{"native_id": "LAADS:8432930479_s900150079", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432917732_s900150070", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.3, "searchable_ms": 183.1, "polls": 4}
+{"native_id": "LAADS:8432915918_s900150050", "status": 201, "ingest_ms": 19.6, "sched_lag_ms": 1.1, "searchable_ms": 605.5, "polls": 11}
+{"native_id": "LAADS:8432908131_s900150030", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 0.5, "searchable_ms": 1011.0, "polls": 18}
+{"native_id": "LAADS:8432930476_s900150081", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432923110_s900150060", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.2, "searchable_ms": 424.3, "polls": 8}
+{"native_id": "LAADS:8432959219_s900150082", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432959218_s900150083", "status": 201, "ingest_ms": 19.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432959217_s900150084", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432959216_s900150085", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432959002_s900150086", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432958815_s900150087", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432958816_s900150088", "status": 201, "ingest_ms": 19.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432958814_s900150089", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432958813_s900150091", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432958617_s900150092", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432958411_s900150093", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432958200_s900150094", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432958201_s900150095", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432958199_s900150096", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432976546_s900150097", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432968113_s900150098", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432968112_s900150099", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432967986_s900150101", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432967785_s900150102", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432967784_s900150103", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432967587_s900150104", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432945081_s900150105", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432986612_s900150106", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432982211_s900150107", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432981351_s900150108", "status": 201, "ingest_ms": 19.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432980164_s900150109", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432944879_s900150111", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432944878_s900150112", "status": 201, "ingest_ms": 25.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432944694_s900150113", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432944693_s900150114", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432944692_s900150115", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432944505_s900150116", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432944504_s900150117", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432944503_s900150118", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432944279_s900150119", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432994833_s900150121", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432989155_s900150122", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432987719_s900150123", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432987718_s900150124", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432987209_s900150125", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8433004673_s900150126", "status": 201, "ingest_ms": 19.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8433002449_s900150127", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8433001108_s900150128", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8433000121_s900150129", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432995891_s900150120", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 0.9, "searchable_ms": 189.9, "polls": 4}
+{"native_id": "LAADS:8432958812_s900150090", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.3, "searchable_ms": 784.5, "polls": 14}
+{"native_id": "LAADS:8432930477_s900150080", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.4, "searchable_ms": 1000.7, "polls": 18}
+{"native_id": "LAADS:8432967987_s900150100", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 1.0, "searchable_ms": 601.3, "polls": 11}
+{"native_id": "LAADS:8432944880_s900150110", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.3, "searchable_ms": 412.2, "polls": 8}
+{"native_id": "LAADS:8433013411_s900150131", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8433011802_s900150132", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8433008677_s900150133", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8433018028_s900150134", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 1.4}
+{"native_id": "LAADS:8433018027_s900150135", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8433018026_s900150136", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8433016111_s900150137", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8433029706_s900150138", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8433022825_s900150139", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8433036390_s900150141", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8433044016_s900150142", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8433044015_s900150143", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8433046894_s900150144", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8433056288_s900150145", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8433056094_s900150146", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8433050851_s900150147", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8433050850_s900150148", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8433050849_s900150149", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8433056471_s900150151", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8433068689_s900150152", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8433064057_s900150153", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8433063648_s900150154", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8433063647_s900150155", "status": 201, "ingest_ms": 27.0, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8433076957_s900150156", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8433075620_s900150157", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8433068809_s900150158", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8433068808_s900150159", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8433087381_s900150161", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8433097019_s900150162", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8433095190_s900150163", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8433094294_s900150164", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8433101658_s900150165", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8433100154_s900150166", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8433100153_s900150167", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8433140797_s900150168", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8433140592_s900150169", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8433174057_s900150171", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8433186998_s900150172", "status": 201, "ingest_ms": 19.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8433181656_s900150173", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8433204742_s900150174", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8433259689_s900150175", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432899695_s900150176", "status": 201, "ingest_ms": 26.8, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432897507_s900150177", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432896723_s900150178", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432908133_s900150179", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432906766_s900150181", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8433087380_s900150160", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 0.6, "searchable_ms": 427.2, "polls": 8}
+{"native_id": "LAADS:8433036391_s900150140", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.5, "searchable_ms": 827.4, "polls": 15}
+{"native_id": "LAADS:8432997798_s900150130", "status": 201, "ingest_ms": 25.3, "sched_lag_ms": 1.2, "searchable_ms": 1022.0, "polls": 18}
+{"native_id": "LAADS:8432906765_s900150182", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8433175535_s900150170", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.8, "searchable_ms": 255.3, "polls": 5}
+{"native_id": "LAADS:8433056470_s900150150", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 1.1, "searchable_ms": 656.6, "polls": 12}
+{"native_id": "LAADS:8432906764_s900150183", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432904967_s900150184", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432904966_s900150185", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432904965_s900150186", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432903165_s900150187", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432901722_s900150188", "status": 201, "ingest_ms": 19.6, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432911285_s900150189", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432911282_s900150191", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432911281_s900150192", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432910675_s900150193", "status": 201, "ingest_ms": 19.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432910674_s900150194", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432910673_s900150195", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432910049_s900150196", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432910048_s900150197", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432909496_s900150198", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432908797_s900150199", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432911284_s900150201", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432916893_s900150202", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432916892_s900150203", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432916891_s900150204", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432916890_s900150205", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432915919_s900150206", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432915920_s900150207", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432915119_s900150208", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432915118_s900150209", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432913408_s900150211", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432913407_s900150212", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432913406_s900150213", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432913405_s900150214", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432913404_s900150215", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432912625_s900150216", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432912626_s900150217", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432912624_s900150218", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432912623_s900150219", "status": 201, "ingest_ms": 25.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432912094_s900150221", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432912093_s900150222", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432912092_s900150223", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432912091_s900150224", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432924509_s900150225", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432924508_s900150226", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432924507_s900150227", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432924506_s900150228", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432924505_s900150229", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432924503_s900150231", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432911283_s900150190", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.1, "searchable_ms": 831.0, "polls": 15}
+{"native_id": "LAADS:8432923479_s900150232", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432912622_s900150220", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.4, "searchable_ms": 248.2, "polls": 5}
+{"native_id": "LAADS:8432923480_s900150233", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432908796_s900150200", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 1.2, "searchable_ms": 662.0, "polls": 12}
+{"native_id": "LAADS:8432924504_s900150230", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.1, "searchable_ms": 63.3, "polls": 2}
+{"native_id": "LAADS:8432908132_s900150180", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.4, "searchable_ms": 1066.8, "polls": 19}
+{"native_id": "LAADS:8432923478_s900150234", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432915117_s900150210", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.4, "searchable_ms": 488.5, "polls": 9}
+{"native_id": "LAADS:8432923477_s900150235", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432923112_s900150236", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432923111_s900150237", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432922703_s900150238", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432922702_s900150239", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432922027_s900150241", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432922026_s900150242", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432921094_s900150243", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432921093_s900150244", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432920361_s900150245", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432920360_s900150246", "status": 201, "ingest_ms": 19.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432920359_s900150247", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432919454_s900150248", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432919455_s900150249", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432918552_s900150251", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432918551_s900150252", "status": 201, "ingest_ms": 19.8, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432918550_s900150253", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432917736_s900150254", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432917734_s900150255", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432917735_s900150256", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432925482_s900150257", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432925484_s900150258", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432925483_s900150259", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432926170_s900150261", "status": 201, "ingest_ms": 26.1, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432926171_s900150262", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432930809_s900150263", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432930808_s900150264", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432930807_s900150265", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432930690_s900150266", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432930689_s900150267", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8432930688_s900150268", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432930687_s900150269", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432930684_s900150271", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432930686_s900150272", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432930681_s900150273", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8432930682_s900150274", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8432930683_s900150275", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432930680_s900150276", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8432930491_s900150277", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8432930488_s900150278", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432930487_s900150279", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432930489_s900150281", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432930485_s900150282", "status": 201, "ingest_ms": 26.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432930484_s900150283", "status": 201, "ingest_ms": 24.9, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432930490_s900150280", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.5, "searchable_ms": 67.6, "polls": 2}
+{"native_id": "LAADS:8432918553_s900150250", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.0, "searchable_ms": 668.2, "polls": 12}
+{"native_id": "LAADS:8432930483_s900150284", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432926169_s900150260", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.6, "searchable_ms": 491.4, "polls": 9}
+{"native_id": "LAADS:8432930486_s900150285", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8432930685_s900150270", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.6, "searchable_ms": 305.6, "polls": 6}
+{"native_id": "LAADS:8432922701_s900150240", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.6, "searchable_ms": 902.7, "polls": 16}
+{"native_id": "LAADS:8432959312_s900150286", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8432959224_s900150287", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8432959223_s900150288", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432959222_s900150289", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432959221_s900150291", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8432959220_s900150292", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8432959015_s900150293", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8432959014_s900150294", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 1.4}
+{"native_id": "LAADS:8432959012_s900150295", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8432959013_s900150296", "status": 201, "ingest_ms": 19.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432959011_s900150297", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432959010_s900150298", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8432959008_s900150299", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483460672_s900150301", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483460670_s900150302", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483460671_s900150303", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483460668_s900150304", "status": 201, "ingest_ms": 26.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483460669_s900150305", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483460468_s900150306", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483460467_s900150307", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483470985_s900150308", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483470984_s900150309", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483470981_s900150311", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483470982_s900150312", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483470773_s900150313", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483470771_s900150314", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483470772_s900150315", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483470769_s900150316", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483470770_s900150317", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483470768_s900150318", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483470767_s900150319", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483470766_s900150321", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483470763_s900150322", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483470764_s900150323", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483470568_s900150324", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483470567_s900150325", "status": 201, "ingest_ms": 34.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483470565_s900150326", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483470566_s900150327", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483470563_s900150328", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483470562_s900150329", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483470561_s900150331", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483480136_s900150332", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483480135_s900150333", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483460267_s900150300", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.9, "searchable_ms": 672.4, "polls": 12}
+{"native_id": "LAADS:8432959225_s900150290", "status": 201, "ingest_ms": 19.6, "sched_lag_ms": 0.3, "searchable_ms": 882.3, "polls": 16}
+{"native_id": "LAADS:8483470983_s900150310", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.7, "searchable_ms": 479.7, "polls": 9}
+{"native_id": "LAADS:8483480134_s900150334", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483480133_s900150335", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483470765_s900150320", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 1.2, "searchable_ms": 306.3, "polls": 6}
+{"native_id": "LAADS:8483480132_s900150336", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483470564_s900150330", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.0, "searchable_ms": 127.6, "polls": 3}
+{"native_id": "LAADS:8483480131_s900150337", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483480130_s900150338", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483480128_s900150339", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483480127_s900150341", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483480126_s900150342", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483480125_s900150343", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483480122_s900150344", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483480123_s900150345", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483480124_s900150346", "status": 201, "ingest_ms": 24.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483479932_s900150347", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483479931_s900150348", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483479930_s900150349", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483479929_s900150351", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483479926_s900150352", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483479927_s900150353", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483479925_s900150354", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483479924_s900150355", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483479727_s900150356", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483479725_s900150357", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483479724_s900150358", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483479726_s900150359", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483479722_s900150361", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483479721_s900150362", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483479720_s900150363", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483479719_s900150364", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483479718_s900150365", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483479717_s900150366", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483488972_s900150367", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483488971_s900150368", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483488970_s900150369", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483488967_s900150371", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483488966_s900150372", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483488965_s900150373", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483488968_s900150374", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488964_s900150375", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483488963_s900150376", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483488962_s900150377", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488961_s900150378", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483488960_s900150379", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483488958_s900150381", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483488956_s900150382", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483488957_s900150383", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488774_s900150384", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483488969_s900150370", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 1.0, "searchable_ms": 297.9, "polls": 6}
+{"native_id": "LAADS:8483480129_s900150340", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.4, "searchable_ms": 899.8, "polls": 16}
+{"native_id": "LAADS:8483488773_s900150385", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483479928_s900150350", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.2, "searchable_ms": 714.1, "polls": 13}
+{"native_id": "LAADS:8483488772_s900150386", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488959_s900150380", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.7, "searchable_ms": 127.5, "polls": 3}
+{"native_id": "LAADS:8483479723_s900150360", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.8, "searchable_ms": 531.9, "polls": 10}
+{"native_id": "LAADS:8483488771_s900150387", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488770_s900150388", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483488768_s900150389", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483488767_s900150391", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483488766_s900150392", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483488765_s900150393", "status": 201, "ingest_ms": 19.9, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483488764_s900150394", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488763_s900150395", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483488761_s900150396", "status": 201, "ingest_ms": 20.1, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483488760_s900150397", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483488762_s900150398", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483488571_s900150399", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483488569_s900150401", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488568_s900150402", "status": 201, "ingest_ms": 20.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483488567_s900150403", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483488566_s900150404", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483488565_s900150405", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483488562_s900150406", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483488563_s900150407", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483488561_s900150408", "status": 201, "ingest_ms": 20.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483488564_s900150409", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483495988_s900150411", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483495987_s900150412", "status": 201, "ingest_ms": 26.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483495986_s900150413", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483495985_s900150414", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483495983_s900150415", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483495982_s900150416", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483495984_s900150417", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483495981_s900150418", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483495980_s900150419", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483495977_s900150421", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483495978_s900150422", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483495784_s900150423", "status": 201, "ingest_ms": 20.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483495782_s900150424", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483495783_s900150425", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483495781_s900150426", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483495780_s900150427", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483495779_s900150428", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483495777_s900150429", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483495775_s900150431", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483495776_s900150432", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483495590_s900150433", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483495589_s900150434", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483495588_s900150435", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483488769_s900150390", "status": 201, "ingest_ms": 25.2, "sched_lag_ms": 1.2, "searchable_ms": 908.3, "polls": 16}
+{"native_id": "LAADS:8483495587_s900150436", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483488570_s900150400", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.3, "searchable_ms": 732.7, "polls": 13}
+{"native_id": "LAADS:8483495778_s900150430", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.6, "searchable_ms": 131.4, "polls": 3}
+{"native_id": "LAADS:8483495989_s900150410", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 1.3, "searchable_ms": 532.7, "polls": 10}
+{"native_id": "LAADS:8483495586_s900150437", "status": 201, "ingest_ms": 25.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483495585_s900150438", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483495979_s900150420", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.3, "searchable_ms": 368.4, "polls": 7}
+{"native_id": "LAADS:8483495584_s900150439", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483495582_s900150441", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483495581_s900150442", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483495580_s900150443", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483495579_s900150444", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483495578_s900150445", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483495577_s900150446", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483495576_s900150447", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483495575_s900150448", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483502429_s900150449", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483502426_s900150451", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483502425_s900150452", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483502428_s900150453", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483502423_s900150454", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483502424_s900150455", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483502421_s900150456", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483502422_s900150457", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483502995_s900150458", "status": 201, "ingest_ms": 19.7, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483502994_s900150459", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483502991_s900150461", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483502992_s900150462", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483502990_s900150463", "status": 201, "ingest_ms": 20.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483502989_s900150464", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483502988_s900150465", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483502987_s900150466", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483502986_s900150467", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483502984_s900150468", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483502985_s900150469", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483502652_s900150471", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483502650_s900150472", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483502649_s900150473", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483502651_s900150474", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483502648_s900150475", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483502647_s900150476", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483502646_s900150477", "status": 201, "ingest_ms": 24.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483502643_s900150478", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483502644_s900150479", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483502642_s900150481", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483502641_s900150482", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483502640_s900150483", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483502639_s900150484", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483502637_s900150485", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483502638_s900150486", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483509811_s900150487", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483502993_s900150460", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.7, "searchable_ms": 546.0, "polls": 10}
+{"native_id": "LAADS:8483502427_s900150450", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.6, "searchable_ms": 761.1, "polls": 14}
+{"native_id": "LAADS:8483502983_s900150470", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.3, "searchable_ms": 361.2, "polls": 7}
+{"native_id": "LAADS:8483495583_s900150440", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.9, "searchable_ms": 959.1, "polls": 17}
+{"native_id": "LAADS:8483509810_s900150488", "status": 201, "ingest_ms": 24.7, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483509808_s900150489", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483502645_s900150480", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.2, "searchable_ms": 182.4, "polls": 4}
+{"native_id": "LAADS:8483509805_s900150491", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483509809_s900150492", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483509807_s900150493", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483509804_s900150494", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483509803_s900150495", "status": 201, "ingest_ms": 21.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483509801_s900150496", "status": 201, "ingest_ms": 20.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483509800_s900150497", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483509799_s900150498", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483509802_s900150499", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483509796_s900150501", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483509797_s900150502", "status": 201, "ingest_ms": 26.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483509795_s900150503", "status": 201, "ingest_ms": 29.4, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483509794_s900150504", "status": 201, "ingest_ms": 27.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483509793_s900150505", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483509594_s900150506", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483509593_s900150507", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483509592_s900150508", "status": 201, "ingest_ms": 20.2, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483509591_s900150509", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483509590_s900150511", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483509588_s900150512", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483509587_s900150513", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483509586_s900150514", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483509585_s900150515", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483509584_s900150516", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483509583_s900150517", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483509391_s900150518", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483509390_s900150519", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483509389_s900150521", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483509388_s900150522", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483509387_s900150523", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483509385_s900150524", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483509383_s900150525", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483509386_s900150526", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483509384_s900150527", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483509382_s900150528", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516511_s900150529", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483516513_s900150531", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483516512_s900150532", "status": 201, "ingest_ms": 25.2, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483516509_s900150533", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483516508_s900150534", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483516507_s900150535", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483516505_s900150536", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483516504_s900150537", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483509806_s900150490", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.5, "searchable_ms": 955.9, "polls": 17}
+{"native_id": "LAADS:8483509392_s900150520", "status": 201, "ingest_ms": 25.3, "sched_lag_ms": 1.1, "searchable_ms": 358.4, "polls": 7}
+{"native_id": "LAADS:8483516506_s900150538", "status": 201, "ingest_ms": 26.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483516503_s900150539", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483509798_s900150500", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.8, "searchable_ms": 789.7, "polls": 14}
+{"native_id": "LAADS:8483516510_s900150530", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 1.0, "searchable_ms": 186.9, "polls": 4}
+{"native_id": "LAADS:8483509589_s900150510", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.2, "searchable_ms": 606.2, "polls": 11}
+{"native_id": "LAADS:8483516502_s900150541", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483516317_s900150542", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516316_s900150543", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483516314_s900150544", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483516313_s900150545", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483516312_s900150546", "status": 201, "ingest_ms": 20.3, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483516315_s900150547", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483516310_s900150548", "status": 201, "ingest_ms": 20.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516311_s900150549", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516307_s900150551", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483516305_s900150552", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483516306_s900150553", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483516308_s900150554", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483516304_s900150555", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483516303_s900150556", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483516116_s900150557", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483516115_s900150558", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483516114_s900150559", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483516111_s900150561", "status": 201, "ingest_ms": 25.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516109_s900150562", "status": 201, "ingest_ms": 26.1, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516112_s900150563", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483516108_s900150564", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483516110_s900150565", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483516107_s900150566", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516106_s900150567", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516104_s900150568", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483516105_s900150569", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483523035_s900150571", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483523034_s900150572", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483523033_s900150573", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483523032_s900150574", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483523031_s900150575", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483523029_s900150576", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483523028_s900150577", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483523030_s900150578", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483522850_s900150579", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483522848_s900150581", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483522847_s900150582", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483522846_s900150583", "status": 201, "ingest_ms": 27.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483522845_s900150584", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483522844_s900150585", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483522843_s900150586", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483522842_s900150587", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483522840_s900150588", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483523036_s900150570", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 1.1, "searchable_ms": 368.1, "polls": 7}
+{"native_id": "LAADS:8483516309_s900150550", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.1, "searchable_ms": 774.2, "polls": 14}
+{"native_id": "LAADS:8483516501_s900150540", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.6, "searchable_ms": 970.8, "polls": 17}
+{"native_id": "LAADS:8483522838_s900150589", "status": 201, "ingest_ms": 25.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483522849_s900150580", "status": 201, "ingest_ms": 26.4, "sched_lag_ms": 0.4, "searchable_ms": 188.6, "polls": 4}
+{"native_id": "LAADS:8483516113_s900150560", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 1.0, "searchable_ms": 608.9, "polls": 11}
+{"native_id": "LAADS:8483522839_s900150591", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483522837_s900150592", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483522836_s900150593", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483522835_s900150594", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483522832_s900150595", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483522833_s900150596", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483522834_s900150597", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483522641_s900150598", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483522640_s900150599", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483522639_s900150601", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483522637_s900150602", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483522636_s900150603", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483522633_s900150604", "status": 201, "ingest_ms": 25.8, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483522635_s900150605", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483522632_s900150606", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483522634_s900150607", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483522631_s900150608", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483522630_s900150609", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483522628_s900150611", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483522627_s900150612", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483522626_s900150613", "status": 201, "ingest_ms": 21.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483522625_s900150614", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483522624_s900150615", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483529575_s900150616", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483529574_s900150617", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483529573_s900150618", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.4}
+{"native_id": "LAADS:8483529572_s900150619", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483529570_s900150621", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483529568_s900150622", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483529569_s900150623", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483529567_s900150624", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483529566_s900150625", "status": 201, "ingest_ms": 25.6, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483529565_s900150626", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483529564_s900150627", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483529378_s900150628", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483529377_s900150629", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483529375_s900150631", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483529374_s900150632", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483529373_s900150633", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483529372_s900150634", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483529371_s900150635", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483529370_s900150636", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483529369_s900150637", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483529368_s900150638", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483529367_s900150639", "status": 201, "ingest_ms": 27.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483529365_s900150641", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483522841_s900150590", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.3, "searchable_ms": 1026.4, "polls": 18}
+{"native_id": "LAADS:8483529571_s900150620", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.8, "searchable_ms": 428.1, "polls": 8}
+{"native_id": "LAADS:8483522638_s900150600", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.3, "searchable_ms": 828.2, "polls": 15}
+{"native_id": "LAADS:8483529364_s900150642", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483529376_s900150630", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.5, "searchable_ms": 247.1, "polls": 5}
+{"native_id": "LAADS:8483522629_s900150610", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 0.8, "searchable_ms": 653.0, "polls": 12}
+{"native_id": "LAADS:8483529161_s900150643", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483529160_s900150644", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483529159_s900150645", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483529158_s900150646", "status": 201, "ingest_ms": 25.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483529156_s900150647", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483529157_s900150648", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483529155_s900150649", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483529153_s900150651", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483529152_s900150652", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483529151_s900150653", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483529150_s900150654", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 1.4}
+{"native_id": "LAADS:8483529149_s900150655", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483529148_s900150656", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483529147_s900150657", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483529146_s900150658", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483536249_s900150659", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483536047_s900150661", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483536046_s900150662", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483536048_s900150663", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483536045_s900150664", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483536044_s900150665", "status": 201, "ingest_ms": 25.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483536043_s900150666", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483536042_s900150667", "status": 201, "ingest_ms": 25.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483536041_s900150668", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483536040_s900150669", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483535852_s900150671", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483535851_s900150672", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483535850_s900150673", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483535849_s900150674", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483535848_s900150675", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483535847_s900150676", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483535846_s900150677", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483535845_s900150678", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483535843_s900150679", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483535842_s900150681", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483535841_s900150682", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483535840_s900150683", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483535839_s900150684", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483536258_s900150685", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483536257_s900150686", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483536256_s900150687", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483536255_s900150688", "status": 201, "ingest_ms": 26.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483536254_s900150689", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483536252_s900150691", "status": 201, "ingest_ms": 25.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483529154_s900150650", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.3, "searchable_ms": 829.5, "polls": 15}
+{"native_id": "LAADS:8483529366_s900150640", "status": 201, "ingest_ms": 26.8, "sched_lag_ms": 0.2, "searchable_ms": 1026.7, "polls": 18}
+{"native_id": "LAADS:8483535853_s900150670", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.9, "searchable_ms": 429.6, "polls": 8}
+{"native_id": "LAADS:8483536251_s900150692", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483535844_s900150680", "status": 201, "ingest_ms": 25.8, "sched_lag_ms": 0.6, "searchable_ms": 245.9, "polls": 5}
+{"native_id": "LAADS:8483536250_s900150693", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483536050_s900150660", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.4, "searchable_ms": 668.6, "polls": 12}
+{"native_id": "LAADS:8483536248_s900150694", "status": 201, "ingest_ms": 25.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483536247_s900150695", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483536246_s900150696", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483536245_s900150697", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483536243_s900150698", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483536244_s900150699", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483536242_s900150701", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483536240_s900150702", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483536049_s900150703", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483541927_s900150704", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483541926_s900150705", "status": 201, "ingest_ms": 21.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483541925_s900150706", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483541924_s900150707", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483541923_s900150708", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483541922_s900150709", "status": 201, "ingest_ms": 25.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483541920_s900150711", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483541919_s900150712", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483541918_s900150713", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483541917_s900150714", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483541916_s900150715", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483541726_s900150716", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483541724_s900150717", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483541725_s900150718", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483541723_s900150719", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483541721_s900150721", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483541720_s900150722", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483541719_s900150723", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483541718_s900150724", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483541717_s900150725", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483541716_s900150726", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483541525_s900150727", "status": 201, "ingest_ms": 24.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483541523_s900150728", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483541522_s900150729", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483541521_s900150731", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483541519_s900150732", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483541518_s900150733", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483541517_s900150734", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483541515_s900150735", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483541516_s900150736", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483547777_s900150737", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483547778_s900150738", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483547786_s900150739", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483547785_s900150741", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483536241_s900150700", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.3, "searchable_ms": 839.3, "polls": 15}
+{"native_id": "LAADS:8483547784_s900150742", "status": 201, "ingest_ms": 25.3, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483541520_s900150730", "status": 201, "ingest_ms": 28.5, "sched_lag_ms": 0.8, "searchable_ms": 249.7, "polls": 5}
+{"native_id": "LAADS:8483541921_s900150710", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.3, "searchable_ms": 655.6, "polls": 12}
+{"native_id": "LAADS:8483547783_s900150743", "status": 201, "ingest_ms": 24.9, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483547787_s900150740", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.4, "searchable_ms": 67.7, "polls": 2}
+{"native_id": "LAADS:8483536253_s900150690", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.6, "searchable_ms": 1071.7, "polls": 19}
+{"native_id": "LAADS:8483541722_s900150720", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 1.1, "searchable_ms": 470.8, "polls": 9}
+{"native_id": "LAADS:8483547781_s900150744", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483547782_s900150745", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483547780_s900150746", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483547779_s900150747", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483547587_s900150748", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547586_s900150749", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547583_s900150751", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483547584_s900150752", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483547582_s900150753", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547581_s900150754", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483547579_s900150755", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483547580_s900150756", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547578_s900150757", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483547577_s900150758", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483547576_s900150759", "status": 201, "ingest_ms": 21.7, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483547379_s900150761", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483547378_s900150762", "status": 201, "ingest_ms": 21.4, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483547377_s900150763", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483547376_s900150764", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483547375_s900150765", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483547374_s900150766", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483547373_s900150767", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483547372_s900150768", "status": 201, "ingest_ms": 20.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547371_s900150769", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483547369_s900150771", "status": 201, "ingest_ms": 26.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483541524_s900150772", "status": 201, "ingest_ms": 26.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554595_s900150773", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483554596_s900150774", "status": 201, "ingest_ms": 25.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554181_s900150775", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483554182_s900150776", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483554180_s900150777", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483554179_s900150778", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483554178_s900150779", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483554176_s900150781", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483554175_s900150782", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483554174_s900150783", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483554599_s900150784", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554597_s900150785", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483554598_s900150786", "status": 201, "ingest_ms": 24.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483554399_s900150787", "status": 201, "ingest_ms": 24.7, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483554397_s900150788", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483554398_s900150789", "status": 201, "ingest_ms": 25.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483554395_s900150791", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483562170_s900150792", "status": 201, "ingest_ms": 27.3, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547585_s900150750", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.4, "searchable_ms": 848.4, "polls": 15}
+{"native_id": "LAADS:8483554177_s900150780", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 1.3, "searchable_ms": 246.9, "polls": 5}
+{"native_id": "LAADS:8483547380_s900150760", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.5, "searchable_ms": 661.1, "polls": 12}
+{"native_id": "LAADS:8483562169_s900150793", "status": 201, "ingest_ms": 28.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554396_s900150790", "status": 201, "ingest_ms": 26.7, "sched_lag_ms": 0.7, "searchable_ms": 65.0, "polls": 2}
+{"native_id": "LAADS:8483562167_s900150794", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483547370_s900150770", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.6, "searchable_ms": 483.1, "polls": 9}
+{"native_id": "LAADS:8483562168_s900150795", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483561960_s900150796", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483561959_s900150797", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483561754_s900150798", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483561753_s900150799", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483561752_s900150801", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483570615_s900150802", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483570616_s900150803", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483570421_s900150804", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483570420_s900150805", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483570418_s900150806", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483570417_s900150807", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483570416_s900150808", "status": 201, "ingest_ms": 21.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483570419_s900150809", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483570222_s900150811", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483570221_s900150812", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483570218_s900150813", "status": 201, "ingest_ms": 25.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570220_s900150814", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570219_s900150815", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483570217_s900150816", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483579209_s900150817", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483579205_s900150818", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483579208_s900150819", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483579204_s900150821", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483579206_s900150822", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483579203_s900150823", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483579005_s900150824", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483579004_s900150825", "status": 201, "ingest_ms": 22.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483579003_s900150826", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483578798_s900150827", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483578797_s900150828", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483578796_s900150829", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483587441_s900150831", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483587243_s900150832", "status": 201, "ingest_ms": 21.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483587242_s900150833", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483587241_s900150834", "status": 201, "ingest_ms": 26.4, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483587238_s900150835", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483587240_s900150836", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483587239_s900150837", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483587025_s900150838", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483595736_s900150839", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483595536_s900150841", "status": 201, "ingest_ms": 26.5, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483595334_s900150842", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483595333_s900150843", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483595535_s900150840", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.8, "searchable_ms": 67.9, "polls": 2}
+{"native_id": "LAADS:8483579207_s900150820", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.0, "searchable_ms": 477.9, "polls": 9}
+{"native_id": "LAADS:8483561751_s900150800", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 1.0, "searchable_ms": 879.0, "polls": 16}
+{"native_id": "LAADS:8483605051_s900150844", "status": 201, "ingest_ms": 26.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483605050_s900150845", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483587440_s900150830", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.6, "searchable_ms": 306.7, "polls": 6}
+{"native_id": "LAADS:8483604851_s900150846", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483570223_s900150810", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.9, "searchable_ms": 729.3, "polls": 13}
+{"native_id": "LAADS:8483604850_s900150847", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483612327_s900150848", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483612326_s900150849", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483612324_s900150851", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483612114_s900150852", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483619363_s900150853", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483619365_s900150854", "status": 201, "ingest_ms": 25.8, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483619364_s900150855", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.4}
+{"native_id": "LAADS:8483619162_s900150856", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483619163_s900150857", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8485762057_s900150858", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8485772180_s900150859", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8485772178_s900150861", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8485771975_s900150862", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8485771974_s900150863", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8485771775_s900150864", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8485771776_s900150865", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8485772181_s900150866", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8485779465_s900150867", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8485779066_s900150868", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8485779065_s900150869", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8485789660_s900150871", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8485789294_s900150872", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8485789293_s900150873", "status": 201, "ingest_ms": 23.4, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8485789292_s900150874", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8485799952_s900150875", "status": 201, "ingest_ms": 26.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547791_s900150876", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483547790_s900150877", "status": 201, "ingest_ms": 24.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483547789_s900150878", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483547788_s900150879", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483547591_s900150881", "status": 201, "ingest_ms": 26.2, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483547590_s900150882", "status": 201, "ingest_ms": 25.7, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483547589_s900150883", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483547588_s900150884", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483554188_s900150885", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483554189_s900150886", "status": 201, "ingest_ms": 25.3, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483554187_s900150887", "status": 201, "ingest_ms": 26.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483554186_s900150888", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483554184_s900150889", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483554183_s900150891", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483554611_s900150892", "status": 201, "ingest_ms": 25.8, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554612_s900150893", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483554610_s900150894", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483612325_s900150850", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.9, "searchable_ms": 894.8, "polls": 16}
+{"native_id": "LAADS:8483547592_s900150880", "status": 201, "ingest_ms": 25.4, "sched_lag_ms": 1.2, "searchable_ms": 298.1, "polls": 6}
+{"native_id": "LAADS:8483554609_s900150895", "status": 201, "ingest_ms": 30.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8485772179_s900150860", "status": 201, "ingest_ms": 23.7, "sched_lag_ms": 0.3, "searchable_ms": 715.6, "polls": 13}
+{"native_id": "LAADS:8483554608_s900150896", "status": 201, "ingest_ms": 25.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483554185_s900150890", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.8, "searchable_ms": 123.0, "polls": 3}
+{"native_id": "LAADS:8485789661_s900150870", "status": 201, "ingest_ms": 23.8, "sched_lag_ms": 0.2, "searchable_ms": 532.9, "polls": 10}
+{"native_id": "LAADS:8483554606_s900150897", "status": 201, "ingest_ms": 28.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483554607_s900150898", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483554605_s900150899", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483554603_s900150901", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483554602_s900150902", "status": 201, "ingest_ms": 22.1, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554601_s900150903", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554600_s900150904", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483554409_s900150905", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554407_s900150906", "status": 201, "ingest_ms": 21.6, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483554408_s900150907", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483554405_s900150908", "status": 201, "ingest_ms": 21.8, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483554406_s900150909", "status": 201, "ingest_ms": 23.0, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483554403_s900150911", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483554402_s900150912", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483554401_s900150913", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483554400_s900150914", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483562188_s900150915", "status": 201, "ingest_ms": 25.9, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483562187_s900150916", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483562186_s900150917", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483562185_s900150918", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483562184_s900150919", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483562180_s900150921", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483562183_s900150922", "status": 201, "ingest_ms": 22.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483562179_s900150923", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483562178_s900150924", "status": 201, "ingest_ms": 24.9, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483562181_s900150925", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483562177_s900150926", "status": 201, "ingest_ms": 23.2, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483562175_s900150927", "status": 201, "ingest_ms": 24.6, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483562176_s900150928", "status": 201, "ingest_ms": 22.3, "sched_lag_ms": 0.4}
+{"native_id": "LAADS:8483562173_s900150929", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483562174_s900150931", "status": 201, "ingest_ms": 24.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483562171_s900150932", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483561970_s900150933", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483561969_s900150934", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483561968_s900150935", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483561967_s900150936", "status": 201, "ingest_ms": 26.4, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483561966_s900150937", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483561965_s900150938", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483561963_s900150939", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483561962_s900150941", "status": 201, "ingest_ms": 23.9, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483561961_s900150942", "status": 201, "ingest_ms": 26.1, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483561768_s900150943", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483561766_s900150944", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483561767_s900150945", "status": 201, "ingest_ms": 27.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483554404_s900150910", "status": 201, "ingest_ms": 22.2, "sched_lag_ms": 0.2, "searchable_ms": 715.3, "polls": 13}
+{"native_id": "LAADS:8483561765_s900150946", "status": 201, "ingest_ms": 27.3, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483561964_s900150940", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.6, "searchable_ms": 124.5, "polls": 3}
+{"native_id": "LAADS:8483561764_s900150947", "status": 201, "ingest_ms": 26.8, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483554604_s900150900", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 0.5, "searchable_ms": 952.9, "polls": 17}
+{"native_id": "LAADS:8483562182_s900150920", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.4, "searchable_ms": 552.8, "polls": 10}
+{"native_id": "LAADS:8483561763_s900150948", "status": 201, "ingest_ms": 29.1, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483562172_s900150930", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 1.2, "searchable_ms": 363.6, "polls": 7}
+{"native_id": "LAADS:8483561762_s900150949", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483561759_s900150951", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483561761_s900150952", "status": 201, "ingest_ms": 22.7, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483561757_s900150953", "status": 201, "ingest_ms": 21.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483561756_s900150954", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483561758_s900150955", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483561755_s900150956", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483570629_s900150957", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483570627_s900150958", "status": 201, "ingest_ms": 22.4, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483570626_s900150959", "status": 201, "ingest_ms": 23.1, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483570625_s900150961", "status": 201, "ingest_ms": 23.6, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483570624_s900150962", "status": 201, "ingest_ms": 22.5, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483570623_s900150963", "status": 201, "ingest_ms": 22.8, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483570621_s900150964", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570622_s900150965", "status": 201, "ingest_ms": 22.6, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483570620_s900150966", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483570619_s900150967", "status": 201, "ingest_ms": 25.8, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483570618_s900150968", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483570617_s900150969", "status": 201, "ingest_ms": 24.1, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483570429_s900150971", "status": 201, "ingest_ms": 25.6, "sched_lag_ms": 0.9}
+{"native_id": "LAADS:8483570428_s900150972", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483570425_s900150973", "status": 201, "ingest_ms": 24.2, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483570427_s900150974", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483570426_s900150975", "status": 201, "ingest_ms": 24.0, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570423_s900150976", "status": 201, "ingest_ms": 26.1, "sched_lag_ms": 1.3}
+{"native_id": "LAADS:8483570424_s900150977", "status": 201, "ingest_ms": 26.6, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483570422_s900150978", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570235_s900150979", "status": 201, "ingest_ms": 24.7, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483570234_s900150981", "status": 201, "ingest_ms": 25.3, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483570231_s900150982", "status": 201, "ingest_ms": 26.5, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483570232_s900150983", "status": 201, "ingest_ms": 27.0, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483570230_s900150984", "status": 201, "ingest_ms": 27.4, "sched_lag_ms": 0.7}
+{"native_id": "LAADS:8483570229_s900150985", "status": 201, "ingest_ms": 24.5, "sched_lag_ms": 0.1}
+{"native_id": "LAADS:8483570228_s900150986", "status": 201, "ingest_ms": 24.4, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570227_s900150987", "status": 201, "ingest_ms": 25.4, "sched_lag_ms": 0.6}
+{"native_id": "LAADS:8483570226_s900150988", "status": 201, "ingest_ms": 24.3, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483570224_s900150989", "status": 201, "ingest_ms": 25.0, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483579215_s900150991", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 1.0}
+{"native_id": "LAADS:8483579214_s900150992", "status": 201, "ingest_ms": 25.9, "sched_lag_ms": 0.8}
+{"native_id": "LAADS:8483579213_s900150993", "status": 201, "ingest_ms": 25.5, "sched_lag_ms": 0.3}
+{"native_id": "LAADS:8483579211_s900150994", "status": 201, "ingest_ms": 26.0, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483579212_s900150995", "status": 201, "ingest_ms": 27.5, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483579210_s900150996", "status": 201, "ingest_ms": 29.7, "sched_lag_ms": 1.2}
+{"native_id": "LAADS:8483579017_s900150997", "status": 201, "ingest_ms": 28.2, "sched_lag_ms": 1.1}
+{"native_id": "LAADS:8483561760_s900150950", "status": 201, "ingest_ms": 23.3, "sched_lag_ms": 0.8, "searchable_ms": 945.6, "polls": 17}
+{"native_id": "LAADS:8483579016_s900150998", "status": 201, "ingest_ms": 25.2, "sched_lag_ms": 0.5}
+{"native_id": "LAADS:8483570233_s900150980", "status": 201, "ingest_ms": 26.2, "sched_lag_ms": 0.4, "searchable_ms": 367.1, "polls": 7}
+{"native_id": "LAADS:8483570628_s900150960", "status": 201, "ingest_ms": 23.5, "sched_lag_ms": 0.6, "searchable_ms": 776.0, "polls": 14}
+{"native_id": "LAADS:8483579015_s900150999", "status": 201, "ingest_ms": 27.2, "sched_lag_ms": 0.2}
+{"native_id": "LAADS:8483570225_s900150990", "status": 201, "ingest_ms": 26.2, "sched_lag_ms": 1.3, "searchable_ms": 184.6, "polls": 4}
+{"native_id": "LAADS:8483570430_s900150970", "status": 201, "ingest_ms": 25.1, "sched_lag_ms": 0.4, "searchable_ms": 586.6, "polls": 11}

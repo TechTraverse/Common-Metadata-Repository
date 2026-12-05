@@ -1,0 +1,600 @@
+{"native_id": "LAADS:8365557747_s900111001", "status": 201, "ingest_ms": 461.6, "sched_lag_ms": 45.8, "searchable_ms": 1613.8, "polls": 2}
+{"native_id": "LAADS:8365558556_s900111007", "status": 201, "ingest_ms": 504.1, "sched_lag_ms": 7.5, "searchable_ms": 1380.9, "polls": 2}
+{"native_id": "LAADS:8365557975_s900111004", "status": 201, "ingest_ms": 539.2, "sched_lag_ms": 4.7, "searchable_ms": 1603.5, "polls": 2}
+{"native_id": "LAADS:8365557641_s900111000", "status": 201, "ingest_ms": 260.9, "sched_lag_ms": 0.4, "searchable_ms": 3320.6, "polls": 4}
+{"native_id": "LAADS:8365558557_s900111006", "status": 201, "ingest_ms": 384.2, "sched_lag_ms": 13.4, "searchable_ms": 3267.6, "polls": 3}
+{"native_id": "LAADS:8365558902_s900111010", "status": 201, "ingest_ms": 516.5, "sched_lag_ms": 49.5, "searchable_ms": 4290.8, "polls": 3}
+{"native_id": "LAADS:8365558903_s900111009", "status": 201, "ingest_ms": 501.7, "sched_lag_ms": 12.6, "searchable_ms": 4422.3, "polls": 3}
+{"native_id": "LAADS:8365557912_s900111003", "status": 201, "ingest_ms": 290.5, "sched_lag_ms": 12.8, "searchable_ms": 5107.8, "polls": 4}
+{"native_id": "LAADS:8365558302_s900111008", "status": 201, "ingest_ms": 470.6, "sched_lag_ms": 31.9, "searchable_ms": 5011.3, "polls": 3}
+{"native_id": "LAADS:8365558228_s900111005", "status": 201, "ingest_ms": 359.8, "sched_lag_ms": 33.2, "searchable_ms": 5287.0, "polls": 4}
+{"native_id": "LAADS:8365557911_s900111002", "status": 201, "ingest_ms": 431.2, "sched_lag_ms": 27.5, "searchable_ms": 5939.5, "polls": 4}
+{"native_id": "LAADS:8365563410_s900111020", "status": 201, "ingest_ms": 610.1, "sched_lag_ms": 26.7, "searchable_ms": 5031.2, "polls": 3}
+{"native_id": "LAADS:8365560847_s900111016", "status": 201, "ingest_ms": 637.9, "sched_lag_ms": 12.2, "searchable_ms": 5405.7, "polls": 3}
+{"native_id": "LAADS:8365558736_s900111012", "status": 201, "ingest_ms": 452.0, "sched_lag_ms": 24.5, "searchable_ms": 10026.8, "polls": 4}
+{"native_id": "LAADS:8365577531_s900111023", "status": 201, "ingest_ms": 559.3, "sched_lag_ms": 30.9, "searchable_ms": 9636.0, "polls": 3}
+{"native_id": "LAADS:8365550285_s900111024", "status": 201, "ingest_ms": 721.3, "sched_lag_ms": 21.1, "searchable_ms": 10569.2, "polls": 3}
+{"native_id": "LAADS:8365558846_s900111011", "status": 201, "ingest_ms": 476.1, "sched_lag_ms": 13.7, "searchable_ms": 11871.7, "polls": 4}
+{"native_id": "LAADS:8365563361_s900111019", "status": 201, "ingest_ms": 744.3, "sched_lag_ms": 29.4, "searchable_ms": 11226.5, "polls": 3}
+{"native_id": "LAADS:8365563360_s900111018", "status": 201, "ingest_ms": 784.6, "sched_lag_ms": 12.5, "searchable_ms": 11530.5, "polls": 3}
+{"native_id": "LAADS:8365550637_s900111028", "status": 201, "ingest_ms": 669.2, "sched_lag_ms": 15.5, "searchable_ms": 11267.9, "polls": 3}
+{"native_id": "LAADS:8365563841_s900111021", "status": 201, "ingest_ms": 859.9, "sched_lag_ms": 28.9, "searchable_ms": 11555.6, "polls": 3}
+{"native_id": "LAADS:8365561426_s900111013", "status": 201, "ingest_ms": 437.3, "sched_lag_ms": 38.6, "searchable_ms": 12393.2, "polls": 4}
+{"native_id": "LAADS:8365562142_s900111017", "status": 201, "ingest_ms": 870.7, "sched_lag_ms": 12.5, "searchable_ms": 12161.2, "polls": 3}
+{"native_id": "LAADS:8365550638_s900111029", "status": 201, "ingest_ms": 715.1, "sched_lag_ms": 26.2, "searchable_ms": 11724.0, "polls": 3}
+{"native_id": "LAADS:8365550326_s900111026", "status": 201, "ingest_ms": 730.5, "sched_lag_ms": 22.0, "searchable_ms": 12509.5, "polls": 4}
+{"native_id": "LAADS:8365569425_s900111022", "status": 201, "ingest_ms": 685.4, "sched_lag_ms": 20.0, "searchable_ms": 12773.2, "polls": 3}
+{"native_id": "LAADS:8365549995_s900111025", "status": 201, "ingest_ms": 989.7, "sched_lag_ms": 12.4, "searchable_ms": 12501.8, "polls": 4}
+{"native_id": "LAADS:8365550544_s900111027", "status": 201, "ingest_ms": 919.1, "sched_lag_ms": 23.8, "searchable_ms": 12503.7, "polls": 3}
+{"native_id": "LAADS:8365561359_s900111014", "status": 201, "ingest_ms": 678.6, "sched_lag_ms": 21.8, "searchable_ms": 13585.5, "polls": 4}
+{"native_id": "LAADS:8365550911_s900111032", "status": 201, "ingest_ms": 731.7, "sched_lag_ms": 7.5, "searchable_ms": 12674.3, "polls": 3}
+{"native_id": "LAADS:8365551188_s900111034", "status": 201, "ingest_ms": 553.8, "sched_lag_ms": 9.0, "searchable_ms": 13182.1, "polls": 3}
+{"native_id": "LAADS:8365551568_s900111035", "status": 201, "ingest_ms": 749.1, "sched_lag_ms": 9.0, "searchable_ms": 13752.2, "polls": 4}
+{"native_id": "LAADS:8365561168_s900111015", "status": 201, "ingest_ms": 627.0, "sched_lag_ms": 18.7, "searchable_ms": 15108.4, "polls": 3}
+{"native_id": "LAADS:8365551733_s900111039", "status": 201, "ingest_ms": 1255.8, "sched_lag_ms": 23.0, "searchable_ms": 13428.8, "polls": 3}
+{"native_id": "LAADS:8365550800_s900111031", "status": 201, "ingest_ms": 1001.1, "sched_lag_ms": 13.9, "searchable_ms": 14534.1, "polls": 4}
+{"native_id": "LAADS:8365551774_s900111041", "status": 201, "ingest_ms": 1375.8, "sched_lag_ms": 21.0, "searchable_ms": 15007.0, "polls": 4}
+{"native_id": "LAADS:8365551478_s900111036", "status": 201, "ingest_ms": 912.3, "sched_lag_ms": 32.2, "searchable_ms": 16850.5, "polls": 4}
+{"native_id": "LAADS:8365550799_s900111030", "status": 201, "ingest_ms": 829.5, "sched_lag_ms": 29.0, "searchable_ms": 17245.5, "polls": 4}
+{"native_id": "LAADS:8365551773_s900111040", "status": 201, "ingest_ms": 1278.2, "sched_lag_ms": 13.0, "searchable_ms": 16324.2, "polls": 4}
+{"native_id": "LAADS:8365552009_s900111044", "status": 201, "ingest_ms": 1046.6, "sched_lag_ms": 22.4, "searchable_ms": 16667.7, "polls": 4}
+{"native_id": "LAADS:8365551130_s900111033", "status": 201, "ingest_ms": 665.8, "sched_lag_ms": 16.3, "searchable_ms": 17625.9, "polls": 3}
+{"native_id": "LAADS:8365551649_s900111038", "status": 201, "ingest_ms": 1045.0, "sched_lag_ms": 9.4, "searchable_ms": 17049.5, "polls": 4}
+{"native_id": "LAADS:8365552270_s900111047", "status": 201, "ingest_ms": 1391.3, "sched_lag_ms": 12.5, "searchable_ms": 16324.2, "polls": 3}
+{"native_id": "LAADS:8365551281_s900111037", "status": 201, "ingest_ms": 1370.2, "sched_lag_ms": 41.0, "searchable_ms": 17095.5, "polls": 5}
+{"native_id": "LAADS:8365551775_s900111042", "status": 201, "ingest_ms": 841.1, "sched_lag_ms": 7.2, "searchable_ms": 17412.8, "polls": 4}
+{"native_id": "LAADS:8365552271_s900111048", "status": 201, "ingest_ms": 1324.9, "sched_lag_ms": 31.6, "searchable_ms": 16630.6, "polls": 4}
+{"native_id": "LAADS:8365552007_s900111045", "status": 201, "ingest_ms": 1318.5, "sched_lag_ms": 11.6, "searchable_ms": 16823.5, "polls": 4}
+{"native_id": "LAADS:8376281320_s900111154", "status": 500, "ingest_ms": 12871.7, "sched_lag_ms": 54.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552536_s900111051", "status": 201, "ingest_ms": 1177.4, "sched_lag_ms": 28.3, "searchable_ms": 16973.1, "polls": 4}
+{"native_id": "LAADS:8376283521_s900111160", "status": 500, "ingest_ms": 12862.1, "sched_lag_ms": 1.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376272826_s900111144", "status": 500, "ingest_ms": 13598.2, "sched_lag_ms": 72.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376283522_s900111161", "status": 500, "ingest_ms": 12776.9, "sched_lag_ms": 44.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376281321_s900111155", "status": 500, "ingest_ms": 13113.8, "sched_lag_ms": 15.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365551865_s900111043", "status": 201, "ingest_ms": 1573.3, "sched_lag_ms": 31.5, "searchable_ms": 17434.2, "polls": 4}
+{"native_id": "LAADS:8376285844_s900111170", "status": 500, "ingest_ms": 13111.6, "sched_lag_ms": 103.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376284239_s900111164", "status": 500, "ingest_ms": 13503.6, "sched_lag_ms": 17.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376287544_s900111176", "status": 500, "ingest_ms": 12938.6, "sched_lag_ms": 44.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376286225_s900111171", "status": 500, "ingest_ms": 13307.8, "sched_lag_ms": 91.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376285307_s900111167", "status": 500, "ingest_ms": 13592.5, "sched_lag_ms": 30.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376286226_s900111172", "status": 500, "ingest_ms": 13307.9, "sched_lag_ms": 78.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552008_s900111046", "status": 201, "ingest_ms": 1150.3, "sched_lag_ms": 4.7, "searchable_ms": 18580.5, "polls": 5}
+{"native_id": "LAADS:8376284238_s900111163", "status": 500, "ingest_ms": 13850.8, "sched_lag_ms": 43.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376288311_s900111181", "status": 500, "ingest_ms": 13000.3, "sched_lag_ms": 5.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376288307_s900111178", "status": 500, "ingest_ms": 13157.8, "sched_lag_ms": 36.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376288309_s900111180", "status": 500, "ingest_ms": 13045.7, "sched_lag_ms": 49.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376286837_s900111177", "status": 500, "ingest_ms": 13247.9, "sched_lag_ms": 5.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376287545_s900111174", "status": 500, "ingest_ms": 13374.1, "sched_lag_ms": 54.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376286838_s900111175", "status": 500, "ingest_ms": 13362.7, "sched_lag_ms": 50.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376285843_s900111168", "status": 500, "ingest_ms": 13860.3, "sched_lag_ms": 85.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376293170_s900111194", "status": 500, "ingest_ms": 12592.7, "sched_lag_ms": 154.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376286227_s900111173", "status": 500, "ingest_ms": 13984.7, "sched_lag_ms": 77.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376295522_s900111203", "status": 500, "ingest_ms": 12530.4, "sched_lag_ms": 61.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289991_s900111192", "status": 500, "ingest_ms": 13018.5, "sched_lag_ms": 124.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289394_s900111185", "status": 500, "ingest_ms": 13475.1, "sched_lag_ms": 20.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376298393_s900111209", "status": 500, "ingest_ms": 12244.5, "sched_lag_ms": 55.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376294445_s900111197", "status": 500, "ingest_ms": 12778.8, "sched_lag_ms": 123.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376283523_s900111162", "status": 500, "ingest_ms": 14614.2, "sched_lag_ms": 40.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376288308_s900111179", "status": 500, "ingest_ms": 13795.1, "sched_lag_ms": 9.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299791_s900111216", "status": 500, "ingest_ms": 11842.9, "sched_lag_ms": 112.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289396_s900111186", "status": 500, "ingest_ms": 13371.7, "sched_lag_ms": 84.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289400_s900111190", "status": 500, "ingest_ms": 13133.2, "sched_lag_ms": 123.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376288312_s900111183", "status": 500, "ingest_ms": 13598.8, "sched_lag_ms": 11.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376295520_s900111198", "status": 500, "ingest_ms": 12737.4, "sched_lag_ms": 127.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376285306_s900111166", "status": 500, "ingest_ms": 14444.1, "sched_lag_ms": 25.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376288310_s900111182", "status": 500, "ingest_ms": 13662.6, "sched_lag_ms": 13.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376294444_s900111196", "status": 500, "ingest_ms": 12865.6, "sched_lag_ms": 146.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376298392_s900111207", "status": 500, "ingest_ms": 12386.2, "sched_lag_ms": 91.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376293171_s900111195", "status": 500, "ingest_ms": 12929.5, "sched_lag_ms": 150.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376295521_s900111200", "status": 500, "ingest_ms": 12706.8, "sched_lag_ms": 124.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376297203_s900111204", "status": 500, "ingest_ms": 12595.3, "sched_lag_ms": 36.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376291934_s900111193", "status": 500, "ingest_ms": 13059.1, "sched_lag_ms": 127.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289398_s900111188", "status": 500, "ingest_ms": 13331.5, "sched_lag_ms": 120.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289397_s900111187", "status": 500, "ingest_ms": 13449.2, "sched_lag_ms": 95.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376297200_s900111201", "status": 500, "ingest_ms": 12790.4, "sched_lag_ms": 87.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289395_s900111184", "status": 500, "ingest_ms": 13731.5, "sched_lag_ms": 17.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376297201_s900111202", "status": 500, "ingest_ms": 12789.2, "sched_lag_ms": 77.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376298391_s900111206", "status": 500, "ingest_ms": 12629.3, "sched_lag_ms": 82.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299086_s900111210", "status": 500, "ingest_ms": 12633.9, "sched_lag_ms": 21.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376297202_s900111205", "status": 500, "ingest_ms": 12833.4, "sched_lag_ms": 90.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299088_s900111212", "status": 500, "ingest_ms": 12695.0, "sched_lag_ms": 9.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552272_s900111049", "status": 201, "ingest_ms": 1405.2, "sched_lag_ms": 7.7, "searchable_ms": 19875.0, "polls": 5}
+{"native_id": "LAADS:8376302905_s900111229", "status": 500, "ingest_ms": 12414.2, "sched_lag_ms": 20.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301240_s900111220", "status": 500, "ingest_ms": 12903.0, "sched_lag_ms": 55.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301771_s900111225", "status": 500, "ingest_ms": 12696.9, "sched_lag_ms": 12.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299087_s900111211", "status": 500, "ingest_ms": 13446.1, "sched_lag_ms": 41.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301241_s900111221", "status": 500, "ingest_ms": 12960.0, "sched_lag_ms": 45.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305013_s900111236", "status": 500, "ingest_ms": 12328.6, "sched_lag_ms": 15.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376302904_s900111227", "status": 500, "ingest_ms": 12792.3, "sched_lag_ms": 11.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301243_s900111223", "status": 500, "ingest_ms": 12983.5, "sched_lag_ms": 42.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301770_s900111226", "status": 500, "ingest_ms": 12844.1, "sched_lag_ms": 33.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299788_s900111213", "status": 500, "ingest_ms": 13659.9, "sched_lag_ms": 9.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289399_s900111189", "status": 500, "ingest_ms": 15032.6, "sched_lag_ms": 112.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299787_s900111214", "status": 500, "ingest_ms": 13800.2, "sched_lag_ms": 95.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376294443_s900111199", "status": 500, "ingest_ms": 14520.0, "sched_lag_ms": 133.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301242_s900111222", "status": 500, "ingest_ms": 14103.4, "sched_lag_ms": 23.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376300357_s900111219", "status": 500, "ingest_ms": 14360.2, "sched_lag_ms": 31.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376302339_s900111228", "status": 500, "ingest_ms": 14049.5, "sched_lag_ms": 44.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299789_s900111215", "status": 500, "ingest_ms": 14651.1, "sched_lag_ms": 111.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376304706_s900111232", "status": 500, "ingest_ms": 13925.9, "sched_lag_ms": 36.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299790_s900111217", "status": 500, "ingest_ms": 14616.6, "sched_lag_ms": 99.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376312002_s900111242", "status": 500, "ingest_ms": 13456.9, "sched_lag_ms": 9.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305014_s900111237", "status": 500, "ingest_ms": 13708.6, "sched_lag_ms": 11.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376304707_s900111233", "status": 500, "ingest_ms": 13871.1, "sched_lag_ms": 86.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376312003_s900111243", "status": 500, "ingest_ms": 13430.9, "sched_lag_ms": 36.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376302906_s900111230", "status": 500, "ingest_ms": 14103.5, "sched_lag_ms": 24.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376308034_s900111259", "status": 500, "ingest_ms": 12735.1, "sched_lag_ms": 144.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376312004_s900111241", "status": 500, "ingest_ms": 13781.2, "sched_lag_ms": 29.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376309374_s900111252", "status": 500, "ingest_ms": 13110.7, "sched_lag_ms": 151.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376304708_s900111234", "status": 500, "ingest_ms": 14120.6, "sched_lag_ms": 44.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305016_s900111239", "status": 500, "ingest_ms": 13910.9, "sched_lag_ms": 36.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376309375_s900111253", "status": 500, "ingest_ms": 13213.2, "sched_lag_ms": 158.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376304709_s900111235", "status": 500, "ingest_ms": 14264.4, "sched_lag_ms": 18.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376301244_s900111224", "status": 500, "ingest_ms": 14820.6, "sched_lag_ms": 17.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376289990_s900111191", "status": 500, "ingest_ms": 16425.6, "sched_lag_ms": 89.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376311246_s900111245", "status": 500, "ingest_ms": 13775.1, "sched_lag_ms": 42.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376299085_s900111208", "status": 500, "ingest_ms": 15596.4, "sched_lag_ms": 87.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376312005_s900111244", "status": 500, "ingest_ms": 13840.2, "sched_lag_ms": 44.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376309376_s900111251", "status": 500, "ingest_ms": 13443.5, "sched_lag_ms": 132.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376311245_s900111246", "status": 500, "ingest_ms": 13825.6, "sched_lag_ms": 10.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305846_s900111270", "status": 500, "ingest_ms": 12593.9, "sched_lag_ms": 44.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305015_s900111238", "status": 500, "ingest_ms": 14251.9, "sched_lag_ms": 61.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305017_s900111240", "status": 500, "ingest_ms": 14240.9, "sched_lag_ms": 3.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376300356_s900111218", "status": 500, "ingest_ms": 15286.2, "sched_lag_ms": 66.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552816_s900111056", "status": 201, "ingest_ms": 1048.9, "sched_lag_ms": 29.0, "searchable_ms": 22401.9, "polls": 6}
+{"native_id": "LAADS:8365552817_s900111057", "status": 201, "ingest_ms": 1197.0, "sched_lag_ms": 7.6, "searchable_ms": 22227.8, "polls": 6}
+{"native_id": "LAADS:8365552606_s900111053", "status": 201, "ingest_ms": 1277.3, "sched_lag_ms": 17.2, "searchable_ms": 22371.0, "polls": 5}
+{"native_id": "LAADS:8376302907_s900111231", "status": 500, "ingest_ms": 14743.7, "sched_lag_ms": 26.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376319574_s900111275", "status": 500, "ingest_ms": 12862.6, "sched_lag_ms": 83.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376311244_s900111247", "status": 500, "ingest_ms": 14287.4, "sched_lag_ms": 95.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376307250_s900111260", "status": 500, "ingest_ms": 13598.0, "sched_lag_ms": 135.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305847_s900111271", "status": 500, "ingest_ms": 13253.5, "sched_lag_ms": 25.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552608_s900111055", "status": 201, "ingest_ms": 1185.1, "sched_lag_ms": 41.8, "searchable_ms": 22863.4, "polls": 5}
+{"native_id": "LAADS:8376309371_s900111256", "status": 500, "ingest_ms": 13985.9, "sched_lag_ms": 174.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376310130_s900111248", "status": 500, "ingest_ms": 14496.4, "sched_lag_ms": 91.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376318075_s900111278", "status": 500, "ingest_ms": 13068.8, "sched_lag_ms": 26.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376316941_s900111280", "status": 500, "ingest_ms": 12998.5, "sched_lag_ms": 13.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376306686_s900111263", "status": 500, "ingest_ms": 13851.0, "sched_lag_ms": 111.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552881_s900111060", "status": 201, "ingest_ms": 1095.3, "sched_lag_ms": 23.5, "searchable_ms": 22994.3, "polls": 6}
+{"native_id": "LAADS:8376306685_s900111264", "status": 500, "ingest_ms": 13811.2, "sched_lag_ms": 105.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552191_s900111062", "status": 201, "ingest_ms": 1009.9, "sched_lag_ms": 8.4, "searchable_ms": 23090.2, "polls": 6}
+{"native_id": "LAADS:8376306688_s900111261", "status": 500, "ingest_ms": 14059.8, "sched_lag_ms": 132.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552607_s900111054", "status": 201, "ingest_ms": 1194.0, "sched_lag_ms": 19.6, "searchable_ms": 23461.3, "polls": 5}
+{"native_id": "LAADS:8376305305_s900111273", "status": 500, "ingest_ms": 13835.1, "sched_lag_ms": 19.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552149_s900111063", "status": 201, "ingest_ms": 1174.6, "sched_lag_ms": 7.5, "searchable_ms": 23245.5, "polls": 7}
+{"native_id": "LAADS:8376309373_s900111254", "status": 500, "ingest_ms": 14711.0, "sched_lag_ms": 168.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376318074_s900111279", "status": 500, "ingest_ms": 14242.9, "sched_lag_ms": 9.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315737_s900111286", "status": 500, "ingest_ms": 13839.5, "sched_lag_ms": 75.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305849_s900111268", "status": 500, "ingest_ms": 14787.6, "sched_lag_ms": 53.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376306180_s900111266", "status": 500, "ingest_ms": 14862.9, "sched_lag_ms": 86.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376316940_s900111281", "status": 500, "ingest_ms": 14250.3, "sched_lag_ms": 52.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376319572_s900111276", "status": 500, "ingest_ms": 14466.9, "sched_lag_ms": 95.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315738_s900111285", "status": 500, "ingest_ms": 14111.6, "sched_lag_ms": 102.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376313910_s900111297", "status": 500, "ingest_ms": 13624.8, "sched_lag_ms": 2.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376319573_s900111277", "status": 500, "ingest_ms": 14659.8, "sched_lag_ms": 67.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376306687_s900111262", "status": 500, "ingest_ms": 15568.8, "sched_lag_ms": 130.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376313908_s900111299", "status": 500, "ingest_ms": 13824.1, "sched_lag_ms": 41.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376306179_s900111267", "status": 500, "ingest_ms": 15525.9, "sched_lag_ms": 70.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376313475_s900111300", "status": 500, "ingest_ms": 13958.2, "sched_lag_ms": 12.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315739_s900111284", "status": 500, "ingest_ms": 14851.4, "sched_lag_ms": 94.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315095_s900111289", "status": 500, "ingest_ms": 14688.5, "sched_lag_ms": 68.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376314494_s900111291", "status": 500, "ingest_ms": 14611.5, "sched_lag_ms": 47.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305848_s900111269", "status": 500, "ingest_ms": 15955.0, "sched_lag_ms": 28.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376308035_s900111257", "status": 500, "ingest_ms": 16745.7, "sched_lag_ms": 154.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376318076_s900111274", "status": 500, "ingest_ms": 16064.2, "sched_lag_ms": 19.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376310128_s900111250", "status": 500, "ingest_ms": 17287.8, "sched_lag_ms": 40.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376314490_s900111296", "status": 500, "ingest_ms": 15018.0, "sched_lag_ms": 14.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376314492_s900111293", "status": 500, "ingest_ms": 15112.3, "sched_lag_ms": 73.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376314493_s900111292", "status": 500, "ingest_ms": 15222.6, "sched_lag_ms": 13.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376316938_s900111283", "status": 500, "ingest_ms": 15592.5, "sched_lag_ms": 103.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315094_s900111290", "status": 500, "ingest_ms": 15276.3, "sched_lag_ms": 74.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315096_s900111288", "status": 500, "ingest_ms": 15413.5, "sched_lag_ms": 43.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376305306_s900111272", "status": 500, "ingest_ms": 16235.1, "sched_lag_ms": 25.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376308033_s900111258", "status": 500, "ingest_ms": 16834.9, "sched_lag_ms": 127.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376320102_s900111306", "status": 500, "ingest_ms": 14533.3, "sched_lag_ms": 32.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376313473_s900111302", "status": 500, "ingest_ms": 14770.7, "sched_lag_ms": 7.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376316939_s900111282", "status": 500, "ingest_ms": 15741.7, "sched_lag_ms": 39.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376306684_s900111265", "status": 500, "ingest_ms": 16522.6, "sched_lag_ms": 110.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376315736_s900111287", "status": 500, "ingest_ms": 15492.9, "sched_lag_ms": 40.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376320101_s900111305", "status": 500, "ingest_ms": 14623.4, "sched_lag_ms": 16.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376320686_s900111308", "status": 500, "ingest_ms": 14459.1, "sched_lag_ms": 30.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376313474_s900111301", "status": 500, "ingest_ms": 14924.2, "sched_lag_ms": 40.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376320100_s900111307", "status": 500, "ingest_ms": 14898.5, "sched_lag_ms": 27.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376314491_s900111294", "status": 500, "ingest_ms": 15481.7, "sched_lag_ms": 97.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376314489_s900111295", "status": 500, "ingest_ms": 15487.4, "sched_lag_ms": 59.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376309372_s900111255", "status": 500, "ingest_ms": 17385.3, "sched_lag_ms": 162.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329142_s900111341", "status": 500, "ingest_ms": 13113.3, "sched_lag_ms": 135.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552818_s900111058", "status": 201, "ingest_ms": 1363.9, "sched_lag_ms": 23.3, "searchable_ms": 26090.5, "polls": 7}
+{"native_id": "LAADS:8376313909_s900111298", "status": 500, "ingest_ms": 15575.5, "sched_lag_ms": 67.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376320687_s900111309", "status": 500, "ingest_ms": 15062.8, "sched_lag_ms": 50.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376312621_s900111304", "status": 500, "ingest_ms": 15356.5, "sched_lag_ms": 6.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376321287_s900111313", "status": 500, "ingest_ms": 15041.9, "sched_lag_ms": 35.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552605_s900111052", "status": 201, "ingest_ms": 1497.0, "sched_lag_ms": 22.5, "searchable_ms": 27042.9, "polls": 7}
+{"native_id": "LAADS:8365552192_s900111061", "status": 201, "ingest_ms": 1459.4, "sched_lag_ms": 25.4, "searchable_ms": 26628.2, "polls": 7}
+{"native_id": "LAADS:8376323314_s900111318", "status": 500, "ingest_ms": 15273.8, "sched_lag_ms": 38.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376321285_s900111310", "status": 500, "ingest_ms": 15638.7, "sched_lag_ms": 75.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376310129_s900111249", "status": 500, "ingest_ms": 18726.3, "sched_lag_ms": 66.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329800_s900111346", "status": 500, "ingest_ms": 13952.2, "sched_lag_ms": 19.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325328_s900111325", "status": 500, "ingest_ms": 15064.6, "sched_lag_ms": 31.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376327328_s900111333", "status": 500, "ingest_ms": 14789.3, "sched_lag_ms": 14.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376313014_s900111303", "status": 500, "ingest_ms": 16500.5, "sched_lag_ms": 32.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376328557_s900111336", "status": 500, "ingest_ms": 14876.6, "sched_lag_ms": 37.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376331374_s900111351", "status": 500, "ingest_ms": 14149.8, "sched_lag_ms": 33.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376322715_s900111314", "status": 500, "ingest_ms": 16000.6, "sched_lag_ms": 35.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376322717_s900111316", "status": 500, "ingest_ms": 15866.6, "sched_lag_ms": 74.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325331_s900111328", "status": 500, "ingest_ms": 15295.8, "sched_lag_ms": 69.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329141_s900111340", "status": 500, "ingest_ms": 14631.0, "sched_lag_ms": 139.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376324093_s900111320", "status": 500, "ingest_ms": 15756.2, "sched_lag_ms": 16.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376328556_s900111335", "status": 500, "ingest_ms": 15022.4, "sched_lag_ms": 7.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376324095_s900111322", "status": 500, "ingest_ms": 15677.5, "sched_lag_ms": 31.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376327327_s900111334", "status": 500, "ingest_ms": 15098.4, "sched_lag_ms": 14.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376323315_s900111319", "status": 500, "ingest_ms": 15873.6, "sched_lag_ms": 12.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376331929_s900111353", "status": 500, "ingest_ms": 14142.1, "sched_lag_ms": 76.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376324691_s900111324", "status": 500, "ingest_ms": 15638.1, "sched_lag_ms": 61.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376321957_s900111312", "status": 500, "ingest_ms": 16298.0, "sched_lag_ms": 63.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334126_s900111359", "status": 500, "ingest_ms": 13937.1, "sched_lag_ms": 90.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329799_s900111345", "status": 500, "ingest_ms": 14770.9, "sched_lag_ms": 10.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325898_s900111330", "status": 500, "ingest_ms": 15570.1, "sched_lag_ms": 3.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334127_s900111361", "status": 500, "ingest_ms": 14186.3, "sched_lag_ms": 9.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329139_s900111338", "status": 500, "ingest_ms": 15271.9, "sched_lag_ms": 117.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325332_s900111329", "status": 500, "ingest_ms": 15828.8, "sched_lag_ms": 45.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376332515_s900111357", "status": 500, "ingest_ms": 14476.8, "sched_lag_ms": 10.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329138_s900111337", "status": 500, "ingest_ms": 15479.1, "sched_lag_ms": 16.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325330_s900111326", "status": 500, "ingest_ms": 16042.0, "sched_lag_ms": 19.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376330594_s900111348", "status": 500, "ingest_ms": 14913.3, "sched_lag_ms": 53.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376331928_s900111352", "status": 500, "ingest_ms": 14775.2, "sched_lag_ms": 2.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329144_s900111343", "status": 500, "ingest_ms": 15139.8, "sched_lag_ms": 90.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376333410_s900111356", "status": 500, "ingest_ms": 14574.0, "sched_lag_ms": 8.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325899_s900111331", "status": 500, "ingest_ms": 15744.3, "sched_lag_ms": 96.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376322718_s900111317", "status": 500, "ingest_ms": 16496.0, "sched_lag_ms": 48.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376321286_s900111311", "status": 500, "ingest_ms": 16765.6, "sched_lag_ms": 82.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329140_s900111339", "status": 500, "ingest_ms": 15328.5, "sched_lag_ms": 164.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376324094_s900111321", "status": 500, "ingest_ms": 16337.0, "sched_lag_ms": 56.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334128_s900111360", "status": 500, "ingest_ms": 14395.5, "sched_lag_ms": 49.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334849_s900111362", "status": 500, "ingest_ms": 14361.7, "sched_lag_ms": 25.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376325329_s900111327", "status": 500, "ingest_ms": 16163.0, "sched_lag_ms": 11.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376327747_s900111332", "status": 500, "ingest_ms": 15897.8, "sched_lag_ms": 62.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376330595_s900111347", "status": 500, "ingest_ms": 15249.7, "sched_lag_ms": 2.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334852_s900111365", "status": 500, "ingest_ms": 14307.4, "sched_lag_ms": 45.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334853_s900111366", "status": 500, "ingest_ms": 14226.3, "sched_lag_ms": 78.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329145_s900111344", "status": 500, "ingest_ms": 15353.5, "sched_lag_ms": 51.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376331372_s900111349", "status": 500, "ingest_ms": 15115.7, "sched_lag_ms": 41.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376322716_s900111315", "status": 500, "ingest_ms": 16759.1, "sched_lag_ms": 99.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376324690_s900111323", "status": 500, "ingest_ms": 16368.0, "sched_lag_ms": 91.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376329143_s900111342", "status": 500, "ingest_ms": 15383.5, "sched_lag_ms": 126.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552535_s900111050", "status": 201, "ingest_ms": 1491.0, "sched_lag_ms": 6.9, "searchable_ms": 28776.6, "polls": 6}
+{"native_id": "LAADS:8376336898_s900111373", "status": 500, "ingest_ms": 14131.9, "sched_lag_ms": 40.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552877_s900111059", "status": 201, "ingest_ms": 1233.9, "sched_lag_ms": 18.2, "searchable_ms": 28657.2, "polls": 6}
+{"native_id": "LAADS:8376331931_s900111355", "status": 500, "ingest_ms": 15071.4, "sched_lag_ms": 48.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376331373_s900111350", "status": 500, "ingest_ms": 15464.4, "sched_lag_ms": 12.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334125_s900111358", "status": 500, "ingest_ms": 15118.3, "sched_lag_ms": 113.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334851_s900111363", "status": 500, "ingest_ms": 15062.4, "sched_lag_ms": 11.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376334850_s900111364", "status": 500, "ingest_ms": 15027.2, "sched_lag_ms": 9.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376336899_s900111375", "status": 500, "ingest_ms": 14412.5, "sched_lag_ms": 74.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376335576_s900111368", "status": 500, "ingest_ms": 14744.2, "sched_lag_ms": 93.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376336284_s900111371", "status": 500, "ingest_ms": 14654.0, "sched_lag_ms": 34.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376339747_s900111380", "status": 500, "ingest_ms": 14601.7, "sched_lag_ms": 0.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376339689_s900111381", "status": 500, "ingest_ms": 14541.8, "sched_lag_ms": 15.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376337545_s900111374", "status": 500, "ingest_ms": 14884.9, "sched_lag_ms": 33.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376336897_s900111372", "status": 500, "ingest_ms": 15095.2, "sched_lag_ms": 23.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376337546_s900111376", "status": 500, "ingest_ms": 15004.1, "sched_lag_ms": 35.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341935_s900111394", "status": 500, "ingest_ms": 14087.0, "sched_lag_ms": 53.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376338177_s900111378", "status": 500, "ingest_ms": 14903.1, "sched_lag_ms": 50.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376339748_s900111383", "status": 500, "ingest_ms": 14769.9, "sched_lag_ms": 3.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376335575_s900111367", "status": 500, "ingest_ms": 15525.2, "sched_lag_ms": 111.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376338316_s900111379", "status": 500, "ingest_ms": 15340.0, "sched_lag_ms": 13.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376337547_s900111377", "status": 500, "ingest_ms": 15512.0, "sched_lag_ms": 23.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341512_s900111387", "status": 500, "ingest_ms": 15153.4, "sched_lag_ms": 117.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342716_s900111399", "status": 500, "ingest_ms": 14690.6, "sched_lag_ms": 78.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376336896_s900111370", "status": 500, "ingest_ms": 16176.3, "sched_lag_ms": 54.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376340330_s900111385", "status": 500, "ingest_ms": 15426.5, "sched_lag_ms": 79.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342714_s900111396", "status": 500, "ingest_ms": 14939.8, "sched_lag_ms": 17.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376331930_s900111354", "status": 500, "ingest_ms": 16978.3, "sched_lag_ms": 82.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376335577_s900111369", "status": 500, "ingest_ms": 16585.0, "sched_lag_ms": 68.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552879_s900111066", "status": 201, "ingest_ms": 1486.7, "sched_lag_ms": 53.6, "searchable_ms": 30324.5, "polls": 7}
+{"native_id": "LAADS:8376342162_s900111392", "status": 500, "ingest_ms": 15853.8, "sched_lag_ms": 27.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341510_s900111386", "status": 500, "ingest_ms": 16182.4, "sched_lag_ms": 128.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341765_s900111390", "status": 500, "ingest_ms": 16098.9, "sched_lag_ms": 63.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376339688_s900111382", "status": 500, "ingest_ms": 16602.2, "sched_lag_ms": 6.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376345448_s900111409", "status": 500, "ingest_ms": 15203.9, "sched_lag_ms": 63.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376340915_s900111393", "status": 500, "ingest_ms": 15998.8, "sched_lag_ms": 70.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341934_s900111395", "status": 500, "ingest_ms": 15972.2, "sched_lag_ms": 18.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376324689_s900111415", "status": 500, "ingest_ms": 14975.6, "sched_lag_ms": 16.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376347640_s900111416", "status": 500, "ingest_ms": 14900.1, "sched_lag_ms": 45.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342780_s900111402", "status": 500, "ingest_ms": 15629.5, "sched_lag_ms": 19.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376345449_s900111410", "status": 500, "ingest_ms": 15237.9, "sched_lag_ms": 19.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376350103_s900111420", "status": 500, "ingest_ms": 15016.2, "sched_lag_ms": 18.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552976_s900111070", "status": 201, "ingest_ms": 1308.5, "sched_lag_ms": 35.2, "searchable_ms": 31237.0, "polls": 8}
+{"native_id": "LAADS:8365552815_s900111064", "status": 201, "ingest_ms": 1577.6, "sched_lag_ms": 71.8, "searchable_ms": 31236.5, "polls": 8}
+{"native_id": "LAADS:8376344305_s900111405", "status": 500, "ingest_ms": 15916.8, "sched_lag_ms": 19.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376346003_s900111412", "status": 500, "ingest_ms": 15656.7, "sched_lag_ms": 35.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342779_s900111401", "status": 500, "ingest_ms": 16428.8, "sched_lag_ms": 62.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341511_s900111388", "status": 500, "ingest_ms": 17073.9, "sched_lag_ms": 96.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376355415_s900111447", "status": 500, "ingest_ms": 13760.2, "sched_lag_ms": 460.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342713_s900111397", "status": 500, "ingest_ms": 16826.7, "sched_lag_ms": 2.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342717_s900111400", "status": 500, "ingest_ms": 16676.9, "sched_lag_ms": 101.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376347416_s900111418", "status": 500, "ingest_ms": 15953.8, "sched_lag_ms": 19.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342715_s900111398", "status": 500, "ingest_ms": 16929.4, "sched_lag_ms": 72.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376343520_s900111406", "status": 500, "ingest_ms": 16594.3, "sched_lag_ms": 52.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376347639_s900111417", "status": 500, "ingest_ms": 16079.3, "sched_lag_ms": 32.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376345447_s900111408", "status": 500, "ingest_ms": 16575.5, "sched_lag_ms": 89.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354640_s900111438", "status": 500, "ingest_ms": 14605.4, "sched_lag_ms": 603.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376342163_s900111391", "status": 500, "ingest_ms": 17522.1, "sched_lag_ms": 58.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376345450_s900111411", "status": 500, "ingest_ms": 16529.3, "sched_lag_ms": 52.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354305_s900111435", "status": 500, "ingest_ms": 14919.8, "sched_lag_ms": 524.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376340329_s900111384", "status": 500, "ingest_ms": 18003.0, "sched_lag_ms": 10.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376351836_s900111424", "status": 500, "ingest_ms": 15886.5, "sched_lag_ms": 158.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376343519_s900111403", "status": 500, "ingest_ms": 17052.3, "sched_lag_ms": 59.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376350681_s900111423", "status": 500, "ingest_ms": 16320.9, "sched_lag_ms": 53.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376351837_s900111425", "status": 500, "ingest_ms": 16080.3, "sched_lag_ms": 361.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376353986_s900111431", "status": 500, "ingest_ms": 15710.7, "sched_lag_ms": 521.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376350101_s900111419", "status": 500, "ingest_ms": 16829.6, "sched_lag_ms": 3.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376346002_s900111413", "status": 500, "ingest_ms": 17080.7, "sched_lag_ms": 53.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552880_s900111067", "status": 201, "ingest_ms": 1470.7, "sched_lag_ms": 17.1, "searchable_ms": 33074.3, "polls": 7}
+{"native_id": "LAADS:8376352778_s900111427", "status": 500, "ingest_ms": 16177.8, "sched_lag_ms": 543.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376341764_s900111389", "status": 500, "ingest_ms": 18742.0, "sched_lag_ms": 63.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552925_s900111068", "status": 201, "ingest_ms": 1549.2, "sched_lag_ms": 37.8, "searchable_ms": 33291.2, "polls": 7}
+{"native_id": "LAADS:8376350682_s900111422", "status": 500, "ingest_ms": 17559.6, "sched_lag_ms": 5.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376364305_s900111484", "status": 500, "ingest_ms": 14343.4, "sched_lag_ms": 127.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354637_s900111437", "status": 500, "ingest_ms": 16222.6, "sched_lag_ms": 598.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376347417_s900111414", "status": 500, "ingest_ms": 17943.6, "sched_lag_ms": 36.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553290_s900111077", "status": 201, "ingest_ms": 1124.7, "sched_lag_ms": 4.7, "searchable_ms": 33705.7, "polls": 10}
+{"native_id": "LAADS:8376358040_s900111463", "status": 500, "ingest_ms": 15441.6, "sched_lag_ms": 109.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376353552_s900111429", "status": 500, "ingest_ms": 16673.6, "sched_lag_ms": 578.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354987_s900111444", "status": 500, "ingest_ms": 15944.6, "sched_lag_ms": 557.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365552878_s900111065", "status": 201, "ingest_ms": 1583.2, "sched_lag_ms": 63.5, "searchable_ms": 33807.3, "polls": 9}
+{"native_id": "LAADS:8376356732_s900111448", "status": 500, "ingest_ms": 15895.1, "sched_lag_ms": 451.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357170_s900111455", "status": 500, "ingest_ms": 15671.1, "sched_lag_ms": 325.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354304_s900111434", "status": 500, "ingest_ms": 16719.4, "sched_lag_ms": 460.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376358041_s900111464", "status": 500, "ingest_ms": 15619.3, "sched_lag_ms": 70.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354639_s900111440", "status": 500, "ingest_ms": 16269.8, "sched_lag_ms": 620.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376344304_s900111404", "status": 500, "ingest_ms": 18641.6, "sched_lag_ms": 51.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376353553_s900111430", "status": 500, "ingest_ms": 16897.7, "sched_lag_ms": 560.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376365454_s900111492", "status": 500, "ingest_ms": 14374.8, "sched_lag_ms": 10.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376352777_s900111426", "status": 500, "ingest_ms": 17241.3, "sched_lag_ms": 457.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376359456_s900111469", "status": 500, "ingest_ms": 15514.5, "sched_lag_ms": 36.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354920_s900111441", "status": 500, "ingest_ms": 16364.7, "sched_lag_ms": 595.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357983_s900111457", "status": 500, "ingest_ms": 15891.6, "sched_lag_ms": 269.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376360645_s900111475", "status": 500, "ingest_ms": 15136.1, "sched_lag_ms": 125.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357110_s900111449", "status": 500, "ingest_ms": 16188.4, "sched_lag_ms": 443.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376350102_s900111421", "status": 500, "ingest_ms": 18012.0, "sched_lag_ms": 21.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376352779_s900111428", "status": 500, "ingest_ms": 17134.0, "sched_lag_ms": 550.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376358037_s900111460", "status": 500, "ingest_ms": 15928.3, "sched_lag_ms": 165.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376359360_s900111465", "status": 500, "ingest_ms": 15894.0, "sched_lag_ms": 53.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376363632_s900111483", "status": 500, "ingest_ms": 14997.5, "sched_lag_ms": 135.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376365409_s900111488", "status": 500, "ingest_ms": 14807.9, "sched_lag_ms": 94.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354986_s900111443", "status": 500, "ingest_ms": 16815.0, "sched_lag_ms": 579.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376366151_s900111497", "status": 500, "ingest_ms": 14986.9, "sched_lag_ms": 24.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376366089_s900111493", "status": 500, "ingest_ms": 15191.2, "sched_lag_ms": 20.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376345067_s900111407", "status": 500, "ingest_ms": 19483.9, "sched_lag_ms": 44.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553576_s900111082", "status": 201, "ingest_ms": 887.3, "sched_lag_ms": 0.7, "searchable_ms": 34892.7, "polls": 9}
+{"native_id": "LAADS:8376359362_s900111467", "status": 500, "ingest_ms": 16631.5, "sched_lag_ms": 4.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357168_s900111452", "status": 500, "ingest_ms": 17079.0, "sched_lag_ms": 393.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354636_s900111436", "status": 500, "ingest_ms": 17690.9, "sched_lag_ms": 582.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376364307_s900111486", "status": 500, "ingest_ms": 15733.2, "sched_lag_ms": 50.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367627_s900111498", "status": 500, "ingest_ms": 15315.1, "sched_lag_ms": 20.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357985_s900111458", "status": 500, "ingest_ms": 17116.7, "sched_lag_ms": 221.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357169_s900111453", "status": 500, "ingest_ms": 17223.3, "sched_lag_ms": 364.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376366090_s900111494", "status": 500, "ingest_ms": 15516.7, "sched_lag_ms": 23.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376360644_s900111474", "status": 500, "ingest_ms": 16528.9, "sched_lag_ms": 108.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376364306_s900111485", "status": 500, "ingest_ms": 16070.8, "sched_lag_ms": 93.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376359361_s900111466", "status": 500, "ingest_ms": 17131.8, "sched_lag_ms": 4.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376362995_s900111479", "status": 500, "ingest_ms": 16385.0, "sched_lag_ms": 120.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376356731_s900111450", "status": 500, "ingest_ms": 17609.3, "sched_lag_ms": 435.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376362994_s900111480", "status": 500, "ingest_ms": 16464.9, "sched_lag_ms": 84.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376370690_s900111509", "status": 500, "ingest_ms": 14987.9, "sched_lag_ms": 112.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376366150_s900111495", "status": 500, "ingest_ms": 15799.4, "sched_lag_ms": 7.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367626_s900111499", "status": 500, "ingest_ms": 15549.8, "sched_lag_ms": 60.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376359363_s900111468", "status": 500, "ingest_ms": 17134.4, "sched_lag_ms": 27.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367628_s900111500", "status": 500, "ingest_ms": 15404.8, "sched_lag_ms": 157.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376353988_s900111433", "status": 500, "ingest_ms": 18495.6, "sched_lag_ms": 466.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376362996_s900111481", "status": 500, "ingest_ms": 16561.2, "sched_lag_ms": 57.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354985_s900111442", "status": 500, "ingest_ms": 18055.0, "sched_lag_ms": 611.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376358039_s900111462", "status": 500, "ingest_ms": 17540.8, "sched_lag_ms": 130.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367629_s900111501", "status": 500, "ingest_ms": 15549.8, "sched_lag_ms": 184.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553499_s900111081", "status": 201, "ingest_ms": 1119.9, "sched_lag_ms": 21.1, "searchable_ms": 35602.2, "polls": 10}
+{"native_id": "LAADS:8376371320_s900111515", "status": 500, "ingest_ms": 14898.7, "sched_lag_ms": 151.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376353987_s900111432", "status": 500, "ingest_ms": 18719.3, "sched_lag_ms": 488.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376365455_s900111491", "status": 500, "ingest_ms": 16210.9, "sched_lag_ms": 54.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376358038_s900111461", "status": 500, "ingest_ms": 17616.8, "sched_lag_ms": 152.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354638_s900111439", "status": 500, "ingest_ms": 18288.5, "sched_lag_ms": 581.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376361440_s900111478", "status": 500, "ingest_ms": 17021.8, "sched_lag_ms": 139.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376371107_s900111512", "status": 500, "ingest_ms": 15459.4, "sched_lag_ms": 21.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376360643_s900111473", "status": 500, "ingest_ms": 17456.9, "sched_lag_ms": 85.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376362048_s900111476", "status": 500, "ingest_ms": 17344.2, "sched_lag_ms": 119.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367630_s900111502", "status": 500, "ingest_ms": 16119.9, "sched_lag_ms": 165.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376371319_s900111514", "status": 500, "ingest_ms": 15619.0, "sched_lag_ms": 161.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376365410_s900111489", "status": 500, "ingest_ms": 16957.1, "sched_lag_ms": 131.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357167_s900111451", "status": 500, "ingest_ms": 18612.5, "sched_lag_ms": 421.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553412_s900111080", "status": 201, "ingest_ms": 1088.7, "sched_lag_ms": 52.8, "searchable_ms": 36510.7, "polls": 9}
+{"native_id": "LAADS:8376375689_s900111518", "status": 500, "ingest_ms": 15777.7, "sched_lag_ms": 216.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553164_s900111073", "status": 201, "ingest_ms": 1305.6, "sched_lag_ms": 48.0, "searchable_ms": 36905.1, "polls": 10}
+{"native_id": "LAADS:8365553288_s900111076", "status": 201, "ingest_ms": 1283.7, "sched_lag_ms": 43.4, "searchable_ms": 36810.2, "polls": 9}
+{"native_id": "LAADS:8376355916_s900111446", "status": 500, "ingest_ms": 19213.0, "sched_lag_ms": 468.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553778_s900111096", "status": 201, "ingest_ms": 1537.9, "sched_lag_ms": 23.3, "searchable_ms": 35714.1, "polls": 9}
+{"native_id": "LAADS:8376365453_s900111490", "status": 500, "ingest_ms": 17497.9, "sched_lag_ms": 98.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553115_s900111074", "status": 201, "ingest_ms": 1203.7, "sched_lag_ms": 7.5, "searchable_ms": 37224.5, "polls": 11}
+{"native_id": "LAADS:8365553114_s900111072", "status": 201, "ingest_ms": 1288.2, "sched_lag_ms": 19.9, "searchable_ms": 37237.4, "polls": 10}
+{"native_id": "LAADS:8376360277_s900111472", "status": 500, "ingest_ms": 18543.6, "sched_lag_ms": 59.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376369006_s900111506", "status": 500, "ingest_ms": 16807.7, "sched_lag_ms": 95.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553730_s900111093", "status": 201, "ingest_ms": 1346.2, "sched_lag_ms": 46.8, "searchable_ms": 36243.0, "polls": 10}
+{"native_id": "LAADS:8376377962_s900111539", "status": 500, "ingest_ms": 15402.3, "sched_lag_ms": 42.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376362049_s900111477", "status": 500, "ingest_ms": 18453.0, "sched_lag_ms": 142.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553689_s900111092", "status": 201, "ingest_ms": 1562.9, "sched_lag_ms": 21.0, "searchable_ms": 36297.5, "polls": 9}
+{"native_id": "LAADS:8365553777_s900111094", "status": 201, "ingest_ms": 1071.6, "sched_lag_ms": 21.4, "searchable_ms": 36802.9, "polls": 10}
+{"native_id": "LAADS:8365552975_s900111069", "status": 201, "ingest_ms": 1498.1, "sched_lag_ms": 32.5, "searchable_ms": 37683.1, "polls": 10}
+{"native_id": "LAADS:8365553658_s900111089", "status": 201, "ingest_ms": 1669.8, "sched_lag_ms": 81.2, "searchable_ms": 36472.5, "polls": 10}
+{"native_id": "LAADS:8365553656_s900111086", "status": 201, "ingest_ms": 1821.7, "sched_lag_ms": 76.8, "searchable_ms": 36479.4, "polls": 8}
+{"native_id": "LAADS:8376374232_s900111525", "status": 500, "ingest_ms": 16339.9, "sched_lag_ms": 136.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357171_s900111454", "status": 500, "ingest_ms": 19683.3, "sched_lag_ms": 343.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376354921_s900111445", "status": 500, "ingest_ms": 19984.1, "sched_lag_ms": 513.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376359457_s900111470", "status": 500, "ingest_ms": 19253.9, "sched_lag_ms": 15.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376364744_s900111487", "status": 500, "ingest_ms": 18537.0, "sched_lag_ms": 4.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376373880_s900111528", "status": 500, "ingest_ms": 16425.4, "sched_lag_ms": 70.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357984_s900111456", "status": 500, "ingest_ms": 19889.4, "sched_lag_ms": 302.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553896_s900111099", "status": 201, "ingest_ms": 1416.4, "sched_lag_ms": 18.1, "searchable_ms": 36682.9, "polls": 10}
+{"native_id": "LAADS:8376377443_s900111537", "status": 500, "ingest_ms": 16225.3, "sched_lag_ms": 27.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553289_s900111078", "status": 201, "ingest_ms": 1379.0, "sched_lag_ms": 47.7, "searchable_ms": 37856.3, "polls": 10}
+{"native_id": "LAADS:8376375310_s900111520", "status": 500, "ingest_ms": 16997.5, "sched_lag_ms": 208.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376428372_s900111579", "status": 500, "ingest_ms": 14451.3, "sched_lag_ms": 20.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376416855_s900111573", "status": 500, "ingest_ms": 14661.2, "sched_lag_ms": 120.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376366152_s900111496", "status": 500, "ingest_ms": 18601.3, "sched_lag_ms": 46.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376414759_s900111576", "status": 500, "ingest_ms": 14627.5, "sched_lag_ms": 21.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376360239_s900111471", "status": 500, "ingest_ms": 19859.3, "sched_lag_ms": 52.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376370688_s900111507", "status": 500, "ingest_ms": 18006.0, "sched_lag_ms": 140.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376391853_s900111561", "status": 500, "ingest_ms": 15264.9, "sched_lag_ms": 196.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376432059_s900111582", "status": 500, "ingest_ms": 14284.9, "sched_lag_ms": 131.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376389497_s900111556", "status": 500, "ingest_ms": 15711.7, "sched_lag_ms": 14.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376372179_s900111535", "status": 500, "ingest_ms": 16693.1, "sched_lag_ms": 86.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376364304_s900111482", "status": 500, "ingest_ms": 19419.2, "sched_lag_ms": 30.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376399829_s900111567", "status": 500, "ingest_ms": 15014.4, "sched_lag_ms": 187.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376373227_s900111530", "status": 500, "ingest_ms": 17027.9, "sched_lag_ms": 25.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376370689_s900111508", "status": 500, "ingest_ms": 18140.3, "sched_lag_ms": 125.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376383913_s900111548", "status": 500, "ingest_ms": 16105.4, "sched_lag_ms": 179.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376387658_s900111553", "status": 500, "ingest_ms": 16053.2, "sched_lag_ms": 14.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553291_s900111079", "status": 201, "ingest_ms": 1443.2, "sched_lag_ms": 25.5, "searchable_ms": 38308.7, "polls": 11}
+{"native_id": "LAADS:8376445229_s900111595", "status": 500, "ingest_ms": 13888.7, "sched_lag_ms": 96.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376374231_s900111526", "status": 500, "ingest_ms": 17377.4, "sched_lag_ms": 91.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376357986_s900111459", "status": 500, "ingest_ms": 20639.8, "sched_lag_ms": 186.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376383912_s900111547", "status": 500, "ingest_ms": 16284.1, "sched_lag_ms": 143.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376376294_s900111517", "status": 500, "ingest_ms": 17703.1, "sched_lag_ms": 229.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367711_s900111505", "status": 500, "ingest_ms": 18433.8, "sched_lag_ms": 120.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376372181_s900111536", "status": 500, "ingest_ms": 16985.7, "sched_lag_ms": 56.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376389499_s900111558", "status": 500, "ingest_ms": 15902.7, "sched_lag_ms": 42.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376418782_s900111577", "status": 500, "ingest_ms": 14977.0, "sched_lag_ms": 20.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376422423_s900111578", "status": 500, "ingest_ms": 14921.4, "sched_lag_ms": 56.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376371318_s900111513", "status": 500, "ingest_ms": 18137.7, "sched_lag_ms": 132.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376429313_s900111580", "status": 500, "ingest_ms": 14930.1, "sched_lag_ms": 11.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376380278_s900111544", "status": 500, "ingest_ms": 16713.1, "sched_lag_ms": 40.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553690_s900111091", "status": 201, "ingest_ms": 789.4, "sched_lag_ms": 15.0, "searchable_ms": 38669.2, "polls": 11}
+{"native_id": "LAADS:8365553357_s900111084", "status": 201, "ingest_ms": 1288.1, "sched_lag_ms": 18.8, "searchable_ms": 38521.9, "polls": 12}
+{"native_id": "LAADS:8376377444_s900111538", "status": 500, "ingest_ms": 17092.9, "sched_lag_ms": 67.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376375309_s900111521", "status": 500, "ingest_ms": 17784.1, "sched_lag_ms": 227.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376449848_s900111585", "status": 500, "ingest_ms": 14802.2, "sched_lag_ms": 12.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376402764_s900111569", "status": 500, "ingest_ms": 15491.1, "sched_lag_ms": 144.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376449044_s900111588", "status": 500, "ingest_ms": 14648.1, "sched_lag_ms": 53.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376374233_s900111524", "status": 500, "ingest_ms": 17738.9, "sched_lag_ms": 181.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376375690_s900111516", "status": 500, "ingest_ms": 18106.5, "sched_lag_ms": 219.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553358_s900111085", "status": 201, "ingest_ms": 1527.4, "sched_lag_ms": 6.0, "searchable_ms": 38347.4, "polls": 11}
+{"native_id": "LAADS:8376249278_s900111100", "status": 201, "ingest_ms": 1366.0, "sched_lag_ms": 5.6, "searchable_ms": 37760.0, "polls": 10}
+{"native_id": "LAADS:8365553657_s900111088", "status": 201, "ingest_ms": 1693.6, "sched_lag_ms": 100.5, "searchable_ms": 37952.7, "polls": 10}
+{"native_id": "LAADS:8365552977_s900111071", "status": 201, "ingest_ms": 1753.1, "sched_lag_ms": 19.5, "searchable_ms": 38825.8, "polls": 10}
+{"native_id": "LAADS:8376379939_s900111543", "status": 500, "ingest_ms": 16937.8, "sched_lag_ms": 66.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553897_s900111098", "status": 201, "ingest_ms": 1487.1, "sched_lag_ms": 10.5, "searchable_ms": 37761.8, "polls": 11}
+{"native_id": "LAADS:8365553691_s900111090", "status": 201, "ingest_ms": 1622.2, "sched_lag_ms": 52.9, "searchable_ms": 38003.8, "polls": 10}
+{"native_id": "LAADS:8365553356_s900111083", "status": 201, "ingest_ms": 1277.6, "sched_lag_ms": 35.6, "searchable_ms": 38746.1, "polls": 11}
+{"native_id": "LAADS:8376450522_s900111584", "status": 500, "ingest_ms": 14966.7, "sched_lag_ms": 61.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553827_s900111097", "status": 201, "ingest_ms": 1584.8, "sched_lag_ms": 26.8, "searchable_ms": 37772.7, "polls": 11}
+{"native_id": "LAADS:8376385532_s900111551", "status": 500, "ingest_ms": 16606.9, "sched_lag_ms": 93.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376394678_s900111565", "status": 500, "ingest_ms": 15860.7, "sched_lag_ms": 140.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376385092_s900111550", "status": 500, "ingest_ms": 16619.6, "sched_lag_ms": 141.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376375688_s900111519", "status": 500, "ingest_ms": 18124.0, "sched_lag_ms": 189.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376389498_s900111557", "status": 500, "ingest_ms": 16421.0, "sched_lag_ms": 4.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376388910_s900111554", "status": 500, "ingest_ms": 16596.0, "sched_lag_ms": 8.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376430592_s900111581", "status": 500, "ingest_ms": 15171.5, "sched_lag_ms": 91.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376388911_s900111555", "status": 500, "ingest_ms": 16554.2, "sched_lag_ms": 17.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376262878_s900111117", "status": 201, "ingest_ms": 1586.2, "sched_lag_ms": 6.3, "searchable_ms": 36900.5, "polls": 11}
+{"native_id": "LAADS:8376384330_s900111549", "status": 500, "ingest_ms": 16713.7, "sched_lag_ms": 186.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376448051_s900111590", "status": 500, "ingest_ms": 14848.1, "sched_lag_ms": 17.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376444396_s900111596", "status": 500, "ingest_ms": 14508.5, "sched_lag_ms": 69.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376447676_s900111592", "status": 500, "ingest_ms": 14588.3, "sched_lag_ms": 203.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376385533_s900111552", "status": 500, "ingest_ms": 16750.4, "sched_lag_ms": 45.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376381127_s900111545", "status": 500, "ingest_ms": 17136.9, "sched_lag_ms": 24.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376444395_s900111598", "status": 500, "ingest_ms": 14435.0, "sched_lag_ms": 85.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376410349_s900111571", "status": 500, "ingest_ms": 15823.0, "sched_lag_ms": 55.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376374230_s900111527", "status": 500, "ingest_ms": 18051.2, "sched_lag_ms": 44.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376374751_s900111522", "status": 500, "ingest_ms": 18123.2, "sched_lag_ms": 235.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553165_s900111075", "status": 201, "ingest_ms": 1194.6, "sched_lag_ms": 60.4, "searchable_ms": 39467.1, "polls": 10}
+{"native_id": "LAADS:8376373226_s900111532", "status": 500, "ingest_ms": 17751.3, "sched_lag_ms": 123.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8365553498_s900111087", "status": 201, "ingest_ms": 1756.3, "sched_lag_ms": 104.3, "searchable_ms": 38397.1, "polls": 11}
+{"native_id": "LAADS:8376410727_s900111572", "status": 500, "ingest_ms": 16063.3, "sched_lag_ms": 11.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376407798_s900111570", "status": 500, "ingest_ms": 16145.3, "sched_lag_ms": 101.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376259464_s900111108", "status": 201, "ingest_ms": 2074.2, "sched_lag_ms": 41.6, "searchable_ms": 37250.5, "polls": 10}
+{"native_id": "LAADS:8376374750_s900111523", "status": 500, "ingest_ms": 18432.6, "sched_lag_ms": 224.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376377963_s900111540", "status": 500, "ingest_ms": 17795.6, "sched_lag_ms": 13.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376392201_s900111563", "status": 500, "ingest_ms": 16570.2, "sched_lag_ms": 116.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376371106_s900111510", "status": 500, "ingest_ms": 19263.6, "sched_lag_ms": 73.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376448548_s900111589", "status": 500, "ingest_ms": 15402.6, "sched_lag_ms": 7.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376391223_s900111559", "status": 500, "ingest_ms": 16848.3, "sched_lag_ms": 77.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376400840_s900111568", "status": 500, "ingest_ms": 16293.7, "sched_lag_ms": 193.1, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376378611_s900111541", "status": 500, "ingest_ms": 17803.6, "sched_lag_ms": 33.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376449847_s900111586", "status": 500, "ingest_ms": 15472.2, "sched_lag_ms": 116.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367632_s900111504", "status": 500, "ingest_ms": 19537.9, "sched_lag_ms": 152.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376367631_s900111503", "status": 500, "ingest_ms": 19575.0, "sched_lag_ms": 167.6, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376434177_s900111583", "status": 500, "ingest_ms": 15636.8, "sched_lag_ms": 106.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376382325_s900111546", "status": 500, "ingest_ms": 17515.7, "sched_lag_ms": 79.4, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376373881_s900111529", "status": 500, "ingest_ms": 18392.5, "sched_lag_ms": 54.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376395485_s900111566", "status": 500, "ingest_ms": 16432.9, "sched_lag_ms": 165.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376415578_s900111575", "status": 500, "ingest_ms": 16089.6, "sched_lag_ms": 62.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376446301_s900111594", "status": 500, "ingest_ms": 15071.0, "sched_lag_ms": 138.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376449846_s900111587", "status": 500, "ingest_ms": 15489.3, "sched_lag_ms": 83.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376371105_s900111511", "status": 500, "ingest_ms": 19360.4, "sched_lag_ms": 29.0, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376391852_s900111560", "status": 500, "ingest_ms": 16766.3, "sched_lag_ms": 177.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376415579_s900111574", "status": 500, "ingest_ms": 16144.4, "sched_lag_ms": 101.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376378998_s900111542", "status": 500, "ingest_ms": 17810.1, "sched_lag_ms": 37.9, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376447345_s900111593", "status": 500, "ingest_ms": 15136.8, "sched_lag_ms": 169.3, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376372836_s900111531", "status": 500, "ingest_ms": 18311.1, "sched_lag_ms": 100.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376444394_s900111597", "status": 500, "ingest_ms": 15096.6, "sched_lag_ms": 23.5, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376448050_s900111591", "status": 500, "ingest_ms": 15218.3, "sched_lag_ms": 203.8, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376453094_s900111599", "status": 500, "ingest_ms": 14953.2, "sched_lag_ms": 69.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376394320_s900111564", "status": 500, "ingest_ms": 16710.2, "sched_lag_ms": 72.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376392202_s900111562", "status": 500, "ingest_ms": 16722.4, "sched_lag_ms": 162.7, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376372180_s900111534", "status": 500, "ingest_ms": 18190.4, "sched_lag_ms": 103.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376372182_s900111533", "status": 500, "ingest_ms": 18238.1, "sched_lag_ms": 106.2, "error": "{\"errors\":[\"An Internal Error has occurred.\"]}"}
+{"native_id": "LAADS:8376257336_s900111104", "status": 201, "ingest_ms": 1721.3, "sched_lag_ms": 35.8, "searchable_ms": 38512.9, "polls": 10}
+{"native_id": "LAADS:8376262877_s900111115", "status": 201, "ingest_ms": 2105.5, "sched_lag_ms": 19.5, "searchable_ms": 37784.5, "polls": 10}
+{"native_id": "LAADS:8376257807_s900111107", "status": 201, "ingest_ms": 2020.4, "sched_lag_ms": 16.2, "searchable_ms": 38362.3, "polls": 10}
+{"native_id": "LAADS:8376257335_s900111103", "status": 201, "ingest_ms": 1670.0, "sched_lag_ms": 27.0, "searchable_ms": 39141.3, "polls": 10}
+{"native_id": "LAADS:8376257806_s900111106", "status": 201, "ingest_ms": 1493.4, "sched_lag_ms": 45.9, "searchable_ms": 39226.9, "polls": 10}
+{"native_id": "LAADS:8376257337_s900111105", "status": 201, "ingest_ms": 1321.4, "sched_lag_ms": 10.2, "searchable_ms": 39484.7, "polls": 12}
+{"native_id": "LAADS:8376254378_s900111101", "status": 201, "ingest_ms": 1500.3, "sched_lag_ms": 35.5, "searchable_ms": 39730.7, "polls": 12}
+{"native_id": "LAADS:8376263816_s900111119", "status": 201, "ingest_ms": 2051.4, "sched_lag_ms": 8.8, "searchable_ms": 38487.1, "polls": 12}
+{"native_id": "LAADS:8376265325_s900111126", "status": 201, "ingest_ms": 1778.5, "sched_lag_ms": 64.7, "searchable_ms": 38359.8, "polls": 11}
+{"native_id": "LAADS:8376261755_s900111110", "status": 201, "ingest_ms": 1833.9, "sched_lag_ms": 30.5, "searchable_ms": 39145.0, "polls": 13}
+{"native_id": "LAADS:8376265322_s900111123", "status": 201, "ingest_ms": 1841.9, "sched_lag_ms": 2.0, "searchable_ms": 38549.3, "polls": 12}
+{"native_id": "LAADS:8365553779_s900111095", "status": 201, "ingest_ms": 1564.6, "sched_lag_ms": 62.1, "searchable_ms": 40170.7, "polls": 12}
+{"native_id": "LAADS:8376264234_s900111120", "status": 201, "ingest_ms": 1627.2, "sched_lag_ms": 8.2, "searchable_ms": 39079.6, "polls": 12}
+{"native_id": "LAADS:8376268964_s900111133", "status": 201, "ingest_ms": 2106.2, "sched_lag_ms": 19.3, "searchable_ms": 38078.0, "polls": 11}
+{"native_id": "LAADS:8376256272_s900111102", "status": 201, "ingest_ms": 1385.1, "sched_lag_ms": 2.8, "searchable_ms": 40395.0, "polls": 11}
+{"native_id": "LAADS:8376264557_s900111122", "status": 201, "ingest_ms": 1893.4, "sched_lag_ms": 17.3, "searchable_ms": 39427.3, "polls": 13}
+{"native_id": "LAADS:8376265323_s900111124", "status": 201, "ingest_ms": 2667.4, "sched_lag_ms": 90.6, "searchable_ms": 38505.9, "polls": 12}
+{"native_id": "LAADS:8376260969_s900111114", "status": 201, "ingest_ms": 1667.7, "sched_lag_ms": 34.0, "searchable_ms": 40089.2, "polls": 12}
+{"native_id": "LAADS:8376275933_s900111149", "status": 201, "ingest_ms": 1487.0, "sched_lag_ms": 12.4, "searchable_ms": 38553.6, "polls": 13}
+{"native_id": "LAADS:8376261067_s900111109", "status": 201, "ingest_ms": 1515.1, "sched_lag_ms": 19.6, "searchable_ms": 40668.9, "polls": 11}
+{"native_id": "LAADS:8376262460_s900111116", "status": 201, "ingest_ms": 1818.4, "sched_lag_ms": 11.5, "searchable_ms": 40051.0, "polls": 13}
+{"native_id": "LAADS:8376266594_s900111128", "status": 201, "ingest_ms": 2195.5, "sched_lag_ms": 49.8, "searchable_ms": 39211.9, "polls": 12}
+{"native_id": "LAADS:8376269793_s900111138", "status": 201, "ingest_ms": 1984.8, "sched_lag_ms": 62.5, "searchable_ms": 39288.7, "polls": 13}
+{"native_id": "LAADS:8376262879_s900111118", "status": 201, "ingest_ms": 1996.0, "sched_lag_ms": 25.6, "searchable_ms": 40652.0, "polls": 12}
+{"native_id": "LAADS:8376274637_s900111148", "status": 201, "ingest_ms": 2541.0, "sched_lag_ms": 58.8, "searchable_ms": 38675.7, "polls": 12}
+{"native_id": "LAADS:8376261757_s900111112", "status": 201, "ingest_ms": 1890.4, "sched_lag_ms": 23.3, "searchable_ms": 41438.7, "polls": 13}
+{"native_id": "LAADS:8376269791_s900111137", "status": 201, "ingest_ms": 2093.6, "sched_lag_ms": 7.8, "searchable_ms": 40004.3, "polls": 12}
+{"native_id": "LAADS:8376263221_s900111113", "status": 201, "ingest_ms": 1946.4, "sched_lag_ms": 36.5, "searchable_ms": 41323.5, "polls": 13}
+{"native_id": "LAADS:8376264235_s900111121", "status": 201, "ingest_ms": 1562.4, "sched_lag_ms": 18.9, "searchable_ms": 41430.6, "polls": 12}
+{"native_id": "LAADS:8376261756_s900111111", "status": 201, "ingest_ms": 1953.1, "sched_lag_ms": 11.8, "searchable_ms": 41585.0, "polls": 14}
+{"native_id": "LAADS:8376267901_s900111129", "status": 201, "ingest_ms": 2038.1, "sched_lag_ms": 19.3, "searchable_ms": 41044.1, "polls": 14}
+{"native_id": "LAADS:8376268965_s900111134", "status": 201, "ingest_ms": 2221.1, "sched_lag_ms": 24.7, "searchable_ms": 40737.3, "polls": 13}
+{"native_id": "LAADS:8376268963_s900111132", "status": 201, "ingest_ms": 5205.2, "sched_lag_ms": 48.9, "searchable_ms": 38123.0, "polls": 14}
+{"native_id": "LAADS:8376268704_s900111131", "status": 201, "ingest_ms": 2359.4, "sched_lag_ms": 54.4, "searchable_ms": 41052.4, "polls": 14}
+{"native_id": "LAADS:8376269794_s900111139", "status": 201, "ingest_ms": 6098.2, "sched_lag_ms": 60.5, "searchable_ms": 36907.8, "polls": 13}
+{"native_id": "LAADS:8376267902_s900111130", "status": 201, "ingest_ms": 3951.3, "sched_lag_ms": 59.5, "searchable_ms": 39528.1, "polls": 14}
+{"native_id": "LAADS:8376272828_s900111142", "status": 201, "ingest_ms": 1712.2, "sched_lag_ms": 26.3, "searchable_ms": 41252.4, "polls": 14}
+{"native_id": "LAADS:8376270560_s900111141", "status": 201, "ingest_ms": 3009.2, "sched_lag_ms": 43.2, "searchable_ms": 40576.0, "polls": 13}
+{"native_id": "LAADS:8376265324_s900111125", "status": 201, "ingest_ms": 2604.5, "sched_lag_ms": 95.8, "searchable_ms": 41732.5, "polls": 14}
+{"native_id": "LAADS:8376272827_s900111143", "status": 201, "ingest_ms": 5737.4, "sched_lag_ms": 56.5, "searchable_ms": 37836.1, "polls": 14}
+{"native_id": "LAADS:8376268966_s900111135", "status": 201, "ingest_ms": 8987.7, "sched_lag_ms": 2.7, "searchable_ms": 35184.3, "polls": 13}
+{"native_id": "LAADS:8376278503_s900111151", "status": 201, "ingest_ms": 7146.0, "sched_lag_ms": 28.4, "searchable_ms": 36280.6, "polls": 15}
+{"native_id": "LAADS:8376282850_s900111159", "status": 201, "ingest_ms": 8252.4, "sched_lag_ms": 18.8, "searchable_ms": 34789.8, "polls": 13}
+{"native_id": "LAADS:8376274636_s900111145", "status": 201, "ingest_ms": 8318.9, "sched_lag_ms": 105.0, "searchable_ms": 36461.0, "polls": 16}
+{"native_id": "LAADS:8376276235_s900111150", "status": 201, "ingest_ms": 8758.3, "sched_lag_ms": 66.1, "searchable_ms": 35845.6, "polls": 15}
+{"native_id": "LAADS:8376281691_s900111157", "status": 201, "ingest_ms": 11628.2, "sched_lag_ms": 36.5, "searchable_ms": 32684.0, "polls": 14}
+{"native_id": "LAADS:8376274008_s900111147", "status": 201, "ingest_ms": 4276.6, "sched_lag_ms": 101.5, "searchable_ms": 40504.6, "polls": 17}
+{"native_id": "LAADS:8376269795_s900111140", "status": 201, "ingest_ms": 5466.4, "sched_lag_ms": 36.8, "searchable_ms": 39833.6, "polls": 17}
+{"native_id": "LAADS:8376285842_s900111165", "status": 201, "ingest_ms": 10433.1, "sched_lag_ms": 6.4, "searchable_ms": 34383.3, "polls": 14}
+{"native_id": "LAADS:8376279325_s900111152", "status": 201, "ingest_ms": 6744.7, "sched_lag_ms": 2.2, "searchable_ms": 38757.0, "polls": 18}
+{"native_id": "LAADS:8376273436_s900111146", "status": 201, "ingest_ms": 4329.4, "sched_lag_ms": 90.5, "searchable_ms": 41408.7, "polls": 18}
+{"native_id": "LAADS:8376269792_s900111136", "status": 201, "ingest_ms": 5859.3, "sched_lag_ms": 20.3, "searchable_ms": 40466.7, "polls": 18}
+{"native_id": "LAADS:8376282500_s900111158", "status": 201, "ingest_ms": 7756.6, "sched_lag_ms": 20.9, "searchable_ms": 37468.9, "polls": 17}
+{"native_id": "LAADS:8376265945_s900111127", "status": 201, "ingest_ms": 6737.7, "sched_lag_ms": 24.7, "searchable_ms": 40106.5, "polls": 19}
+{"native_id": "LAADS:8376286224_s900111169", "status": 201, "ingest_ms": 10614.6, "sched_lag_ms": 73.3, "searchable_ms": 34116.2, "polls": 18}
+{"native_id": "LAADS:8376281690_s900111156", "status": 201, "ingest_ms": 12186.9, "sched_lag_ms": 27.8, "searchable_ms": 33268.4, "polls": 17}
+{"native_id": "LAADS:8376279962_s900111153", "status": 201, "ingest_ms": 8958.5, "sched_lag_ms": 46.5, "searchable_ms": 37464.5, "polls": 18}

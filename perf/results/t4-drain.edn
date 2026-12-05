@@ -1,0 +1,24 @@
+{:path :single, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 96, :threads 5, :linger-ms 0, :ms 31344}
+{:path :single, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 97, :threads 32, :linger-ms 0, :ms 30874}
+{:path :batch, :max-batch 32, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 1014, :threads 32, :batches 95, :linger-ms 0, :items 3000, :ms 2959}
+{:path :batch, :max-batch 50, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 1073, :threads 64, :batches 61, :linger-ms 0, :items 3000, :ms 2795}
+{:path :batch, :max-batch 32, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 327, :threads 32, :batches 95, :linger-ms 50, :items 3000, :ms 9168}
+{:path :batch, :max-batch 50, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 1102, :threads 64, :batches 60, :linger-ms 50, :items 3000, :ms 2722}
+{:path :single, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 102, :threads 5, :linger-ms 50, :ms 29453}
+{:path :single, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 98, :threads 32, :linger-ms 50, :ms 30550}
+{:path :batch, :max-batch 32, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 1000, :threads 32, :batches 94, :linger-ms 0, :items 3000, :ms 2999}
+{:path :batch, :max-batch 50, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 1138, :threads 64, :batches 61, :linger-ms 0, :items 3000, :ms 2636}
+{:path :batch, :max-batch 32, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 342, :threads 32, :batches 95, :linger-ms 50, :items 3000, :ms 8776}
+{:path :batch, :max-batch 50, :errors 0, :first-error nil, :n 3000, :max-size 50, :per-s 1096, :threads 64, :batches 60, :linger-ms 50, :items 3000, :ms 2736}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 106, :threads 5, :linger-ms 50, :ms 28176}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 100, :threads 32, :linger-ms 50, :ms 30149}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 98, :threads 64, :linger-ms 50, :ms 30767}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 103, :threads 5, :linger-ms 50, :ms 29099}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 98, :threads 32, :linger-ms 50, :ms 30600}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 98, :threads 64, :linger-ms 50, :ms 30711}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 102, :threads 5, :linger-ms 50, :ms 29443}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 97, :threads 32, :linger-ms 50, :ms 30801}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 97, :threads 64, :linger-ms 50, :ms 30846}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 105, :threads 5, :linger-ms 50, :ms 28548}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 98, :threads 32, :linger-ms 50, :ms 30580}
+{:path :single, :errors 0, :variant :invalid-lookup-was-not-removed, :first-error nil, :n 3000, :max-size 50, :per-s 97, :threads 64, :linger-ms 50, :ms 30907}

@@ -41,6 +41,9 @@ def main():
     ap.add_argument("--rate", type=float, default=5.0, help="granules per second")
     ap.add_argument("--collection", default="vnp46a1")
     ap.add_argument("--offset", type=int, default=0, help="added to the first granule index")
+    ap.add_argument("--poll", type=float, default=POLL, help="seconds between searches for a granule")
+    ap.add_argument("--sample-every", type=int, default=1,
+                    help="search only for every Kth granule (keeps search load down at high rates)")
     a = ap.parse_args()
     cid = Q.COLLECTIONS[a.collection]["cid"]
     path = os.path.join(HERE, "data", f"ingest-{a.label}.jsonl")
@@ -54,7 +57,7 @@ def main():
     rows = [json.loads(l) for l in open(path)]
     results, lock = [], threading.Lock()
 
-    def one(r, t_sched):
+    def one(r, t_sched, sampled):
         t_send = time.monotonic()
         st, _, body = http("PUT", f"http://localhost:3002/providers/{r['provider-id']}/granules/"
                            + urllib.parse.quote(r["native-id"], safe=""), r["metadata"],
@@ -63,7 +66,7 @@ def main():
         t_resp = time.monotonic()
         rec = dict(native_id=r["native-id"], status=st, ingest_ms=round((t_resp - t_send) * 1000, 1),
                    sched_lag_ms=round((t_send - t_sched) * 1000, 1))
-        if st in (200, 201):
+        if st in (200, 201) and sampled:
             url = ("http://localhost:3003/granules.json?page_size=1&collection_concept_id=" + cid
                    + "&granule_ur=" + urllib.parse.quote(r["native-id"], safe=""))
             polls = 0
@@ -73,9 +76,9 @@ def main():
                 if h.get("cmr-hits") == "1":
                     rec["searchable_ms"] = round((time.monotonic() - t_resp) * 1000, 1)
                     break
-                time.sleep(POLL)
+                time.sleep(a.poll)
             rec["polls"] = polls
-        else:
+        elif st not in (200, 201):
             rec["error"] = body[:200].decode("utf-8", "replace")
         with lock:
             results.append(rec)
@@ -85,7 +88,7 @@ def main():
         t_sched = t0 + i / a.rate
         while time.monotonic() < t_sched:
             time.sleep(0.001)
-        t = threading.Thread(target=one, args=(r, t_sched))
+        t = threading.Thread(target=one, args=(r, t_sched, i % a.sample_every == 0))
         t.start()
         threads.append(t)
     for t in threads:
@@ -97,7 +100,8 @@ def main():
     ing = [r["ingest_ms"] for r in results]
     print(f"{a.label}: sent {len(rows)} at {a.rate}/s over {time.monotonic()-t0:.0f} s; "
           f"ingest accepted {sum(r['status'] in (200, 201) for r in results)}; "
-          f"became searchable {len(ok)}")
+          f"became searchable {len(ok)} of {sum(1 for r in results if 'polls' in r)} searched for; "
+          f"send lag p95 {pct([r['sched_lag_ms'] for r in results], 95)} ms")
     if ok:
         print(f"  ingest response time ms: p50 {pct(ing, 50)} p95 {pct(ing, 95)} max {max(ing)}")
         print(f"  ingest response -> searchable ms: p50 {pct(ok, 50)} p95 {pct(ok, 95)} max {max(ok)}")
