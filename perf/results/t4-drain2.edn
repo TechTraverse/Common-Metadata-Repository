@@ -1,0 +1,17 @@
+{:path :single, :errors 0, :variant :single-today, :first-error nil, :n 3000, :max-size 50, :per-s 288, :threads 5, :linger-ms 50, :ms 10401}
+{:path :single, :errors 0, :variant :single-today, :first-error nil, :n 3000, :max-size 50, :per-s 292, :threads 32, :linger-ms 50, :ms 10263}
+{:path :single, :errors 0, :variant :single-skip-lookup, :first-error nil, :n 3000, :max-size 50, :per-s 967, :threads 5, :linger-ms 50, :ms 3102}
+{:path :single, :errors 0, :variant :single-skip-lookup, :first-error nil, :n 3000, :max-size 50, :per-s 1836, :threads 32, :linger-ms 50, :ms 1634}
+{:path :single, :errors 0, :variant :single-skip-lookup, :first-error nil, :n 3000, :max-size 50, :per-s 1894, :threads 64, :linger-ms 50, :ms 1584}
+{:path :batch, :max-batch 32, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 1423, :threads 32, :batches 94, :linger-ms 0, :items 3000, :ms 2109}
+{:path :batch, :max-batch 50, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 1653, :threads 64, :batches 61, :linger-ms 0, :items 3000, :ms 1815}
+{:path :batch, :max-batch 50, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 1614, :threads 64, :batches 61, :linger-ms 50, :items 3000, :ms 1859}
+{:path :single, :errors 0, :variant :single-today, :first-error nil, :n 3000, :max-size 50, :per-s 291, :threads 5, :linger-ms 50, :ms 10300}
+{:path :single, :errors 0, :variant :single-today, :first-error nil, :n 3000, :max-size 50, :per-s 292, :threads 32, :linger-ms 50, :ms 10270}
+{:path :single, :errors 0, :variant :single-skip-lookup, :first-error nil, :n 3000, :max-size 50, :per-s 972, :threads 5, :linger-ms 50, :ms 3086}
+{:path :single, :errors 0, :variant :single-skip-lookup, :first-error nil, :n 3000, :max-size 50, :per-s 1885, :threads 32, :linger-ms 50, :ms 1591}
+{:path :single, :errors 0, :variant :single-skip-lookup, :first-error nil, :n 3000, :max-size 50, :per-s 1232, :threads 64, :linger-ms 50, :ms 2436}
+{:path :batch, :max-batch 32, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 1450, :threads 32, :batches 94, :linger-ms 0, :items 3000, :ms 2070}
+{:path :batch, :max-batch 50, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 1588, :threads 64, :batches 61, :linger-ms 0, :items 3000, :ms 1889}
+{:path :batch, :max-batch 50, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 1621, :threads 64, :batches 61, :linger-ms 50, :items 3000, :ms 1850}
+{:path :batch, :max-batch 5, :errors 0, :variant :batch, :first-error nil, :n 3000, :max-size 50, :per-s 680, :threads 5, :batches 685, :linger-ms 0, :items 3000, :ms 4415}

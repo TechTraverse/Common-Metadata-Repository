@@ -1,0 +1,80 @@
+indexer-batch-granule-updates true linger 50
+cmr.system-int-test.ingest.granule.granule-ingest-test                           tests  30  passed   124  failed 1  errors 0   38.9s 
+
+Testing cmr.system-int-test.ingest.granule.granule-ingest-test
+
+FAIL in (granule-ingest-change-cadence-test) (granule_ingest_test.clj:129)
+expected: {:start-coordinate-1-doc-values
+           {:type "double", :doc_values true},
+           :cloud-cover {:type "float"},
+           :crid-id-lowercase {:type "keyword"},
+           :end-coordinate-1 {:type "double"},
+           :mbr-crosses-antimeridian {:type "boolean"},
+           :granule-ur {:type "keyword"},
+           :revision-id {:type "integer"},
+           :orbit-end-clat-doc-values
+           {:type "double", :doc_values true},
+           :end-direction {:type "keyword"},
+           :collection-concept-seq-id-long {:type "unsigned_long"},
+           :sensor-sn-lowercase {:type "keyword"},
+           :cycle {:type "integer", :doc_values true},
+           :instrument-sn-lowercase-doc-values
+           {:type "keyword", :doc_values true},
+           :lr-south {:type "float"},
+           :mbr-south-doc-values {:type "float", :doc_values true},
+           :start-date-doc-values {:type "date", :doc_values true},
+           :native-id-lowercase {:type "keyword", :doc_values true},
+           :concept-seq-id {:type "integer"},
+           :orbit-start-clat-doc-values
+           {:type "double", :doc_values true},
+           :ords-info {:type "integer", :index false, :store true},
+           :ords {:type "integer", :index false, :store true},
+           :provider-id {:type "keyword"},
+           :mbr-north-doc-values {:type "float", :doc_values true},
+           :provider-id-lowercase-doc-values
+           {:type "keyword", :doc_values true},
+           :platform-sn-lowercase {:type "keyword"},
+           :end-date {:type "date"},
+           :end-coordinate-2 {:type "double"},
+           :size-doc-values {:type "double", :doc_values true},
+           :collection-concept-id-doc-values
+           {:type "keyword", :doc_values true},
+           :lr-north-doc-values {:type "float", :doc_values true},
+           :temporals
+           {:properties
+            {:start-date {:type "date"}, :end-date {:type "date"}},
+            :type "nested",
+            :dynamic "strict"},
+           :short-name-lowercase {:type "keyword"},
+           :collection-concept-id {:type "keyword"},
+           :version-id-lowercase-doc-values
+           {:type "keyword", :doc_values true},
+           :instrument-sn {:type "keyword"},
+           :readable-granule-name-sort
+           {:type "keyword", :doc_values true},
+           :entry-title-lowercase-doc-values
+           {:type "keyword", :doc_values true},
+           :sensor-sn-lowercase-doc-values
+           {:type "keyword", :doc_values true},
+           :update-time {:type "keyword", :index false},
+           :granule-ur-wildcard {:type "wildcard"},
+           :collection-concept-seq-id-doc-values
+           {:type "integer", :doc_values true},
+           :granule-ur-lowercase-wildcard {:type "wildcard"},
+           :project-refs-lowercase {:type "keyword"},
+           :d
+cmr.system-int-test.ingest.granule.granule-parent-dependency-test                tests   8  passed    33  failed 0  errors 0    8.7s 
+cmr.system-int-test.ingest.misc.ingest-lifecycle-integration-test                tests   3  passed  4512  failed 0  errors 0   21.4s 
+cmr.system-int-test.ingest.misc.deleted-granules-index-test                      tests   3  passed    22  failed 0  errors 0    3.0s 
+cmr.system-int-test.indexer.indexer-test                                         tests   1  passed    21  failed 0  errors 0   40.2s 
+cmr.system-int-test.search.granule.granule-search-test                           tests   8  passed   261  failed 0  errors 0   13.9s 
+cmr.system-int-test.search.granule.granule-concept-retrieval-test                tests   1  passed    10  failed 0  errors 0    6.2s 
+cmr.system-int-test.search.granule.granule-spatial-search-test                   tests   6  passed   338  failed 0  errors 0    6.5s 
+cmr.system-int-test.search.granule.granule-temporal-search-test                  tests   1  passed    34  failed 0  errors 0    1.2s 
+cmr.system-int-test.search.granule.granule-sorting-search-test                   tests  12  passed   102  failed 0  errors 0   13.8s 
+cmr.system-int-test.search.granule.granule-psa-search-test                       tests   9  passed   668  failed 0  errors 0   16.7s 
+cmr.system-int-test.search.granule.granule-orbit-search-test                     tests   7  passed   118  failed 0  errors 0    9.5s 
+cmr.system-int-test.search.granule.granule-counts-search-test                    tests   8  passed   207  failed 0  errors 0   17.3s 
+batcher {:batches 113, :items 294, :max-batch 5}
+TOTAL {:test 97, :pass 6450, :fail 1, :error 0}
+nil

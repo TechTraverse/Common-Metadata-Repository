@@ -1,0 +1,28 @@
+[["older revision after newer: ignored, batch-mate written, newer version kept"
+  true
+  {:results [:done :done], :version-kept 2}]
+ ["same with conflicts not ignored: only the older revision fails"
+  true
+  ["FAILED: Save to Elasticsearch failed {:_index \"1_c2980666614_laads\", :_id \"G1200001605-LAADS\", :st"
+   :done]]
+ ["document Elasticsearch rejects: only its own message fails"
+  true
+  [:done
+   "FAILED: Save to Elasticsearch failed {:_index \"1_c2709161906_asf\", :_id \"G1200000955-ASF\", :status"
+   :done]]
+ ["concept revision missing from metadata db: only its own message fails"
+  true
+  ["FAILED: Concept with concept-id [G1200000655-LPCLOUD] and revision-id [999] does not exist."
+   :done]]
+ ["delete time in the past: not written, message done (same as the single path)"
+  true
+  {:results [:done :done], :batch-wrote? false, :single-wrote? false}]
+ ["Elasticsearch unreachable: every message fails, and the listener call throws"
+  true
+  {:results
+   ["FAILED: Connection refused"
+    "FAILED: Connection refused"
+    "FAILED: Connection refused"],
+   :listener :threw}]
+ ["metadata db unreachable: the listener call throws" true :threw]]
+nil

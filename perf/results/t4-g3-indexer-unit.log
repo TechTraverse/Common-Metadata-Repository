@@ -1,0 +1,379 @@
+WARNING: update-keys already refers to: #'clojure.core/update-keys in namespace: io.aviso.exception, being replaced by: #'io.aviso.exception/update-keys
+WARNING: abs already refers to: #'clojure.core/abs in namespace: taoensso.encore, being replaced by: #'taoensso.encore/abs
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+SLF4J(W): Class path contains SLF4J bindings targeting slf4j-api versions 1.7.x or earlier.
+SLF4J(W): Ignoring binding found at [jar:file:/Users/caesterlein/.m2/repository/com/dadrox/quiet-slf4j/0.1/quiet-slf4j-0.1.jar!/org/slf4j/impl/StaticLoggerBinder.class]
+SLF4J(W): See https://www.slf4j.org/codes.html#ignoredBindings for an explanation.
+WARNING: parse-long already refers to: #'clojure.core/parse-long in namespace: taoensso.carmine, being replaced by: #'taoensso.carmine/parse-long
+WARNING: parse-double already refers to: #'clojure.core/parse-double in namespace: taoensso.carmine, being replaced by: #'taoensso.carmine/parse-double
+WARNING: parse-long already refers to: #'clojure.core/parse-long in namespace: no.en.core, being replaced by: #'no.en.core/parse-long
+WARNING: parse-double already refers to: #'clojure.core/parse-double in namespace: no.en.core, being replaced by: #'no.en.core/parse-double
+2026-12-06T00:51:16.361Z Christophers-MacBook-Pro-2.local INFO [user:?] - Custom user.clj loaded.
+
+lein test cmr.indexer.test.data.bulk
+
+lein test cmr.indexer.test.data.collection-granule-aggregation-cache
+(comment {:result true, :pass? true, :num-tests 100, :time-elapsed-ms 51, :seed 1796518276901, :test-var "merging-collection-granule-aggrates-spec"})
+
+lein test cmr.indexer.test.data.concepts.association-util
+
+lein test cmr.indexer.test.data.concepts.collection
+
+lein test cmr.indexer.test.data.concepts.collection.distributed-format-util
+
+lein test cmr.indexer.test.data.concepts.collection.humanizer
+2026-12-06T00:51:16.999Z Christophers-MacBook-Pro-2.local INFO [cmr.common.redis-log-util:?] - Refreshing cache :kms-project-index :kms-providers-index :kms-measurement-index :kms-location-index :kms-spatial-keywords-index :kms-granule-data-format-index :kms-mime-type-index :kms-related-urls-index :kms-iso-topic-categories-index :kms-instruments-index :kms-science-keywords-index :kms-concepts-index :kms-temporal-keywords-index :kms-platforms-index :kms-processing-level-index :kms-short-name-index :kms-umm-c-index
+
+lein test cmr.indexer.test.data.concepts.collection.kms-util
+
+lein test cmr.indexer.test.data.concepts.collection.resolution
+
+lein test cmr.indexer.test.data.concepts.collection.science-keyword
+
+lein test cmr.indexer.test.data.concepts.collection_acls
+
+lein test cmr.indexer.test.data.concepts.generic
+
+lein test cmr.indexer.test.data.concepts.generic-util
+
+lein test cmr.indexer.test.data.concepts.keyword-util
+2026-12-06T00:51:17.049Z Christophers-MacBook-Pro-2.local WARN [cmr.indexer.data.concepts.keyword-util:?] - Text size for :Abstract exceeded the maximum bytes, using first 32766 characters
+
+lein test cmr.indexer.test.data.concepts.service-keyword-util
+
+lein test cmr.indexer.test.data.concepts.tag
+
+lein test cmr.indexer.test.data.elasticsearch
+2026-12-06T00:51:17.084Z Christophers-MacBook-Pro-2.local WARN [cmr.indexer.data.elasticsearch:?] - Resetting the Elasticsearch store. This deletes indexes and is only meant for development and testing.
+2026-12-06T00:51:17.106Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - Reset recreates 1 of 40 indexes in elastic: ("1_collections_v2")
+2026-12-06T00:51:17.107Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - Reset recreates 0 of 2 indexes in gran-elastic: ()
+2026-12-06T00:51:17.109Z Christophers-MacBook-Pro-2.local WARN [cmr.indexer.data.elasticsearch:?] - Resetting the Elasticsearch store. This deletes indexes and is only meant for development and testing.
+2026-12-06T00:51:17.128Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - Reset recreates 1 of 40 indexes in elastic: ("1_collections_v2")
+2026-12-06T00:51:17.129Z Christophers-MacBook-Pro-2.local WARN [cmr.indexer.data.elasticsearch:?] - Recreating only the changed indexes failed, falling back to a full reset.
+                                       [37mclojure.main.main[m  [32m        main.java:   40[m
+                                                     [37m...[m  [32m                       [m
+                                       [33mclojure.main/[1;33mmain[m  [32m         main.clj:  616[m
+                                       [33mclojure.main/[1;33mmain[m  [32m         main.clj:  664[m
+                                   [33mclojure.main/[1;33mnull-opt[m  [32m         main.clj:  542[m
+                                 [33mclojure.main/[1;33minitialize[m  [32m         main.clj:  508[m
+                                   [33mclojure.main/[1;33minit-opt[m  [32m         main.clj:  477[m
+                                [33mclojure.main/[1;33mload-script[m  [32m         main.clj:  475[m
+                                                     [37m...[m  [32m                       [m
+                                          [33muser/[1;33meval71530[m  [32m        REPL Input     [m
+                                       [33muser/eval71530/[1;33mfn[m  [32m        REPL Input     [m
+                                    [33muser/eval71530/fn/[1;33mfn[m  [32m        REPL Input      (repeats 2 times)[m
+                                      [33mclojure.core/[1;33mapply[m  [32m         core.clj:  667[m
+                                                     [37m...[m  [32m                       [m
+                                  [33mclojure.test/[1;33mrun-tests[m  [32m         test.clj:  768 (repeats 2 times)[m
+                                      [33mclojure.core/[1;33mapply[m  [32m         core.clj:  669[m
+                                                     [37m...[m  [32m                       [m
+                                 [33mclojure.core/[1;33mmerge-with[m  [32m         core.clj: 3069[m
+                                 [33mclojure.core/[1;33mmerge-with[m  [32m         core.clj: 3077[m
+                                    [33mclojure.core/[1;33mreduce1[m  [32m         core.clj:  936[m
+                                    [33mclojure.core/[1;33mreduce1[m  [32m         core.clj:  946[m
+                                       [33mclojure.core/[1;33mnext[m  [32m         core.clj:   64[m
+                                                     [37m...[m  [32m                       [m
+                                     [33mclojure.core/map/[1;33mfn[m  [32m         core.clj: 2772[m
+                                                     [37m...[m  [32m                       [m
+         [33mleiningen.core.injected/prepare-for-hooks/fn/[1;33mfn[m  [32m        REPL Input     [m
+                       [33mleiningen.core.injected/[1;33mrun-hooks[m  [32m        REPL Input     [m
+                                      [33mclojure.core/[1;33mapply[m  [32m         core.clj:  667[m
+                                                     [37m...[m  [32m                       [m
+                [33mleiningen.core.injected/compose-hooks/[1;33mfn[m  [32m        REPL Input     [m
+                                      [33mclojure.core/[1;33mapply[m  [32m         core.clj:  669[m
+                                                     [37m...[m  [32m                       [m
+                                       [33muser/eval71530/[1;33mfn[m  [32m        REPL Input     [m
+                                    [33mclojure.test/[1;33mtest-ns[m  [32m         test.clj:  758[m
+                              [33mclojure.test/[1;33mtest-all-vars[m  [32m         test.clj:  737[m
+                                  [33mclojure.test/[1;33mtest-vars[m  [32m         test.clj:  731[m
+                            [33mclojure.test/[1;33mdefault-fixture[m  [32m         test.clj:  687[m
+                               [33mclojure.test/test-vars/[1;33mfn[m  [32m         test.clj:  735[m
+                            [33mclojure.test/[1;33mdefault-fixture[m  [32m         test.clj:  687[m
+                            [33mclojure.test/test-vars/fn/[1;33mfn[m  [32m         test.clj:  735[m
+                                   [33mclojure.test/[1;33mtest-var[m  [32m         test.clj:  717[m
+                                [33mclojure.test/test-var/[1;33mfn[m  [32m         test.clj:  717[m
+                  [33mcmr.indexer.test.data.elasticsearch/[1;33mfn[m  [32melasticsearch.clj:  146[m
+                             [33mclojure.core/[1;33mwith-redefs-fn[m  [32m         core.clj: 7583[m
+               [33mcmr.indexer.test.data.elasticsearch/fn/[1;33mfn[m  [32melasticsearch.clj:  171[m
+            [33mcmr.indexer.test.data.elasticsearch/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  172[m
+                             [33mclojure.core/[1;33mwith-redefs-fn[m  [32m         core.clj: 7583[m
+         [33mcmr.indexer.test.data.elasticsearch/fn/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  174[m
+           [33mcmr.indexer.data.elasticsearch/[1;33mreset-es-store[m  [32melasticsearch.clj:  417[m
+[33mcmr.indexer.data.elasticsearch/[1;33mtry-reset-changed-indexes[m  [32melasticsearch.clj:  385[m
+    [33mcmr.indexer.data.elasticsearch/[1;33mreset-changed-indexes[m  [32melasticsearch.clj:  362[m
+                                                     [37m...[m  [32m                       [m
+         [33mcmr.indexer.test.data.elasticsearch/fn/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  172[m
+[1;31mclojure.lang.ExceptionInfo[m: [3mcreate failed[m
+
+2026-12-06T00:51:17.141Z Christophers-MacBook-Pro-2.local WARN [cmr.indexer.data.elasticsearch:?] - Resetting the Elasticsearch store. This deletes indexes and is only meant for development and testing.
+2026-12-06T00:51:17.164Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - The index set in elastic is missing or not the default one, so reset recreates every index.
+2026-12-06T00:51:17.167Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - Deleting granule index granule-index from elastic
+2026-12-06T00:51:17.167Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - Deleting granule index missing-granule-index from elastic
+2026-12-06T00:51:17.168Z Christophers-MacBook-Pro-2.local ERROR [cmr.indexer.data.elasticsearch:?] - Failed to delete granule index: "missing-granule-index"
+                                  [37mclojure.main.main[m  [32m        main.java:   40[m
+                                                [37m...[m  [32m                       [m
+                                  [33mclojure.main/[1;33mmain[m  [32m         main.clj:  616[m
+                                  [33mclojure.main/[1;33mmain[m  [32m         main.clj:  664[m
+                              [33mclojure.main/[1;33mnull-opt[m  [32m         main.clj:  542[m
+                            [33mclojure.main/[1;33minitialize[m  [32m         main.clj:  508[m
+                              [33mclojure.main/[1;33minit-opt[m  [32m         main.clj:  477[m
+                           [33mclojure.main/[1;33mload-script[m  [32m         main.clj:  475[m
+                                                [37m...[m  [32m                       [m
+                                     [33muser/[1;33meval71530[m  [32m        REPL Input     [m
+                                  [33muser/eval71530/[1;33mfn[m  [32m        REPL Input     [m
+                               [33muser/eval71530/fn/[1;33mfn[m  [32m        REPL Input      (repeats 2 times)[m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  667[m
+                                                [37m...[m  [32m                       [m
+                             [33mclojure.test/[1;33mrun-tests[m  [32m         test.clj:  768 (repeats 2 times)[m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  669[m
+                                                [37m...[m  [32m                       [m
+                            [33mclojure.core/[1;33mmerge-with[m  [32m         core.clj: 3069[m
+                            [33mclojure.core/[1;33mmerge-with[m  [32m         core.clj: 3077[m
+                               [33mclojure.core/[1;33mreduce1[m  [32m         core.clj:  936[m
+                               [33mclojure.core/[1;33mreduce1[m  [32m         core.clj:  946[m
+                                  [33mclojure.core/[1;33mnext[m  [32m         core.clj:   64[m
+                                                [37m...[m  [32m                       [m
+                                [33mclojure.core/map/[1;33mfn[m  [32m         core.clj: 2772[m
+                                                [37m...[m  [32m                       [m
+    [33mleiningen.core.injected/prepare-for-hooks/fn/[1;33mfn[m  [32m        REPL Input     [m
+                  [33mleiningen.core.injected/[1;33mrun-hooks[m  [32m        REPL Input     [m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  667[m
+                                                [37m...[m  [32m                       [m
+           [33mleiningen.core.injected/compose-hooks/[1;33mfn[m  [32m        REPL Input     [m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  669[m
+                                                [37m...[m  [32m                       [m
+                                  [33muser/eval71530/[1;33mfn[m  [32m        REPL Input     [m
+                               [33mclojure.test/[1;33mtest-ns[m  [32m         test.clj:  758[m
+                         [33mclojure.test/[1;33mtest-all-vars[m  [32m         test.clj:  737[m
+                             [33mclojure.test/[1;33mtest-vars[m  [32m         test.clj:  731[m
+                       [33mclojure.test/[1;33mdefault-fixture[m  [32m         test.clj:  687[m
+                          [33mclojure.test/test-vars/[1;33mfn[m  [32m         test.clj:  735[m
+                       [33mclojure.test/[1;33mdefault-fixture[m  [32m         test.clj:  687[m
+                       [33mclojure.test/test-vars/fn/[1;33mfn[m  [32m         test.clj:  735[m
+                              [33mclojure.test/[1;33mtest-var[m  [32m         test.clj:  717[m
+                           [33mclojure.test/test-var/[1;33mfn[m  [32m         test.clj:  717[m
+             [33mcmr.indexer.test.data.elasticsearch/[1;33mfn[m  [32melasticsearch.clj:  104[m
+                        [33mclojure.core/[1;33mwith-redefs-fn[m  [32m         core.clj: 7583[m
+          [33mcmr.indexer.test.data.elasticsearch/fn/[1;33mfn[m  [32melasticsearch.clj:  113[m
+       [33mcmr.indexer.test.data.elasticsearch/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  114[m
+                        [33mclojure.core/[1;33mwith-redefs-fn[m  [32m         core.clj: 7583[m
+    [33mcmr.indexer.test.data.elasticsearch/fn/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  117[m
+[33mcmr.indexer.data.elasticsearch/[1;33mdelete-granule-index[m  [32melasticsearch.clj:  301[m
+    [33mcmr.indexer.test.data.elasticsearch/fn/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  115[m
+[1;31mclojure.lang.ExceptionInfo[m: [3mNot found[m
+    [1mstatus[m: 404
+
+2026-12-06T00:51:17.177Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.data.elasticsearch:?] - Deleting granule index granule-index from elastic
+2026-12-06T00:51:17.177Z Christophers-MacBook-Pro-2.local ERROR [cmr.indexer.data.elasticsearch:?] - Failed to delete granule index: "granule-index"
+                                  [37mclojure.main.main[m  [32m        main.java:   40[m
+                                                [37m...[m  [32m                       [m
+                                  [33mclojure.main/[1;33mmain[m  [32m         main.clj:  616[m
+                                  [33mclojure.main/[1;33mmain[m  [32m         main.clj:  664[m
+                              [33mclojure.main/[1;33mnull-opt[m  [32m         main.clj:  542[m
+                            [33mclojure.main/[1;33minitialize[m  [32m         main.clj:  508[m
+                              [33mclojure.main/[1;33minit-opt[m  [32m         main.clj:  477[m
+                           [33mclojure.main/[1;33mload-script[m  [32m         main.clj:  475[m
+                                                [37m...[m  [32m                       [m
+                                     [33muser/[1;33meval71530[m  [32m        REPL Input     [m
+                                  [33muser/eval71530/[1;33mfn[m  [32m        REPL Input     [m
+                               [33muser/eval71530/fn/[1;33mfn[m  [32m        REPL Input      (repeats 2 times)[m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  667[m
+                                                [37m...[m  [32m                       [m
+                             [33mclojure.test/[1;33mrun-tests[m  [32m         test.clj:  768 (repeats 2 times)[m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  669[m
+                                                [37m...[m  [32m                       [m
+                            [33mclojure.core/[1;33mmerge-with[m  [32m         core.clj: 3069[m
+                            [33mclojure.core/[1;33mmerge-with[m  [32m         core.clj: 3077[m
+                               [33mclojure.core/[1;33mreduce1[m  [32m         core.clj:  936[m
+                               [33mclojure.core/[1;33mreduce1[m  [32m         core.clj:  946[m
+                                  [33mclojure.core/[1;33mnext[m  [32m         core.clj:   64[m
+                                                [37m...[m  [32m                       [m
+                                [33mclojure.core/map/[1;33mfn[m  [32m         core.clj: 2772[m
+                                                [37m...[m  [32m                       [m
+    [33mleiningen.core.injected/prepare-for-hooks/fn/[1;33mfn[m  [32m        REPL Input     [m
+                  [33mleiningen.core.injected/[1;33mrun-hooks[m  [32m        REPL Input     [m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  667[m
+                                                [37m...[m  [32m                       [m
+           [33mleiningen.core.injected/compose-hooks/[1;33mfn[m  [32m        REPL Input     [m
+                                 [33mclojure.core/[1;33mapply[m  [32m         core.clj:  669[m
+                                                [37m...[m  [32m                       [m
+                                  [33muser/eval71530/[1;33mfn[m  [32m        REPL Input     [m
+                               [33mclojure.test/[1;33mtest-ns[m  [32m         test.clj:  758[m
+                         [33mclojure.test/[1;33mtest-all-vars[m  [32m         test.clj:  737[m
+                             [33mclojure.test/[1;33mtest-vars[m  [32m         test.clj:  731[m
+                       [33mclojure.test/[1;33mdefault-fixture[m  [32m         test.clj:  687[m
+                          [33mclojure.test/test-vars/[1;33mfn[m  [32m         test.clj:  735[m
+                       [33mclojure.test/[1;33mdefault-fixture[m  [32m         test.clj:  687[m
+                       [33mclojure.test/test-vars/fn/[1;33mfn[m  [32m         test.clj:  735[m
+                              [33mclojure.test/[1;33mtest-var[m  [32m         test.clj:  717[m
+                           [33mclojure.test/test-var/[1;33mfn[m  [32m         test.clj:  717[m
+             [33mcmr.indexer.test.data.elasticsearch/[1;33mfn[m  [32melasticsearch.clj:  104[m
+                        [33mclojure.core/[1;33mwith-redefs-fn[m  [32m         core.clj: 7583[m
+          [33mcmr.indexer.test.data.elasticsearch/fn/[1;33mfn[m  [32melasticsearch.clj:  120[m
+                        [33mclojure.core/[1;33mwith-redefs-fn[m  [32m         core.clj: 7583[m
+       [33mcmr.indexer.test.data.elasticsearch/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  123[m
+[33mcmr.indexer.data.elasticsearch/[1;33mdelete-granule-index[m  [32melasticsearch.clj:  301[m
+       [33mcmr.indexer.test.data.elasticsearch/fn/fn/[1;33mfn[m  [32melasticsearch.clj:  120[m
+[1;31mjava.lang.RuntimeException[m: [3mConnection failed[m
+
+
+lein test cmr.indexer.test.data.humanizer-fetcher-test
+
+lein test :only cmr.indexer.test.data.humanizer-fetcher-test/get-humanizer-instructions-test
+
+ERROR in (get-humanizer-instructions-test) (errors.clj:67)
+redis connection error
+expected: (thrown? ExceptionInfo (humanizer-fetcher/get-humanizer-instructions create-context))
+  actual: java.lang.Exception: No connection manager created for [:search] in current application
+ at cmr.common.services.errors$internal_error_BANG_.invokeStatic (errors.clj:67)
+    cmr.common.services.errors$internal_error_BANG_.invoke (errors.clj:61)
+    cmr.common.services.errors$internal_error_BANG_.invokeStatic (errors.clj:65)
+    cmr.common.services.errors$internal_error_BANG_.invoke (errors.clj:61)
+    cmr.transmit.http_helper$request.invokeStatic (http_helper.clj:116)
+    cmr.transmit.http_helper$request.invoke (http_helper.clj:98)
+    cmr.transmit.humanizer$get_humanizers.invokeStatic (humanizer.clj:50)
+    cmr.transmit.humanizer$get_humanizers.invoke (humanizer.clj:38)
+    cmr.transmit.humanizer$get_humanizers.invokeStatic (humanizer.clj:46)
+    cmr.transmit.humanizer$get_humanizers.invoke (humanizer.clj:38)
+    cmr.indexer.data.humanizer_fetcher$retrieve_humanizers.invokeStatic (humanizer_fetcher.clj:24)
+    cmr.indexer.data.humanizer_fetcher$retrieve_humanizers.invoke (humanizer_fetcher.clj:22)
+    cmr.indexer.data.humanizer_fetcher$get_humanizer_instructions.invokeStatic (humanizer_fetcher.clj:44)
+    cmr.indexer.data.humanizer_fetcher$get_humanizer_instructions.invoke (humanizer_fetcher.clj:36)
+    cmr.indexer.test.data.humanizer_fetcher_test$fn__74919.invokeStatic (humanizer_fetcher_test.clj:13)
+    cmr.indexer.test.data.humanizer_fetcher_test/fn (humanizer_fetcher_test.clj:11)
+    clojure.test$test_var$fn__9856.invoke (test.clj:717)
+    clojure.test$test_var.invokeStatic (test.clj:717)
+    clojure.test$test_var.invoke (test.clj:708)
+    clojure.test$test_vars$fn__9882$fn__9887.invoke (test.clj:735)
+    clojure.test$default_fixture.invokeStatic (test.clj:687)
+    clojure.test$default_fixture.invoke (test.clj:683)
+    clojure.test$test_vars$fn__9882.invoke (test.clj:735)
+    clojure.test$default_fixture.invokeStatic (test.clj:687)
+    clojure.test$default_fixture.invoke (test.clj:683)
+    clojure.test$test_vars.invokeStatic (test.clj:731)
+    clojure.test$test_all_vars.invokeStatic (test.clj:737)
+    clojure.test$test_ns.invokeStatic (test.clj:758)
+    clojure.test$test_ns.invoke (test.clj:743)
+    user$eval71530$fn__71593.invoke (form-init3643713252319291799.clj:1)
+    clojure.lang.AFn.applyToHelper (AFn.java:156)
+    clojure.lang.AFn.applyTo (AFn.java:144)
+    clojure.core$apply.invokeStatic (core.clj:669)
+    clojure.core$apply.invoke (core.clj:662)
+    leiningen.core.injected$compose_hooks$fn__71457.doInvoke (form-init3643713252319291799.clj:1)
+    clojure.lang.RestFn.applyTo (RestFn.java:137)
+    clojure.core$apply.invokeStatic (core.clj:667)
+    clojure.core$apply.invoke (core.clj:662)
+    leiningen.core.injected$run_hooks.invokeStatic (form-init3643713252319291799.clj:1)
+    leiningen.core.injected$run_hooks.invoke (form-init3643713252319291799.clj:1)
+    leiningen.core.injected$prepare_for_hooks$fn__71462$fn__71463.doInvoke (form-init3643713252319291799.clj:1)
+    clojure.lang.RestFn.applyTo (RestFn.java:137)
+    clojure.lang.AFunction$1.doInvoke (AFunction.java:31)
+    clojure.lang.RestFn.invoke (RestFn.java:408)
+    clojure.core$map$fn__5935.invoke (core.clj:2772)
+    clojure.lang.LazySeq.sval (LazySeq.java:42)
+    clojure.lang.LazySeq.seq (LazySeq.java:51)
+    clojure.lang.Cons.next (Cons.java:39)
+    clojure.lang.RT.next (RT.java:713)
+    clojure.core$next__5451.invokeStatic (core.clj:64)
+    clojure.core$reduce1.invokeStatic (core.clj:946)
+    clojure.core$reduce1.invokeStatic (core.clj:936)
+    clojure.core$merge_with.invokeStatic (core.clj:3077)
+    clojure.core$merge_with.doInvoke (core.clj:3069)
+    clojure.lang.RestFn.applyTo (RestFn.java:139)
+    clojure.core$apply.invokeStatic (core.clj:669)
+    clojure.test$run_tests.invokeStatic (test.clj:768)
+    clojure.test$run_tests.doInvoke (test.clj:768)
+    clojure.lang.RestFn.applyTo (RestFn.java:137)
+    clojure.core$apply.invokeStatic (core.clj:667)
+    clojure.core$apply.invoke (core.clj:662)
+    user$eval71530$fn__71603$fn__71636.invoke (form-init3643713252319291799.clj:1)
+    user$eval71530$fn__71603$fn__71604.invoke (form-init3643713252319291799.clj:1)
+    user$eval71530$fn__71603.invoke (form-init3643713252319291799.clj:1)
+    user$eval71530.invokeStatic (form-init3643713252319291799.clj:1)
+    user$eval71530.invoke (form-init3643713252319291799.clj:1)
+    clojure.lang.Compiler.eval (Compiler.java:7201)
+    clojure.lang.Compiler.eval (Compiler.java:7191)
+    clojure.lang.Compiler.load (Compiler.java:7659)
+    clojure.lang.Compiler.loadFile (Compiler.java:7597)
+    clojure.main$load_script.invokeStatic (main.clj:475)
+    clojure.main$init_opt.invokeStatic (main.clj:477)
+    clojure.main$init_opt.invoke (main.clj:477)
+    clojure.main$initialize.invokeStatic (main.clj:508)
+    clojure.main$null_opt.invokeStatic (main.clj:542)
+    clojure.main$null_opt.invoke (main.clj:539)
+    clojure.main$main.invokeStatic (main.clj:664)
+    clojure.main$main.doInvoke (main.clj:616)
+    clojure.lang.RestFn.applyTo (RestFn.java:137)
+    clojure.lang.Var.applyTo (Var.java:705)
+    clojure.main.main (main.java:40)
+
+lein test cmr.indexer.test.data.index-set
+
+lein test cmr.indexer.test.data.index-set-generics
+2026-12-06T00:51:17.206Z Christophers-MacBook-Pro-2.local ERROR [cmr.indexer.data.index-set-generics:?] - The config.json file for schema [grid2] version [0.0.1] cannot be found. Please make sure that it exists.Cannot open <nil> as a Reader.
+
+lein test cmr.indexer.test.invalid-data-crud-tests
+2026-12-06T00:51:17.983Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:17.984Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:18.342Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:18.342Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:18.359Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:18.360Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:18.387Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:18.387Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:18.403Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:18.403Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:18.420Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:18.420Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+
+lein test cmr.indexer.test.services.autocomplete
+
+lein test cmr.indexer.test.services.index-fields
+
+lein test cmr.indexer.test.services.index-service
+2026-12-06T00:51:20.410Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Starting cascade collection delete for concept-id  C1234-PROV1
+2026-12-06T00:51:20.410Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Deleting within index :  1_c1234_prov1
+2026-12-06T00:51:20.411Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Starting cascade collection delete for concept-id  C1234-PROV1
+2026-12-06T00:51:20.412Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Deleting within index :  1_c1234_prov1
+2026-12-06T00:51:20.412Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Starting cascade collection delete for concept-id  C1234-PROV1
+2026-12-06T00:51:20.412Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Deleting within index :  1_c1234_prov1
+2026-12-06T00:51:20.412Z Christophers-MacBook-Pro-2.local WARN [cmr.indexer.services.index-service:?] - Cascade collection delete for concept id C1234-PROV1 and revision id 7 did not return 200/404 status response on deleting index 1_c1234_prov1. Elastic delete index resp = {:status 500}
+2026-12-06T00:51:20.412Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Starting cascade collection delete for concept-id  C1234-PROV1
+2026-12-06T00:51:20.412Z Christophers-MacBook-Pro-2.local DEBUG [cmr.indexer.services.index-service:?] - Deleting within index :  1_small_collections
+
+lein test cmr.indexer.test.services.index-set-service-test
+2026-12-06T00:51:20.578Z Christophers-MacBook-Pro-2.local INFO [cmr.indexer.services.index-set-service:?] - No separate granule index found for collection [C1234-PROV1]; skipping index-set cleanup.
+
+lein test cmr.indexer.test.valid-data-crud-tests
+2026-12-06T00:51:20.590Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:20.590Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:21.154Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:21.155Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:21.728Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:21.728Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:22.478Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:22.478Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:22.660Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:22.661Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:23.013Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:23.014Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:23.370Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:23.371Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:23.390Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:23.390Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:24.033Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:24.034Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:24.731Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:24.732Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:24.780Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:24.780Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:25.116Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:25.117Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+2026-12-06T00:51:25.169Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9210 using retry-handler null
+2026-12-06T00:51:25.169Z Christophers-MacBook-Pro-2.local INFO [cmr.elastic-utils.connect:?] - Connecting to single ES on localhost 9211 using retry-handler null
+
+Ran 119 tests containing 651 assertions.
+0 failures, 1 errors.
+Subprocess failed (exit code: 1)
