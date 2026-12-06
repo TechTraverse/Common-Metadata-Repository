@@ -1,0 +1,8 @@
+2026-12-06. After adding :ords-bin {:type "binary", :doc_values true} to
+system-int-test/resources/index_set_granule_mapping.clj.
+Throwaway Elasticsearch volumes (compose project cmr-perf-tests), all Task 4 switches at defaults (off).
+clojure.test/run-tests cmr.system-int-test.ingest.granule.granule-ingest-test
+{:test 30, :pass 125, :fail 0, :error 0}
+Ran 30 tests containing 125 assertions.
+0 failures, 0 errors.
+Only this namespace was re-run; the other 12 namespaces of gate G3 were not.

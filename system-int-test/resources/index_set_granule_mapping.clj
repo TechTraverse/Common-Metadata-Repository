@@ -21,6 +21,7 @@
  :orbit-start-clat-doc-values {:type "double", :doc_values true}
  :ords-info {:type "integer", :index false :store true}
  :ords {:type "integer", :index false :store true}
+ :ords-bin {:type "binary", :doc_values true}
  :provider-id {:type "keyword"}
  :readable-granule-name-sort {:type "keyword", :doc_values true}
  :mbr-north-doc-values {:type "float", :doc_values true}
