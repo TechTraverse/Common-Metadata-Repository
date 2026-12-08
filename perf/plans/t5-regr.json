@@ -1,0 +1,218 @@
+{
+ "switch": "off",
+ "captured": [
+  "t3a-requests-off.json"
+ ],
+ "items": [
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t5_copy_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "t5_copy_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t5_copy_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t5_copy_2",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "t5_copy_2",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t5_copy_2",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t5_copy_3",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "t5_copy_3",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t5_copy_3",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t5_noords_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "t5_noords_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t5_noords_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t5_noords_2",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "t5_noords_2",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t5_noords_2",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t5_noords_3",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "t5_noords_3",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t5_noords_3",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "1_c2980666614_laads",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.point.all.ps10",
+   "mode": "direct",
+   "index": "1_c2980666614_laads",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "1_c2980666614_laads",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  }
+ ]
+}
