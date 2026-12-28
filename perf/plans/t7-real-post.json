@@ -1,0 +1,38 @@
+{
+ "switch": "on",
+ "captured": [
+  "t3a-requests-on.json"
+ ],
+ "items": [
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "direct",
+   "index": "1_c2980666614_laads",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "1_c2980666614_laads",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "1_c2980666614_laads",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  }
+ ]
+}

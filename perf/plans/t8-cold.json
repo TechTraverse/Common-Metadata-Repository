@@ -1,0 +1,78 @@
+{
+ "switch": "on",
+ "captured": [
+  "t3a-requests-on.json"
+ ],
+ "items": [
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.all.geo_d8.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.all.geo_raw.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.geo_d8.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.geo_raw.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t8_vnp_geo",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  }
+ ]
+}

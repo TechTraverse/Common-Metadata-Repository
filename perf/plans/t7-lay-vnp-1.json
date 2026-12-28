@@ -1,0 +1,128 @@
+{
+ "switch": "on",
+ "captured": [
+  "t3a-requests-on.json"
+ ],
+ "items": [
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_def_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_def_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_def_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_floor_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_floor_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_floor_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_m1_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_m1_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_m1_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_ncf_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.bigbox.t30.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_ncf_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  },
+  {
+   "id": "vnp46a1.none.all.ps10",
+   "mode": "direct",
+   "index": "t7_vnp_ncf_1",
+   "states": [
+    "cold"
+   ],
+   "samples": 2,
+   "attribute": true
+  }
+ ]
+}

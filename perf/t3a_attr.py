@@ -82,8 +82,9 @@ class IndexLayout:
         for line in open(layout_path):
             seg = json.loads(line)
             if not seg["compound"]:
-                # not seen in these indexes (every segment is compound); fail loudly if it changes
-                raise NotImplementedError("non-compound segment " + seg["seg"])
+                # Task 7: a non-compound segment has one file per Lucene file type. Its pages are
+                # attributed by file type only (see attribute()), not by field.
+                continue
             cfs = os.path.join(seg["dir"], seg["seg"] + ".cfs")
             inner = sorted((v[0], v[0] + v[1], k) for k, v in seg["inner"].items())
             inner_starts = [x[0] for x in inner]
@@ -167,6 +168,7 @@ class IndexLayout:
             else:
                 name = os.path.basename(f)
                 g = ("segment file outside layout" if re.match(r"_\w+\.(cfs|cfe|si)$", name)
+                     else group_of(name) if group_of(name) != "other"   # non-compound segment file
                      else "translog/state/other")
                 c[(g, "", name)] += len(plist) * PAGE
         return c
